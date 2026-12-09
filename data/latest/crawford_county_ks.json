@@ -1,0 +1,299 @@
+{
+  "meta": {
+    "jurisdiction": "crawford_county_ks",
+    "source_agency": "Crawford County Sheriff's Office / Pittsburg (KS) - Tyler New World Inmate Inquiry",
+    "source_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford?InCustody=True&BookingFromDate=12%2F07%2F2026",
+    "method": "in-custody roster filtered to bookings in the last 2 days (quick run)",
+    "robots_note": "no robots.txt (404) at https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com; path allowed for *",
+    "roster_people_listed": 3,
+    "photo_url_sample_checks": {
+      "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0SDJ0?type=Full": "ok image/jpeg 22710 bytes",
+      "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0SD9U?type=Full": "ok image/jpeg 23370 bytes",
+      "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0RYWS?type=Full": "ok image/jpeg 20448 bytes"
+    },
+    "stop_reason": "",
+    "run_date": "2026-12-09",
+    "record_count": 3,
+    "dropped_missing_photo_or_race": 0,
+    "minor_filter": {
+      "input": 3,
+      "kept": 3,
+      "dropped_minor_as_of_run_date": 0,
+      "dropped_marked_juvenile_or_expunged": 0,
+      "kept_no_age_or_dob": 3,
+      "kept_only_because_of_as_of_rule": 0
+    },
+    "dropped_placeholder_photo": 0,
+    "generated_at": "2026-12-09T12:11:26-06:00",
+    "records_in_this_run": 3,
+    "master_record_count": 3,
+    "master_shards": [
+      "data/records/crawford_county_ks/crawford_county_ks_0001.json"
+    ],
+    "note": "Pointer copy: the records collected in the newest run (no photo copies). The full accumulated set is in master_shards.",
+    "part": 1,
+    "parts": 1,
+    "part_record_count": 3
+  },
+  "records": [
+    {
+      "full_name": "COBARRUBIO, ALEXIS DOMANIQUE",
+      "booking_number": "2026-00001825",
+      "race": "White",
+      "sex": "Female",
+      "age_or_dob": "",
+      "charges": [
+        "Probation Violation"
+      ],
+      "booking_datetime": "12/9/2026 10:31 AM",
+      "facility_housing": "",
+      "photo_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0SDJ0?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00000907",
+          "booking_datetime": "6/11/2026 8:54 AM",
+          "release_date": "6/14/2026 9:09 AM",
+          "charges": [
+            "SERVING TIME"
+          ]
+        },
+        {
+          "booking_number": "2024-00000498",
+          "booking_datetime": "3/28/2024 3:36 PM",
+          "release_date": "4/2/2024 10:49 AM",
+          "charges": [
+            "Contempt of Court; Indirect"
+          ]
+        },
+        {
+          "booking_number": "2023-00001566",
+          "booking_datetime": "12/26/2023 4:47 PM",
+          "release_date": "12/28/2023 12:34 PM",
+          "charges": [
+            "Failure to appear"
+          ]
+        },
+        {
+          "booking_number": "2023-00000611",
+          "booking_datetime": "4/26/2023 2:36 PM",
+          "release_date": "4/26/2023 5:07 PM",
+          "charges": [
+            "Contempt of Court; Indirect",
+            "Failure to appear"
+          ]
+        },
+        {
+          "booking_number": "2022-00001718",
+          "booking_datetime": "10/26/2022 12:09 AM",
+          "release_date": "10/26/2022 1:15 PM",
+          "charges": [
+            "Failure to appear"
+          ]
+        },
+        {
+          "booking_number": "2022-00000685",
+          "booking_datetime": "5/10/2022 9:35 AM",
+          "release_date": "5/10/2022 2:47 PM",
+          "charges": [
+            "Interference with LEO; Obstruct misd warrant service or execution",
+            "Use/possess w/intent to use drug paraphernalia into human body",
+            "Possession of opiate, opium, narcotic or certain stimulant",
+            "Failure to appear"
+          ]
+        },
+        {
+          "booking_number": "2021-00000649",
+          "booking_datetime": "5/23/2021 11:11 AM",
+          "release_date": "5/23/2021 1:36 PM",
+          "charges": [
+            "Failure to appear"
+          ]
+        }
+      ],
+      "record_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Detail/-60183",
+      "source_agency": "Crawford County Sheriff's Office / Pittsburg (KS) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-09T12:11:13-06:00",
+      "fetched_at": "2026-12-09T12:11:13-06:00",
+      "subject_number": "19129",
+      "photo_date": "12/9/2026 10:50 AM",
+      "arresting_or_origin_agency": "",
+      "total_bond": "$0.00",
+      "prisoner_type": "Newly Charged",
+      "classification": "",
+      "age_status": "no age or DOB shown on page",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "LEE, DEDARIUS DECODIYA",
+      "booking_number": "2026-00001822",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "",
+      "charges": [
+        "No seat belt",
+        "Operate a motor vehicle without a valid license",
+        "DISC - Violate protection order; Abuse order per KSA 60-3105, 60-3106, 60-3107"
+      ],
+      "booking_datetime": "12/8/2026 4:31 PM",
+      "facility_housing": "",
+      "photo_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0SD9U?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2023-00000458",
+          "booking_datetime": "3/25/2023 11:28 AM",
+          "release_date": "3/25/2023 11:56 AM",
+          "charges": [
+            "Domestic battery; Knowing rude physical contact w/ family member or dating relationship"
+          ]
+        }
+      ],
+      "record_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Detail/-79311",
+      "source_agency": "Crawford County Sheriff's Office / Pittsburg (KS) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-09T12:11:16-06:00",
+      "fetched_at": "2026-12-09T12:11:16-06:00",
+      "subject_number": "26779",
+      "photo_date": "12/8/2026 4:45 PM",
+      "arresting_or_origin_agency": "",
+      "total_bond": "$0.00",
+      "prisoner_type": "Newly Charged",
+      "classification": "",
+      "age_status": "no age or DOB shown on page",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "PINAMONTI, ROBERT PROSPER",
+      "booking_number": "2026-00001823",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "",
+      "charges": [
+        "Contempt of Court; Indirect"
+      ],
+      "booking_datetime": "12/8/2026 5:24 PM",
+      "facility_housing": "",
+      "photo_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0RYWS?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00001608",
+          "booking_datetime": "10/16/2026 1:55 PM",
+          "release_date": "10/20/2026 12:58 PM",
+          "charges": [
+            "Probation Violation"
+          ]
+        },
+        {
+          "booking_number": "2026-00001586",
+          "booking_datetime": "10/11/2026 10:43 AM",
+          "release_date": "10/13/2026 11:50 AM",
+          "charges": [
+            "Interference with LEO; unknown circumstance; misdemeanor",
+            "Possession of opiate, opium, narcotic or certain stimulant",
+            "Use/possess w/intent to use drug paraphernalia into human body",
+            "Criminal trespass; Remain in defiance of order by owner",
+            "Aggravated burglary; Unknown circumstance"
+          ]
+        },
+        {
+          "booking_number": "2026-00000904",
+          "booking_datetime": "6/10/2026 7:02 PM",
+          "release_date": "6/12/2026 7:02 PM",
+          "charges": [
+            "SERVING TIME"
+          ]
+        },
+        {
+          "booking_number": "2026-00000666",
+          "booking_datetime": "4/30/2026 2:17 PM",
+          "release_date": "5/2/2026 2:22 PM",
+          "charges": [
+            "SERVING TIME"
+          ]
+        },
+        {
+          "booking_number": "2025-00001837",
+          "booking_datetime": "12/19/2025 4:04 PM",
+          "release_date": "12/21/2025 4:03 PM",
+          "charges": [
+            "SERVING TIME"
+          ]
+        },
+        {
+          "booking_number": "2025-00001622",
+          "booking_datetime": "11/13/2025 12:39 PM",
+          "release_date": "11/14/2025 8:07 AM",
+          "charges": [
+            "Use/possess w/intent to use drug paraphernalia into human body",
+            "Possession of para w/intent to manufacture/plant/cultivate controlled substance",
+            "Possession of Marijuana",
+            "Possession of opiate, opium, narcotic or certain stimulant"
+          ]
+        },
+        {
+          "booking_number": "2025-00000428",
+          "booking_datetime": "4/7/2025 4:04 PM",
+          "release_date": "4/7/2025 7:17 PM",
+          "charges": [
+            "Failure to appear"
+          ]
+        },
+        {
+          "booking_number": "2024-00001375",
+          "booking_datetime": "9/9/2024 3:33 PM",
+          "release_date": "9/10/2024 12:36 PM",
+          "charges": [
+            "Failure to appear"
+          ]
+        },
+        {
+          "booking_number": "2024-00001280",
+          "booking_datetime": "8/22/2024 8:48 AM",
+          "release_date": "8/29/2024 1:46 PM",
+          "charges": [
+            "Failure to appear",
+            "Failure to appear"
+          ]
+        },
+        {
+          "booking_number": "2024-00000527",
+          "booking_datetime": "4/3/2024 3:30 PM",
+          "release_date": "4/7/2024 4:03 PM",
+          "charges": [
+            "Hold for Court",
+            "Probation Violation"
+          ]
+        },
+        {
+          "booking_number": "2023-00001473",
+          "booking_datetime": "11/16/2023 9:01 PM",
+          "release_date": "11/17/2023 10:28 PM",
+          "charges": [
+            "Failure to appear"
+          ]
+        },
+        {
+          "booking_number": "2023-00000821",
+          "booking_datetime": "6/5/2023 11:15 PM",
+          "release_date": "6/6/2023 10:23 AM",
+          "charges": [
+            "Domestic battery; Knowing or reckless bodily harm to family/person in dating relationship"
+          ]
+        }
+      ],
+      "record_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Detail/-92397",
+      "source_agency": "Crawford County Sheriff's Office / Pittsburg (KS) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-09T12:11:18-06:00",
+      "fetched_at": "2026-12-09T12:11:18-06:00",
+      "subject_number": "31029",
+      "photo_date": "10/16/2026 2:18 PM",
+      "arresting_or_origin_agency": "",
+      "total_bond": "$0.00",
+      "prisoner_type": "Newly Charged",
+      "classification": "",
+      "age_status": "no age or DOB shown on page",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    }
+  ]
+}

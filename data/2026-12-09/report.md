@@ -1,12 +1,12 @@
 # Roster Ledger run report - 2026-12-09
 
-Generated 2026-12-09T12:01:16-06:00 (America/Chicago). Only official agency pages were used. Every record kept shows both a booking photo and a race value on the official page itself; race is copied exactly as shown and never inferred.
+Generated 2026-12-09T12:18:13-06:00 (America/Chicago). Only official agency pages were used. Every record kept shows both a booking photo and a race value on the official page itself; race is copied exactly as shown and never inferred.
 
-- Records collected this run: **1838** (new to the master store: **-3**)
-- Total unique records in master store: **1835**
-- Dropped as under 18 as of the run date: **1** (never written to disk, counted only)
+- Records collected this run: **280** (new to the master store: **160**)
+- Total unique records in master store: **1995**
+- Dropped as under 18 as of the run date: **2** (never written to disk, counted only)
 - Dropped because the page marks the record juvenile/expunged/sealed: **0**
-- Kept with no age or DOB shown: **0** this run, 0 in the master store
+- Kept with no age or DOB shown: **3** this run, 3 in the master store
 - Kept only because of the as-of-run-date rule (under 18 when booked, 18+ now): **0** this run, 0 in the master store
 
 Age rule: age is judged as of the run date, using DOB when shown; if only an age is shown it is treated as the current age at fetch. Under-18s are dropped and re-checked on every run, so someone held out is added on the first run where they are 18+ and still listed.
@@ -15,14 +15,18 @@ Age rule: age is judged as of the run date, using DOB when shown; if only an age
 
 | Jurisdiction | Collected | New | Master total | Minors dropped | Juvenile/expunged dropped | No age | Method |
 |---|---|---|---|---|---|---|---|
-| chesapeake_va | 587 | 0 | 587 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| dallas_county_tx | 43 | 0 | 43 | 0 | 0 | 0 | 2: targeted surname search (plain HTTP), incomplete by design |
-| hancock_county_oh | 91 | 0 | 91 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| lorain_county_oh | 338 | 0 | 338 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| mecklenburg_county_nc | 181 | 0 | 181 | 0 | 0 | 0 | 1: official recent-arrests list by arrest date (plain HTTP) |
-| muskingum_county_oh | 183 | 0 | 183 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| orange_county_fl | 269 | -3 | 266 | 1 | 0 | 0 | 1: full in-custody list via A-Z prefix search (plain HTTP) |
-| tarrant_county_tx | 146 | 0 | 146 | 0 | 0 | 0 | 2: targeted surname search (plain HTTP), incomplete by design |
+| allen_county_oh | 15 | 15 | 15 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| birmingham_al | 24 | 24 | 24 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| chesapeake_va | 30 | 3 | 590 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| crawford_county_ks | 3 | 3 | 3 | 0 | 0 | 3 | 1: full public roster (plain HTTP) |
+| hancock_county_oh | 9 | 1 | 92 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| jefferson_county_al | 32 | 32 | 32 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| lorain_county_oh | 41 | 1 | 339 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| madison_county_in_regional | 18 | 18 | 18 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| mecklenburg_county_nc | 40 | 3 | 184 | 0 | 0 | 0 | 1: official recent-arrests list by arrest date (plain HTTP) |
+| muskingum_county_oh | 10 | 2 | 185 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| orange_county_fl | 24 | 24 | 290 | 1 | 0 | 0 | 1: full in-custody list via A-Z prefix search (plain HTTP) |
+| tarrant_county_tx | 34 | 34 | 180 | 1 | 0 | 0 | 2: targeted surname search (plain HTTP), incomplete by design |
 
 Name-search sites (Dallas, Tarrant) are **incomplete by design**: each run queries a rotating slice of the Census 2010 top-200 surnames (about 40 queries per site), so coverage grows run over run.
 
@@ -30,6 +34,7 @@ Name-search sites (Dallas, Tarrant) are **incomplete by design**: each run queri
 
 | Jurisdiction | Reason | robots.txt |
 |---|---|---|
+| dallas_county_tx | no qualifying records; every photo URL checked, 0 dropped (no image) | robots.txt 200 at https://www.dallascounty.org/robots.txt; path allowed for * |
 | los_angeles_county_ca | Inmate Information Center search page loads Google reCAPTCHA (captcha barrier) | lasd.org robots: Disallow /wplasd only; app5.lasd.org has no robots.txt (404) |
 | harris_county_tx | Find Someone in Jail uses reCAPTCHA v3 (siteKey + grecaptcha.execute 'findsomeoneinjail'); no captcha-free roster found | www.harriscountyso.org has no robots.txt (404) |
 | maricopa_county_az | Public Mugshots page shows photo, booking #, name, charges, agency but NO race; inmate search needs name+exact DOB or booking # and its detail template has no race field | www.mcso.org robots: User-agent * Allow / (Content-Signal search=yes, ai-train=no, use=reference) |
@@ -48,6 +53,18 @@ Name-search sites (Dallas, Tarrant) are **incomplete by design**: each run queri
 | palm_beach_county_fl | Blotter page uses reCAPTCHA/hCaptcha | not needed (skipped on captcha) |
 | montgomery_county_oh | HTTP 403 to plain requests; not verified | not retrieved |
 | bell_county_tx / henry_county_ga / butler_county_oh | Hosts failed TLS from the collection box; not verified this run | not retrievable |
+| wayne_county_mi | Tyler New World roster: detail pages show no booking photo (and no race); the alternate host inmateinquiry.waynecounty.com fails TLS from the collection box | not reached |
+| kankakee_county_il | Tyler New World roster: detail pages show no booking photo | no robots disallow found |
+| flagler_county_fl | Tyler New World roster: detail pages show no booking photo | no robots disallow found |
+| bartow_county_ga | Tyler New World roster: detail pages show no booking photo | no robots disallow found |
+| josephine_county_or | Tyler New World roster: detail pages show race but no booking photo | no robots disallow found |
+| lancaster_county_sc | Tyler New World roster: detail pages show race but no booking photo | no robots disallow found |
+| kalamazoo_county_mi | Tyler New World roster: detail pages show race but no booking photo | no robots disallow found |
+| paulding_county_ga | TLS/SSL connection fails from the collection box (could not verify page) | not reached |
+| nassau_county_ny | TLS/SSL connection fails from the collection box (could not verify page) | not reached |
+| kenosha_county_wi | HTTP 403 with a captcha/bot challenge - stopped per rules | not reached |
+| dallas_county_ia | roster list returned HTTP 500 - stopped per rules | not reached |
+| walton_county_fl | Tyler New World roster: in-custody detail pages show a booking photo but no race field (checked 7 detail pages) | no robots.txt (redirect) |
 
 ## Not checked
 
