@@ -20,53 +20,17 @@
       "kept_only_because_of_as_of_rule": 0
     },
     "generated_at": "2026-12-09T11:48:09-06:00",
-    "records_in_this_run": 269,
-    "master_record_count": 269,
+    "records_in_this_run": 266,
+    "master_record_count": 266,
     "master_shards": [
       "data/records/orange_county_fl/orange_county_fl_0001.json"
     ],
     "note": "Pointer copy: the records collected in the newest run (no photo copies). The full accumulated set is in master_shards.",
     "part": 1,
     "parts": 1,
-    "part_record_count": 269
+    "part_record_count": 266
   },
   "records": [
-    {
-      "full_name": "SALVO, ANTHONY JOSEPH",
-      "booking_number": "26039738",
-      "race": "WHITE",
-      "sex": "MALE",
-      "age_or_dob": "Age 42",
-      "charges": [
-        "VIOLATION OF PROBATION"
-      ],
-      "booking_datetime": "12/09/2026 11:30AM",
-      "facility_housing": "Cell BRCMBFNA",
-      "photo_url": "",
-      "prior_bookings": [],
-      "record_url": "https://netapps.ocfl.net/BestJail/Home/Inmates (search booking/name; details load via https://netapps.ocfl.net/BestJail/Home/getInmateDetails/26039738)",
-      "source_agency": "Orange County Corrections Department (FL) - BestJail inmate search",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T11:01:02-06:00",
-      "fetched_at": "2026-12-09T11:01:02-06:00",
-      "charge_details": [
-        {
-          "Charge": "VIOLATION OF PROBATION",
-          "CaseStatus": "PRESENTENCED",
-          "BondAmount": "0.00",
-          "ArrestingAgency": "ORANGE COUNTY SHERIFF OFFICE",
-          "CourtCaseNumber": "482015CF002871AO",
-          "CourtLocation": "CIRCUIT",
-          "Note": "ICJIS Affidavit, Original Charge(S):  FALSE IMPRISONMENT OF A CHILD V&LT;13, AGG CHILD ABUSE V&LT;13"
-        }
-      ],
-      "holds_count": "2",
-      "has_immigration_hold": false,
-      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
-      "age_status": "42 as of 2026-12-09 (age shown on page, treated as current)",
-      "photo_file": "photos/orange_county_fl/26039738.jpg",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09"
-    },
     {
       "full_name": "BOWEN, BACARI LE",
       "booking_number": "26039737",
@@ -1320,82 +1284,6 @@
       "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
       "age_status": "47 as of 2026-12-09 (age shown on page, treated as current)",
       "photo_file": "photos/orange_county_fl/26039709.jpg",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09"
-    },
-    {
-      "full_name": "BUTLER, JEREMY",
-      "booking_number": "26039708",
-      "race": "WHITE",
-      "sex": "MALE",
-      "age_or_dob": "Age 48",
-      "charges": [
-        "BATTERY ON LAW ENFORCEMENT OFFICER",
-        "NUISANCE TO HEALTH",
-        "RESISTING OFFICER WITH VIOLENCE",
-        "DISORDERLY CONDUCT",
-        "RESISTING OFFICER WITHOUT VIOLENCE"
-      ],
-      "booking_datetime": "12/09/2026 02:42AM",
-      "facility_housing": "Cell BRCSBB3",
-      "photo_url": "",
-      "prior_bookings": [],
-      "record_url": "https://netapps.ocfl.net/BestJail/Home/Inmates (search booking/name; details load via https://netapps.ocfl.net/BestJail/Home/getInmateDetails/26039708)",
-      "source_agency": "Orange County Corrections Department (FL) - BestJail inmate search",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T11:03:02-06:00",
-      "fetched_at": "2026-12-09T11:03:02-06:00",
-      "charge_details": [
-        {
-          "Charge": "BATTERY ON LAW ENFORCEMENT OFFICER",
-          "CaseStatus": "PRESENTENCED",
-          "BondAmount": "0.00",
-          "ArrestingAgency": "ORANGE COUNTY SHERIFF OFFICE",
-          "CourtCaseNumber": "482026CF016506AO",
-          "CourtLocation": "CIRCUIT",
-          "Note": ""
-        },
-        {
-          "Charge": "NUISANCE TO HEALTH",
-          "CaseStatus": "PRESENTENCED",
-          "BondAmount": "500.00",
-          "ArrestingAgency": "ORANGE COUNTY SHERIFF OFFICE",
-          "CourtCaseNumber": "2026MM410943AO",
-          "CourtLocation": "CC1 - ORLANDO",
-          "Note": ""
-        },
-        {
-          "Charge": "RESISTING OFFICER WITH VIOLENCE",
-          "CaseStatus": "PRESENTENCED",
-          "BondAmount": "0.00",
-          "ArrestingAgency": "ORANGE COUNTY SHERIFF OFFICE",
-          "CourtCaseNumber": "482026CF016506AO",
-          "CourtLocation": "CIRCUIT",
-          "Note": ""
-        },
-        {
-          "Charge": "DISORDERLY CONDUCT",
-          "CaseStatus": "PRESENTENCED",
-          "BondAmount": "500.00",
-          "ArrestingAgency": "ORANGE COUNTY SHERIFF OFFICE",
-          "CourtCaseNumber": "2026MM410943AO",
-          "CourtLocation": "CC1 - ORLANDO",
-          "Note": ""
-        },
-        {
-          "Charge": "RESISTING OFFICER WITHOUT VIOLENCE",
-          "CaseStatus": "PRESENTENCED",
-          "BondAmount": "500.00",
-          "ArrestingAgency": "ORANGE COUNTY SHERIFF OFFICE",
-          "CourtCaseNumber": "2026MM410943AO",
-          "CourtLocation": "CC1 - ORLANDO",
-          "Note": ""
-        }
-      ],
-      "holds_count": "2",
-      "has_immigration_hold": false,
-      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
-      "age_status": "48 as of 2026-12-09 (age shown on page, treated as current)",
-      "photo_file": "photos/orange_county_fl/26039708.jpg",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09"
     },
@@ -4812,42 +4700,6 @@
       "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
       "age_status": "78 as of 2026-12-09 (age shown on page, treated as current)",
       "photo_file": "photos/orange_county_fl/26039597.jpg",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09"
-    },
-    {
-      "full_name": "LAFFERTY, TIMOTHY",
-      "booking_number": "26039594",
-      "race": "WHITE",
-      "sex": "MALE",
-      "age_or_dob": "Age 62",
-      "charges": [
-        "TRESPASS/PROP. OTHER THAN STRUCT. OR CONV."
-      ],
-      "booking_datetime": "12/08/2026 09:34AM",
-      "facility_housing": "Cell BRC1C22",
-      "photo_url": "",
-      "prior_bookings": [],
-      "record_url": "https://netapps.ocfl.net/BestJail/Home/Inmates (search booking/name; details load via https://netapps.ocfl.net/BestJail/Home/getInmateDetails/26039594)",
-      "source_agency": "Orange County Corrections Department (FL) - BestJail inmate search",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T11:09:02-06:00",
-      "fetched_at": "2026-12-09T11:09:02-06:00",
-      "charge_details": [
-        {
-          "Charge": "TRESPASS/PROP. OTHER THAN STRUCT. OR CONV.",
-          "CaseStatus": "PRESENTENCED",
-          "BondAmount": "500.00",
-          "ArrestingAgency": "ORANGE COUNTY SHERIFF OFFICE",
-          "CourtCaseNumber": "482026MM410910AO",
-          "CourtLocation": "CC1 - ORLANDO",
-          "Note": ""
-        }
-      ],
-      "holds_count": "3",
-      "has_immigration_hold": false,
-      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
-      "age_status": "62 as of 2026-12-09 (age shown on page, treated as current)",
-      "photo_file": "photos/orange_county_fl/26039594.jpg",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09"
     },

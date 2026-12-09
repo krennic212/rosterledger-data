@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Daily Roster Ledger cycle, end to end:
 #   collect (minor filter is applied inside every collector) -> verify photo URLs -> merge into master store
+#   (last_seen goes to data/records/<j>/last_seen.json, so unchanged shards are not rewritten)
 #   -> rebuild summary/report/run_counts, data/latest/, index.json -> commit only if changed -> push.
 # Usage: scripts/run_all.sh          (set RL_QUICK=1 for a tiny smoke test, RL_NO_PUSH=1 to skip the push)
 set -u

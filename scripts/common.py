@@ -139,6 +139,11 @@ def blank_record():
 
 def write_output(slug, meta, records):
     """Keep only records with BOTH a photo and a race shown on the official page."""
+    placeholders = 0
+    for r in records:  # embedded 'no photo' placeholder images do not count as a booking photo
+        if r.get("_photo_raw") and is_placeholder(r["_photo_raw"]):
+            r.pop("_photo_raw"); r.pop("_photo_name", None)
+            placeholders += 1
     kept = [r for r in records if r.get("race") and (r.get("photo_url") or r.get("photo_file") or r.get("_photo_raw"))]
     dropped = len(records) - len(kept)
     import filters  # minor / juvenile / expunged filter, applied on every run
@@ -160,7 +165,7 @@ def write_output(slug, meta, records):
     meta = dict(meta)
     meta["run_date"] = run_date()
     meta.update({"record_count": len(uniq), "dropped_missing_photo_or_race": dropped,
-                 "minor_filter": fstats,
+                 "minor_filter": fstats, "dropped_placeholder_photo": placeholders,
                  "generated_at": now_iso()})
     path = os.path.join(out_dir(), f"{slug}.json")
     with open(path, "w") as f:
@@ -200,6 +205,18 @@ def known_keys(slug):
         for r in json.load(open(p, encoding="utf-8")).get("records", []):
             keys.add(str(r.get("booking_number", "")))
     return keys
+
+
+def is_placeholder(raw_bytes):
+    """True for 'no photo' placeholder images (blank grey card, crossed-circle icon, etc.):
+    near-uniform images with grayscale std-dev < 15. Real booking photos measured 23-80."""
+    import io
+    from PIL import Image, ImageStat
+    try:
+        im = Image.open(io.BytesIO(raw_bytes)).convert("L")
+    except Exception:
+        return True
+    return ImageStat.Stat(im).stddev[0] < 15
 
 
 def save_photo(slug, name, raw_bytes, target_kb=(15, 25)):

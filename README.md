@@ -21,6 +21,7 @@ Records follow the same rule one by one: a record is kept only if the official p
 ```
 index.json                                  START HERE: every shard (path, record count, updated time), every run, total unique records
 data/records/<jurisdiction>/<jurisdiction>_NNNN.json   MASTER STORE: all unique records ever collected, sharded (each < ~20 MB)
+data/records/<jurisdiction>/last_seen.json             key -> last run date seen (changes daily; shards don't)
 data/latest/                                pointer copy of the newest run: <jurisdiction>.json (that run's records), summary.csv, report.md, run_counts.json
 data/<YYYY-MM-DD>/                          small dated run folder: summary.csv, report.md, run_counts.json
 photos/<jurisdiction>/<booking_number>.jpg  one compressed JPEG per person for sites that embed the photo (Orange FL, Tarrant TX)
@@ -29,9 +30,9 @@ extensions/                                 Chrome extensions (none built yet; s
 .nojekyll                                   serve files as-is on GitHub Pages
 ```
 
-Each shard is `{"meta": {...}, "records": [...]}`, pretty-printed UTF-8. Records are deduped by `source_agency` + `booking_number` (fallback `record_url`), carry `first_seen` and `last_seen` run dates, and are never deleted automatically. Tarrant TX uses the CID as `booking_number` (stable per person; real booking numbers are in `booking_numbers`).
+Each shard is `{"meta": {...}, "records": [...]}`, pretty-printed UTF-8. Records are deduped by `source_agency` + `booking_number` (fallback `record_url`), carry `first_seen`, and are never deleted automatically. `last_seen` is kept outside the shards in `data/records/<jurisdiction>/last_seen.json` (a map of `<source_agency>|<booking_number or record_url>` to the last run date the record was seen). That way a shard only changes when a record is added or one of its fields really changes; fetch timestamps alone don't rewrite it. Tarrant TX uses the CID as `booking_number` (stable per person; real booking numbers are in `booking_numbers`).
 
-Record fields: `full_name, booking_number, race, sex, age_or_dob, charges[], booking_datetime, facility_housing, photo_url, prior_bookings[], record_url, source_agency, source_last_updated, fetched_at, first_seen, last_seen, age_status`, plus site-specific extras (`ethnicity`, `charge_details`, `holds`, ...). Photos: if `photo_url` is set it is a direct official image URL (nothing is stored here); if `photo_file` is set the image is stored in this repo at that path (relative to the repo root).
+Record fields: `full_name, booking_number, race, sex, age_or_dob, charges[], booking_datetime, facility_housing, photo_url, prior_bookings[], record_url, source_agency, source_last_updated, fetched_at, first_seen, age_status`, plus site-specific extras (`ethnicity`, `charge_details`, `holds`, ...). Photos: if `photo_url` is set it is a direct official image URL (nothing is stored here); if `photo_file` is set the image is stored in this repo at that path (relative to the repo root).
 
 ## Age rule (minors)
 
@@ -46,7 +47,7 @@ Everything is plain, pretty-printed UTF-8 JSON, CSV or Markdown, readable with a
 
 Steps:
 1. Fetch `index.json`. `total_unique_records` is the overall count; `jurisdictions[<name>].shards[]` lists every master-store shard with its `path`, `record_count`, `updated_at`.
-2. Fetch each shard path with either URL pattern to read all records. Fetch `data/latest/<jurisdiction>.json` for only the newest run's records, or `data/latest/summary.csv` / `data/latest/report.md` for the run summary.
+2. Fetch each shard path with either URL pattern to read all records. For last-seen dates, fetch `jurisdictions[<name>].last_seen_file`. Records in `data/latest/` already include `last_seen`. Fetch `data/latest/<jurisdiction>.json` for only the newest run's records, or `data/latest/summary.csv` / `data/latest/report.md` for the run summary.
 3. For a record with `photo_file`, fetch `<base>/<photo_file>`; for one with `photo_url`, fetch that official URL directly.
 
 Examples:
@@ -54,7 +55,7 @@ Examples:
 - https://raw.githubusercontent.com/krennic212/rosterledger-data/main/index.json
 - https://raw.githubusercontent.com/krennic212/rosterledger-data/main/data/records/tarrant_county_tx/tarrant_county_tx_0001.json
 - https://raw.githubusercontent.com/krennic212/rosterledger-data/main/data/latest/summary.csv
-- https://raw.githubusercontent.com/krennic212/rosterledger-data/main/photos/orange_county_fl/26039738.jpg
+- https://raw.githubusercontent.com/krennic212/rosterledger-data/main/photos/orange_county_fl/26039726.jpg
 - https://krennic212.github.io/rosterledger-data/index.json
 - https://krennic212.github.io/rosterledger-data/data/records/tarrant_county_tx/tarrant_county_tx_0001.json
 
