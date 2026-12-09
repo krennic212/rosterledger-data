@@ -1,37 +1,37 @@
 {
   "run_date": "2026-12-09",
-  "generated_at": "2026-12-09T12:18:13-06:00",
-  "records_collected_this_run": 280,
-  "new_records": 160,
-  "total_unique_in_master": 1995,
-  "dropped_minors_as_of_run_date": 2,
+  "generated_at": "2026-12-09T13:30:21-06:00",
+  "records_collected_this_run": 5042,
+  "new_records": 3507,
+  "total_unique_in_master": 5502,
+  "dropped_minors_as_of_run_date": 6,
   "dropped_juvenile_or_expunged": 0,
-  "kept_no_age_or_dob_this_run": 3,
-  "kept_only_because_of_as_of_rule_this_run": 0,
-  "master_records_no_age_or_dob": 3,
-  "master_records_kept_only_because_of_as_of_rule": 0,
+  "kept_no_age_or_dob_this_run": 110,
+  "kept_only_because_of_as_of_rule_this_run": 28,
+  "master_records_no_age_or_dob": 110,
+  "master_records_kept_only_because_of_as_of_rule": 28,
   "per_jurisdiction": {
     "allen_county_oh": {
-      "record_count": 15,
-      "new_records": 15,
-      "total_unique_in_master": 15,
+      "record_count": 173,
+      "new_records": 158,
+      "total_unique_in_master": 173,
       "dropped_minors": 0,
       "dropped_juvenile_or_expunged": 0,
       "no_age_or_dob": 0,
       "kept_only_because_of_as_of_rule": 0
     },
     "birmingham_al": {
-      "record_count": 24,
-      "new_records": 24,
-      "total_unique_in_master": 24,
+      "record_count": 156,
+      "new_records": 132,
+      "total_unique_in_master": 156,
       "dropped_minors": 0,
       "dropped_juvenile_or_expunged": 0,
       "no_age_or_dob": 0,
       "kept_only_because_of_as_of_rule": 0
     },
     "chesapeake_va": {
-      "record_count": 30,
-      "new_records": 3,
+      "record_count": 588,
+      "new_records": 0,
       "total_unique_in_master": 590,
       "dropped_minors": 0,
       "dropped_juvenile_or_expunged": 0,
@@ -39,17 +39,26 @@
       "kept_only_because_of_as_of_rule": 0
     },
     "crawford_county_ks": {
-      "record_count": 3,
-      "new_records": 3,
-      "total_unique_in_master": 3,
+      "record_count": 110,
+      "new_records": 107,
+      "total_unique_in_master": 110,
       "dropped_minors": 0,
       "dropped_juvenile_or_expunged": 0,
-      "no_age_or_dob": 3,
+      "no_age_or_dob": 110,
+      "kept_only_because_of_as_of_rule": 0
+    },
+    "dallas_county_tx": {
+      "record_count": 55,
+      "new_records": 55,
+      "total_unique_in_master": 98,
+      "dropped_minors": 0,
+      "dropped_juvenile_or_expunged": 0,
+      "no_age_or_dob": 0,
       "kept_only_because_of_as_of_rule": 0
     },
     "hancock_county_oh": {
-      "record_count": 9,
-      "new_records": 1,
+      "record_count": 91,
+      "new_records": 0,
       "total_unique_in_master": 92,
       "dropped_minors": 0,
       "dropped_juvenile_or_expunged": 0,
@@ -57,17 +66,17 @@
       "kept_only_because_of_as_of_rule": 0
     },
     "jefferson_county_al": {
-      "record_count": 32,
-      "new_records": 32,
-      "total_unique_in_master": 32,
+      "record_count": 1547,
+      "new_records": 1515,
+      "total_unique_in_master": 1547,
       "dropped_minors": 0,
       "dropped_juvenile_or_expunged": 0,
       "no_age_or_dob": 0,
-      "kept_only_because_of_as_of_rule": 0
+      "kept_only_because_of_as_of_rule": 23
     },
     "lorain_county_oh": {
-      "record_count": 41,
-      "new_records": 1,
+      "record_count": 337,
+      "new_records": 0,
       "total_unique_in_master": 339,
       "dropped_minors": 0,
       "dropped_juvenile_or_expunged": 0,
@@ -75,26 +84,26 @@
       "kept_only_because_of_as_of_rule": 0
     },
     "madison_county_in_regional": {
-      "record_count": 18,
-      "new_records": 18,
-      "total_unique_in_master": 18,
+      "record_count": 356,
+      "new_records": 338,
+      "total_unique_in_master": 356,
       "dropped_minors": 0,
       "dropped_juvenile_or_expunged": 0,
       "no_age_or_dob": 0,
-      "kept_only_because_of_as_of_rule": 0
+      "kept_only_because_of_as_of_rule": 2
     },
     "mecklenburg_county_nc": {
-      "record_count": 40,
-      "new_records": 3,
-      "total_unique_in_master": 184,
+      "record_count": 185,
+      "new_records": 1,
+      "total_unique_in_master": 185,
       "dropped_minors": 0,
       "dropped_juvenile_or_expunged": 0,
       "no_age_or_dob": 0,
       "kept_only_because_of_as_of_rule": 0
     },
     "muskingum_county_oh": {
-      "record_count": 10,
-      "new_records": 2,
+      "record_count": 185,
+      "new_records": 0,
       "total_unique_in_master": 185,
       "dropped_minors": 0,
       "dropped_juvenile_or_expunged": 0,
@@ -102,22 +111,22 @@
       "kept_only_because_of_as_of_rule": 0
     },
     "orange_county_fl": {
-      "record_count": 24,
-      "new_records": 24,
-      "total_unique_in_master": 290,
-      "dropped_minors": 1,
+      "record_count": 883,
+      "new_records": 859,
+      "total_unique_in_master": 1149,
+      "dropped_minors": 2,
       "dropped_juvenile_or_expunged": 0,
       "no_age_or_dob": 0,
       "kept_only_because_of_as_of_rule": 0
     },
     "tarrant_county_tx": {
-      "record_count": 34,
-      "new_records": 34,
-      "total_unique_in_master": 180,
-      "dropped_minors": 1,
+      "record_count": 376,
+      "new_records": 342,
+      "total_unique_in_master": 522,
+      "dropped_minors": 4,
       "dropped_juvenile_or_expunged": 0,
       "no_age_or_dob": 0,
-      "kept_only_because_of_as_of_rule": 0
+      "kept_only_because_of_as_of_rule": 3
     }
   }
 }
