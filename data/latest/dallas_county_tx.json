@@ -1,0 +1,2803 @@
+{
+  "meta": {
+    "jurisdiction": "dallas_county_tx",
+    "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+    "source_url": "https://www.dallascounty.org/jaillookup/",
+    "method": "targeted surname search (Census 2010 top surnames), incomplete by design",
+    "queries_made": 40,
+    "robots_note": "robots.txt 200 at https://www.dallascounty.org/robots.txt; path allowed for *",
+    "photo_url_sample_checks": {
+      "https://www.dallascounty.org/jaillookup/api/image/c600ec95-019b-4664-2660-6a50b64f8c8a": "ok image/jpeg 1034408 bytes",
+      "https://www.dallascounty.org/jaillookup/api/image/0a0034b4-9c3a-dccd-1043-8e117a498c7a": "ok image/jpeg 898550 bytes",
+      "https://www.dallascounty.org/jaillookup/api/image/a0003a99-4c76-d434-8bfa-f3ff1342aa0b": "ok image/jpeg 317345 bytes"
+    },
+    "stop_reason": "",
+    "note": "Pointer copy: the records collected in the newest run (no photo copies). The full accumulated set is in master_shards.",
+    "dropped_photo_not_loading": 0,
+    "all_photos_verified_at": "2026-12-09T11:23:32-06:00",
+    "run_date": "2026-12-09",
+    "record_count": 43,
+    "dropped_missing_photo_or_race": 0,
+    "minor_filter": {
+      "input": 43,
+      "kept": 43,
+      "dropped_minor_as_of_run_date": 0,
+      "dropped_marked_juvenile_or_expunged": 0,
+      "kept_no_age_or_dob": 0,
+      "kept_only_because_of_as_of_rule": 0
+    },
+    "generated_at": "2026-12-09T11:48:07-06:00",
+    "records_in_this_run": 43,
+    "master_record_count": 43,
+    "master_shards": [
+      "data/records/dallas_county_tx/dallas_county_tx_0001.json"
+    ],
+    "part": 1,
+    "parts": 1,
+    "part_record_count": 43
+  },
+  "records": [
+    {
+      "full_name": "SMITH, JOSHUA",
+      "booking_number": "26054174",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1979-09-13",
+      "charges": [
+        "ORIGINAL CAPIAS WITH TRN - CRIMINAL TRESPASS",
+        "ORIGINAL CAPIAS WITH TRN - RESIST ARREST SEARCH OR TRANSPORT"
+      ],
+      "booking_datetime": "2026-11-20",
+      "facility_housing": "West Tower / 06P 08",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/c600ec95-019b-4664-2660-6a50b64f8c8a",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26054174",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:00:16Z (UTC, as stated); fetched 2026-12-09T11:00:16-06:00",
+      "fetched_at": "2026-12-09T11:00:16-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "M2444806F",
+          "charge": "ORIGINAL CAPIAS WITH TRN - CRIMINAL TRESPASS",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "M2444806F",
+          "bondAmount": 500.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "M2444807F",
+          "charge": "ORIGINAL CAPIAS WITH TRN - RESIST ARREST SEARCH OR TRANSPORT",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "M2444807F",
+          "bondAmount": 500.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [],
+      "total_bond_amount": 1000.0,
+      "age_status": "47 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "SMITH, JACOB",
+      "booking_number": "26053595",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 2004-05-09",
+      "charges": [
+        "INSUFFICIENT BOND - POSS CS PG 1/1-B <1G",
+        "INSUFFICIENT BOND - UNAUTH USE OF VEHICLE"
+      ],
+      "booking_datetime": "2026-11-17",
+      "facility_housing": "Kays Tower / KT 03-G",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/0a0034b4-9c3a-dccd-1043-8e117a498c7a",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26053595",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:00:20Z (UTC, as stated); fetched 2026-12-09T11:00:20-06:00",
+      "fetched_at": "2026-12-09T11:00:20-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2659012J",
+          "charge": "INSUFFICIENT BOND - POSS CS PG 1/1-B <1G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2659012J",
+          "bondAmount": 0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2654611J",
+          "charge": "INSUFFICIENT BOND - UNAUTH USE OF VEHICLE",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2654611J",
+          "bondAmount": 0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [],
+      "total_bond_amount": 0,
+      "age_status": "22 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "SMITH, JAMES",
+      "booking_number": "26027427",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1989-07-08",
+      "charges": [
+        "AGG ASSAULT W/DEADLY WEAPON"
+      ],
+      "booking_datetime": "2026-06-12",
+      "facility_housing": "North Tower / 5W02",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/a0003a99-4c76-d434-8bfa-f3ff1342aa0b",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26027427",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:00:24Z (UTC, as stated); fetched 2026-12-09T11:00:24-06:00",
+      "fetched_at": "2026-12-09T11:00:24-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2675682",
+          "charge": "AGG ASSAULT W/DEADLY WEAPON",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2675682",
+          "bondAmount": 100000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [
+        {
+          "charge": "PAROLE VIOLATION",
+          "holdForAgency": "TDC  PARDONS & PAROLE",
+          "warrantNumber": "07665756",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        },
+        {
+          "charge": "AGG ASSAULT W/DEADLY WEAPON",
+          "holdForAgency": "SPECIAL PROGRAMS/ ELECTRONIC MONITORING",
+          "warrantNumber": "F2675682",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 100000.0,
+      "age_status": "37 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "SMITH, JAMARI",
+      "booking_number": "26013478",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 2006-07-30",
+      "charges": [
+        "MURDER"
+      ],
+      "booking_datetime": "2026-03-24",
+      "facility_housing": "North Tower / 6E05",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/f200fcb3-3e10-8362-892f-94e1354082d7",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26013478",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:00:28Z (UTC, as stated); fetched 2026-12-09T11:00:28-06:00",
+      "fetched_at": "2026-12-09T11:00:28-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2675454",
+          "charge": "MURDER",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2675454",
+          "bondAmount": 0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [
+        {
+          "charge": "MURDER",
+          "holdForAgency": "SPECIAL PROGRAMS/ ELECTRONIC MONITORING",
+          "warrantNumber": "F2675454",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 0.0,
+      "age_status": "20 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "SMITH, JAMES",
+      "booking_number": "26012393",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1965-04-03",
+      "charges": [
+        "FAIL TO IDENTIFY FUGITIVE INTENT GIVE FALSE INFO",
+        "MAN DEL CS PG 1 >=1G<4G",
+        "Man Del CS PG 1<1G",
+        "PROBATION VIOLATION - MAN DEL CS PG 1 >=4G<200G",
+        "PROBATION VIOLATION - POSS CS PG 1/1-B <1G",
+        "PROBATION VIOLATION - UNL POSS FIREARM BY FELON",
+        "PROBATION VIOLATION - UNL POSS FIREARM BY FELON"
+      ],
+      "booking_datetime": "2026-03-17",
+      "facility_housing": "Kays Tower / KT 03-D",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/c600ec95-019b-4360-de1c-7cdb9b408f3e",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26012393",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:00:33Z (UTC, as stated); fetched 2026-12-09T11:00:33-06:00",
+      "fetched_at": "2026-12-09T11:00:33-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "M2653630",
+          "charge": "FAIL TO IDENTIFY FUGITIVE INTENT GIVE FALSE INFO",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "M2653630",
+          "bondAmount": 1500.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2653462",
+          "charge": "MAN DEL CS PG 1 >=1G<4G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2653462",
+          "bondAmount": 0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2653461",
+          "charge": "Man Del CS PG 1<1G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2653461",
+          "bondAmount": 0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2454824L",
+          "charge": "PROBATION VIOLATION - MAN DEL CS PG 1 >=4G<200G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2454824L",
+          "bondAmount": 0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2160000L",
+          "charge": "PROBATION VIOLATION - POSS CS PG 1/1-B <1G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2160000L",
+          "bondAmount": 0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2358477L",
+          "charge": "PROBATION VIOLATION - UNL POSS FIREARM BY FELON",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2358477L",
+          "bondAmount": 0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2454825L",
+          "charge": "PROBATION VIOLATION - UNL POSS FIREARM BY FELON",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2454825L",
+          "bondAmount": 0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [
+        {
+          "charge": "UNL POSS DIREARM BY FELON",
+          "holdForAgency": "TDCJ",
+          "warrantNumber": "F2358477",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 1500.0,
+      "age_status": "61 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "JOHNSON, AARAN",
+      "booking_number": "26051054",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1976-07-30",
+      "charges": [],
+      "booking_datetime": "2026-10-31",
+      "facility_housing": "North Tower / 4W01",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/c600ec95-019b-6c9e-8320-014dde40b140",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26051054",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:00:36Z (UTC, as stated); fetched 2026-12-09T11:00:36-06:00",
+      "fetched_at": "2026-12-09T11:00:36-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [],
+      "holds": [
+        {
+          "charge": "PAROLE VIOLATION",
+          "holdForAgency": "TDC  PARDONS & PAROLE",
+          "warrantNumber": "05291752",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 0.0,
+      "age_status": "50 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "JOHNSON, ANTIONE",
+      "booking_number": "26051030",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1997-02-19",
+      "charges": [
+        "INSUFFICIENT BOND - EVADING ARREST DETENTION",
+        "INSUFFICIENT BOND - UNL POSS FIREARM BY FELON",
+        "THEFT PROP >=$2,500<$30K"
+      ],
+      "booking_datetime": "2026-10-30",
+      "facility_housing": "West Tower / 02P 12",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/de0078b4-d6d7-5eaf-7509-273bee47bc0c",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26051030",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:00:40Z (UTC, as stated); fetched 2026-12-09T11:00:40-06:00",
+      "fetched_at": "2026-12-09T11:00:40-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "M2634380",
+          "charge": "INSUFFICIENT BOND - EVADING ARREST DETENTION",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "M2634380",
+          "bondAmount": 1500.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2634101",
+          "charge": "INSUFFICIENT BOND - UNL POSS FIREARM BY FELON",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2634101",
+          "bondAmount": 15000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2635060",
+          "charge": "THEFT PROP >=$2,500<$30K",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2635060",
+          "bondAmount": 50000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [],
+      "total_bond_amount": 66500.0,
+      "age_status": "29 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "JOHNSON, ALBERT",
+      "booking_number": "26049730",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1994-06-26",
+      "charges": [
+        "Fraud Use/Poss of Identifying Info # of items < 5",
+        "POSS CS PG1/1B <1G DFZ IAT 481.115"
+      ],
+      "booking_datetime": "2026-10-22",
+      "facility_housing": "North Tower / 6E08",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/b50095a3-523d-78a1-7b89-eb7d154ea629",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26049730",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:00:44Z (UTC, as stated); fetched 2026-12-09T11:00:44-06:00",
+      "fetched_at": "2026-12-09T11:00:44-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "f2660865",
+          "charge": "Fraud Use/Poss of Identifying Info # of items < 5",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "f2660865",
+          "bondAmount": 25000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "f2660864",
+          "charge": "POSS CS PG1/1B <1G DFZ IAT 481.115",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "f2660864",
+          "bondAmount": 25000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [],
+      "total_bond_amount": 50000.0,
+      "age_status": "32 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "JOHNSON, ARTHUR",
+      "booking_number": "26047200",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1960-02-22",
+      "charges": [
+        "BURGLARY OF BUILDING",
+        "PROBATION VIOLATION - POSS CS PG 1/1-B <1G",
+        "PROBATION VIOLATION - POSS MARIJ >4OZ<=5LBS"
+      ],
+      "booking_datetime": "2026-10-06",
+      "facility_housing": "Kays Tower / KT 02-F",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/c600ec95-019b-a55e-6252-82d9be4694c0",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26047200",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:00:48Z (UTC, as stated); fetched 2026-12-09T11:00:48-06:00",
+      "fetched_at": "2026-12-09T11:00:48-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2625671",
+          "charge": "BURGLARY OF BUILDING",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2625671",
+          "bondAmount": 0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2451697I",
+          "charge": "PROBATION VIOLATION - POSS CS PG 1/1-B <1G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2451697I",
+          "bondAmount": 0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2254643I",
+          "charge": "PROBATION VIOLATION - POSS MARIJ >4OZ<=5LBS",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2254643I",
+          "bondAmount": 50000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [
+        {
+          "charge": "POSS CS PG 1//1-B<1G",
+          "holdForAgency": "TDCJ",
+          "warrantNumber": "F2451697",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 50000.0,
+      "age_status": "66 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "JOHNSON, ANTHONY",
+      "booking_number": "26037546",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1970-12-04",
+      "charges": [
+        "POSS CS PG 1/1-B <1G"
+      ],
+      "booking_datetime": "2026-08-08",
+      "facility_housing": "Kays Tower / KT 03-E",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/d300a0b4-5963-849e-c277-3985dd439a08",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26037546",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:00:52Z (UTC, as stated); fetched 2026-12-09T11:00:52-06:00",
+      "fetched_at": "2026-12-09T11:00:52-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2617205",
+          "charge": "POSS CS PG 1/1-B <1G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2617205",
+          "bondAmount": 10000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [
+        {
+          "charge": "POSS CS PG 1/1-B <1G",
+          "holdForAgency": "SPECIAL PROGRAMS",
+          "warrantNumber": "F2617205",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        },
+        {
+          "charge": "PAROLE VIOLATION",
+          "holdForAgency": "TDC  PARDONS & PAROLE",
+          "warrantNumber": "04141037",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 10000.0,
+      "age_status": "56 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "JOHNSON, ADONIS",
+      "booking_number": "26030557",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 2001-12-28",
+      "charges": [
+        "EVADING ARREST DET CAUSE SBI",
+        "INSUFFICIENT BOND - MAN DEL CS PG 2 OR 2-A >=4G<400G",
+        "INSUFFICIENT BOND - POSS CS PG 2 < 1G",
+        "SOLICIT PROST/OTHER PAYOR"
+      ],
+      "booking_datetime": "2026-06-30",
+      "facility_housing": "North Tower / 2W05",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/b100fea9-73fb-260f-ab58-eb68164e9a60",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26030557",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:00:56Z (UTC, as stated); fetched 2026-12-09T11:00:56-06:00",
+      "fetched_at": "2026-12-09T11:00:56-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2676433",
+          "charge": "EVADING ARREST DET CAUSE SBI",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2676433",
+          "bondAmount": 50000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "f2230871",
+          "charge": "INSUFFICIENT BOND - MAN DEL CS PG 2 OR 2-A >=4G<400G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "f2230871",
+          "bondAmount": 75000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2230872",
+          "charge": "INSUFFICIENT BOND - POSS CS PG 2 < 1G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2230872",
+          "bondAmount": 15000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2657067",
+          "charge": "SOLICIT PROST/OTHER PAYOR",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2657067",
+          "bondAmount": 50000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [],
+      "total_bond_amount": 190000.0,
+      "age_status": "24 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "JOHNSON, ATREYU",
+      "booking_number": "26027980",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1990-12-04",
+      "charges": [
+        "INSUFFICIENT BOND - AGG ASSAULT W/DEADLY WEAPON",
+        "PROBATION VIOLATION - EVADING ARREST DET W/VEH",
+        "PROBATION VIOLATION - THEFT PROP >=$750<$2,500",
+        "PROBATION VIOLATION - UNL CARRYING WEAPON ON ALCOHOL PREMISES"
+      ],
+      "booking_datetime": "2026-06-15",
+      "facility_housing": "North Tower / 2W04",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/dd000e9d-0589-4151-f86f-c5626442ad08",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26027980",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:01:00Z (UTC, as stated); fetched 2026-12-09T11:01:00-06:00",
+      "fetched_at": "2026-12-09T11:01:00-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2640926L",
+          "charge": "INSUFFICIENT BOND - AGG ASSAULT W/DEADLY WEAPON",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2640926L",
+          "bondAmount": 25000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2124370L",
+          "charge": "PROBATION VIOLATION - EVADING ARREST DET W/VEH",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2124370L",
+          "bondAmount": 25000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "M2304437G",
+          "charge": "PROBATION VIOLATION - THEFT PROP >=$750<$2,500",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "M2304437G",
+          "bondAmount": 1000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2124369L",
+          "charge": "PROBATION VIOLATION - UNL CARRYING WEAPON ON ALCOHOL PREMISES",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2124369L",
+          "bondAmount": 25000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [],
+      "total_bond_amount": 76000.0,
+      "age_status": "36 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "JOHNSON, REBAL",
+      "booking_number": "26054512",
+      "race": "White",
+      "sex": "Female",
+      "age_or_dob": "DOB 1971-01-24",
+      "charges": [
+        "INSUFFICIENT BOND - MAN DEL CS PG 1 >=4G<200G",
+        "PROBATION VIOLATION - MAN DEL CS PG 1 >=4G<200G"
+      ],
+      "booking_datetime": "2026-11-23",
+      "facility_housing": "Kays Tower / KT 04-H",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/c600ec95-019b-a3d0-0e96-98d2fa46b60b",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26054512",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:01:04Z (UTC, as stated); fetched 2026-12-09T11:01:04-06:00",
+      "fetched_at": "2026-12-09T11:01:04-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2512054",
+          "charge": "INSUFFICIENT BOND - MAN DEL CS PG 1 >=4G<200G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2512054",
+          "bondAmount": 100000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2031656L",
+          "charge": "PROBATION VIOLATION - MAN DEL CS PG 1 >=4G<200G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2031656L",
+          "bondAmount": 100000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [
+        {
+          "charge": "VIOLATION OF PROB POSS OF CONTROLLED SUB PG 1 GREATER THAN OR EQUAL TO 1G LESS THAN 4G",
+          "holdForAgency": "HOPKINS CO SO",
+          "warrantNumber": "7718D",
+          "magistrate": "",
+          "bondAmount": 150000.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 350000.0,
+      "age_status": "55 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "WILLIAMS, TASHAY",
+      "booking_number": "26032527",
+      "race": "Black",
+      "sex": "Female",
+      "age_or_dob": "DOB 1990-08-29",
+      "charges": [
+        "ASSAULT FAM/HOUSE MEM IMPEDE BREATH/CIRCULAT",
+        "INSUFFICIENT BOND - AGG ASSAULT W/DEADLY WEAPON",
+        "VIOL BOND/PROTECTIVE ORDER ASSAULT/STALK IAT"
+      ],
+      "booking_datetime": "2026-07-10",
+      "facility_housing": "North Tower / 7W09",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/cf0053b4-ccfc-e9fb-5c50-1c13d8449c25",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26032527",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:01:08Z (UTC, as stated); fetched 2026-12-09T11:01:08-06:00",
+      "fetched_at": "2026-12-09T11:01:08-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2634196",
+          "charge": "ASSAULT FAM/HOUSE MEM IMPEDE BREATH/CIRCULAT",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2634196",
+          "bondAmount": 0.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2633763Q",
+          "charge": "INSUFFICIENT BOND - AGG ASSAULT W/DEADLY WEAPON",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2633763Q",
+          "bondAmount": 50000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2634197",
+          "charge": "VIOL BOND/PROTECTIVE ORDER ASSAULT/STALK IAT",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2634197",
+          "bondAmount": 0.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [
+        {
+          "charge": "ASSAULT FAM/HOUSE MEM IMPEDE BREATH/CIRCULAT",
+          "holdForAgency": "SPECIAL PROGRAMS/ ELECTRONIC MONITORING",
+          "warrantNumber": "F2634196",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 50000.0,
+      "age_status": "36 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "BROWN, JURVIS",
+      "booking_number": "26056359",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1990-06-07",
+      "charges": [
+        "INSUFFICIENT BOND - EVADING ARREST DET W/PREV CONVICTION"
+      ],
+      "booking_datetime": "2026-12-07",
+      "facility_housing": "Kays Tower / KT 01-A",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/5d004c99-0eaa-bfb0-a004-f658a94ba24f",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26056359",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:01:12Z (UTC, as stated); fetched 2026-12-09T11:01:12-06:00",
+      "fetched_at": "2026-12-09T11:01:12-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2245453I",
+          "charge": "INSUFFICIENT BOND - EVADING ARREST DET W/PREV CONVICTION",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2245453I",
+          "bondAmount": 50000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [],
+      "total_bond_amount": 50000.0,
+      "age_status": "36 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "BROWN, JOHN",
+      "booking_number": "26053909",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1976-08-28",
+      "charges": [
+        "PROBATION VIOLATION - POSS CS PG 1/1-B <1G",
+        "PROBATION VIOLATION - POSS CS PG 1/1-B <1G"
+      ],
+      "booking_datetime": "2026-11-19",
+      "facility_housing": "North Tower / 6E01",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/7401679a-0e56-92be-8581-cba6e345bdba",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26053909",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:01:16Z (UTC, as stated); fetched 2026-12-09T11:01:16-06:00",
+      "fetched_at": "2026-12-09T11:01:16-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2430501Q",
+          "charge": "PROBATION VIOLATION - POSS CS PG 1/1-B <1G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2430501Q",
+          "bondAmount": 100000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2517070Q",
+          "charge": "PROBATION VIOLATION - POSS CS PG 1/1-B <1G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2517070Q",
+          "bondAmount": 100000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [
+        {
+          "charge": "POSS CS PG 1/1-B <1G",
+          "holdForAgency": "TDC SAFPF",
+          "warrantNumber": "F2517070",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 200000.0,
+      "age_status": "50 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "BROWN, JAYLON",
+      "booking_number": "26037870",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 2004-12-02",
+      "charges": [
+        "AGG ROBBERY",
+        "AGG ROBBERY",
+        "AGG ROBBERY",
+        "AGG ROBBERY"
+      ],
+      "booking_datetime": "2026-08-10",
+      "facility_housing": "North Tower / 7E03",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/c600a2b4-b1e1-9ff6-9de0-2b3c80498c58",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26037870",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:01:20Z (UTC, as stated); fetched 2026-12-09T11:01:20-06:00",
+      "fetched_at": "2026-12-09T11:01:20-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "f2647023",
+          "charge": "AGG ROBBERY",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "f2647023",
+          "bondAmount": 100000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2658663",
+          "charge": "AGG ROBBERY",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2658663",
+          "bondAmount": 100000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2658664",
+          "charge": "AGG ROBBERY",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2658664",
+          "bondAmount": 100000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2658665",
+          "charge": "AGG ROBBERY",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2658665",
+          "bondAmount": 100000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [
+        {
+          "charge": "ROBBERY",
+          "holdForAgency": "SPECIAL PROGRAMS/ ELECTRONIC MONITORING",
+          "warrantNumber": "F2658664",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 400000.0,
+      "age_status": "22 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "BROWN, JASON",
+      "booking_number": "25051884",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1986-09-08",
+      "charges": [
+        "MURDER"
+      ],
+      "booking_datetime": "2025-11-17",
+      "facility_housing": "North Tower / 5W10",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/c600ec95-019b-5f67-1551-f9d50d47917c",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/25051884",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:01:24Z (UTC, as stated); fetched 2026-12-09T11:01:24-06:00",
+      "fetched_at": "2026-12-09T11:01:24-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2577269",
+          "charge": "MURDER",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2577269",
+          "bondAmount": 75000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [
+        {
+          "charge": "PAROLE VIOLATION",
+          "holdForAgency": "TDC  PARDONS & PAROLE",
+          "warrantNumber": "06829788",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 75000.0,
+      "age_status": "40 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "BROWN, JODAWN",
+      "booking_number": "24005926",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 2002-12-01",
+      "charges": [
+        "CAPITAL MURDER BY TERROR THREAT/OTHER FELONY"
+      ],
+      "booking_datetime": "2024-02-14",
+      "facility_housing": "North Tower / 3W09",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/d70008b1-d826-d8af-e7f2-5d4dd64fb884",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/24005926",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:01:28Z (UTC, as stated); fetched 2026-12-09T11:01:28-06:00",
+      "fetched_at": "2026-12-09T11:01:28-06:00",
+      "ethnicity": "Unknown",
+      "charge_details": [
+        {
+          "chargeNumber": "F2423782",
+          "charge": "CAPITAL MURDER BY TERROR THREAT/OTHER FELONY",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2423782",
+          "bondAmount": 2000000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [
+        {
+          "charge": "CAPITAL  MURDER BY TERROR THREAT/OTHER FELONY",
+          "holdForAgency": "SPECIAL PROGRAMS/ ELECTRONIC MONITORING",
+          "warrantNumber": "F2423782",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 2000000.0,
+      "age_status": "24 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "BROWNOTTER, MICHAEL",
+      "booking_number": "26046147",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 1973-01-21",
+      "charges": [
+        "BURGLARY OF BUILDING",
+        "FAIL TO IDENTIFY FUGITIVE INTENT GIVE FALSE INFO",
+        "INDICTMENT - FAIL TO COMPLY SEX OFF DUTY TO REG W/PREV IAT"
+      ],
+      "booking_datetime": "2026-09-29",
+      "facility_housing": "North Tower / 4E08",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/ef0019a7-ff2e-366d-64b0-911ac54185a1",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26046147",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:01:32Z (UTC, as stated); fetched 2026-12-09T11:01:32-06:00",
+      "fetched_at": "2026-12-09T11:01:32-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2620767",
+          "charge": "BURGLARY OF BUILDING",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2620767",
+          "bondAmount": 10000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "M2620971",
+          "charge": "FAIL TO IDENTIFY FUGITIVE INTENT GIVE FALSE INFO",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "M2620971",
+          "bondAmount": 2500.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2076084Y",
+          "charge": "INDICTMENT - FAIL TO COMPLY SEX OFF DUTY TO REG W/PREV IAT",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2076084Y",
+          "bondAmount": 20000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [],
+      "total_bond_amount": 32500.0,
+      "age_status": "53 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "BROWN, MICHAEL",
+      "booking_number": "26029839",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 1978-07-27",
+      "charges": [
+        "MURDER"
+      ],
+      "booking_datetime": "2026-06-25",
+      "facility_housing": "North Tower / 7E01",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/0e960000-c104-d9e5-b1d9-df5a2c4bae0d",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26029839",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:01:36Z (UTC, as stated); fetched 2026-12-09T11:01:36-06:00",
+      "fetched_at": "2026-12-09T11:01:36-06:00",
+      "ethnicity": "Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2614241",
+          "charge": "MURDER",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2614241",
+          "bondAmount": 500000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [
+        {
+          "charge": "MURDER ",
+          "holdForAgency": "SPECIAL PROGRAMS/ ELECTRONIC MONITORING",
+          "warrantNumber": "F2614241",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 500000.0,
+      "age_status": "48 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "JONES, AVANTE",
+      "booking_number": "26055821",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 2002-01-31",
+      "charges": [
+        "PROBATION VIOLATION - THEFT OF FIREARM"
+      ],
+      "booking_datetime": "2026-12-03",
+      "facility_housing": "Kays Tower / KT 01-E",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/9f005cae-c039-560f-e039-c2792d4d82b7",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26055821",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:01:40Z (UTC, as stated); fetched 2026-12-09T11:01:40-06:00",
+      "fetched_at": "2026-12-09T11:01:40-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2276364R",
+          "charge": "PROBATION VIOLATION - THEFT OF FIREARM",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2276364R",
+          "bondAmount": 0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [
+        {
+          "charge": "THEFT PROP OVER $100 UNDER $750",
+          "holdForAgency": "COLLIN CO SO",
+          "warrantNumber": "0078641720",
+          "magistrate": "",
+          "bondAmount": 2500.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        },
+        {
+          "charge": "ASSAULT CAUSING BODILY INJ FAMILY MEMBER",
+          "holdForAgency": "COLLIN CO SO",
+          "warrantNumber": "0078832120",
+          "magistrate": "",
+          "bondAmount": 1000.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 3500.0,
+      "age_status": "24 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "JONES, ALVIN",
+      "booking_number": "26055524",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1974-02-19",
+      "charges": [
+        "CRIMINAL TRESPASS"
+      ],
+      "booking_datetime": "2026-12-01",
+      "facility_housing": "West Tower / 03P 03",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/c600ec95-019b-94fc-e5a2-75ce8549937c",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26055524",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:01:45Z (UTC, as stated); fetched 2026-12-09T11:01:45-06:00",
+      "fetched_at": "2026-12-09T11:01:45-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "M2662636",
+          "charge": "CRIMINAL TRESPASS",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "M2662636",
+          "bondAmount": 500.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [],
+      "total_bond_amount": 500.0,
+      "age_status": "52 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "JONES, ANTHONY",
+      "booking_number": "26001561",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1972-09-01",
+      "charges": [
+        "MAN DEL CS PG 1 >=1G<4G",
+        "MAN DEL CS PG 1 >=1G<4G",
+        "MAN DEL CS PG 2 OR 2-A >=4G<400G",
+        "POSS MARIJ <2OZ",
+        "RESIST ARREST SEARCH OR TRANSPORT",
+        "TAMPER/FABRICATE PHYS EVID W/INTENT TO IMPAIR"
+      ],
+      "booking_datetime": "2026-01-10",
+      "facility_housing": "Kays Tower / KT 01-I",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/c600ec95-019b-6175-8ae0-ece0f044b124",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26001561",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:01:48Z (UTC, as stated); fetched 2026-12-09T11:01:48-06:00",
+      "fetched_at": "2026-12-09T11:01:48-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2632784",
+          "charge": "MAN DEL CS PG 1 >=1G<4G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2632784",
+          "bondAmount": 30000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2632785",
+          "charge": "MAN DEL CS PG 1 >=1G<4G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2632785",
+          "bondAmount": 30000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2632783",
+          "charge": "MAN DEL CS PG 2 OR 2-A >=4G<400G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2632783",
+          "bondAmount": 30000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "M2632798",
+          "charge": "POSS MARIJ <2OZ",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "M2632798",
+          "bondAmount": 1000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "M2632797",
+          "charge": "RESIST ARREST SEARCH OR TRANSPORT",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "M2632797",
+          "bondAmount": 5000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2632786",
+          "charge": "TAMPER/FABRICATE PHYS EVID W/INTENT TO IMPAIR",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2632786",
+          "bondAmount": 30000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [
+        {
+          "charge": "POSS CS PG 1/1-B<1G",
+          "holdForAgency": "TARRANT CO SO",
+          "warrantNumber": "18309391",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 126000.0,
+      "age_status": "54 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "GARCIA, LUIS",
+      "booking_number": "26053566",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 1988-06-23",
+      "charges": [
+        "INSUFFICIENT BOND - CRIMINAL TRESPASS",
+        "INSUFFICIENT BOND - POSS CS PG 1/1-B <1G",
+        "THEFT PROP >=$100<$750"
+      ],
+      "booking_datetime": "2026-11-17",
+      "facility_housing": "Kays Tower / KT 02-C",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/a000b7a7-5c1d-ea2b-124f-837f304e9ef2",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26053566",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:01:52Z (UTC, as stated); fetched 2026-12-09T11:01:52-06:00",
+      "fetched_at": "2026-12-09T11:01:52-06:00",
+      "ethnicity": "Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "M2659552",
+          "charge": "INSUFFICIENT BOND - CRIMINAL TRESPASS",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "M2659552",
+          "bondAmount": 1500.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2613720S",
+          "charge": "INSUFFICIENT BOND - POSS CS PG 1/1-B <1G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2613720S",
+          "bondAmount": 0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "M2671003",
+          "charge": "THEFT PROP >=$100<$750",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "M2671003",
+          "bondAmount": 750.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [],
+      "total_bond_amount": 2250.0,
+      "age_status": "38 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "GARCIA BANEGAS, LUIS",
+      "booking_number": "26052265",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 1989-11-29",
+      "charges": [
+        "ASSAULT CAUSES BODILY INJURY FAMILY VIOLENCE",
+        "ASSAULT FAM/HOUSE MEM IMPEDE BREATH/CIRCULAT",
+        "POSS CS PG 1/1-B <1G"
+      ],
+      "booking_datetime": "2026-11-08",
+      "facility_housing": "North Tower / 6E10",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/dd00fcb4-cde7-9353-18ca-6067e24ebe50",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26052265",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:01:57Z (UTC, as stated); fetched 2026-12-09T11:01:59-06:00",
+      "fetched_at": "2026-12-09T11:01:59-06:00",
+      "ethnicity": "Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "M2661893",
+          "charge": "ASSAULT CAUSES BODILY INJURY FAMILY VIOLENCE",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "M2661893",
+          "bondAmount": 2000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2661364",
+          "charge": "ASSAULT FAM/HOUSE MEM IMPEDE BREATH/CIRCULAT",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2661364",
+          "bondAmount": 10000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2661365",
+          "charge": "POSS CS PG 1/1-B <1G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2661365",
+          "bondAmount": 1500.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [
+        {
+          "charge": "ILLEGAL ALIEN",
+          "holdForAgency": "IMMIGRATION",
+          "warrantNumber": "404239753",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 13500.0,
+      "age_status": "37 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "GARCIA CASTRO, LUIS",
+      "booking_number": "26042953",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 1985-10-01",
+      "charges": [
+        "THEFT FROM PERSON"
+      ],
+      "booking_datetime": "2026-09-09",
+      "facility_housing": "North Tower / 4E06",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/0e01c0b4-c952-8b60-2828-ab53ad40b7e1",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26042953",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:02:01Z (UTC, as stated); fetched 2026-12-09T11:02:02-06:00",
+      "fetched_at": "2026-12-09T11:02:02-06:00",
+      "ethnicity": "Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2659678",
+          "charge": "THEFT FROM PERSON",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2659678",
+          "bondAmount": 60000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [
+        {
+          "charge": "ILLEGAL ALIEN",
+          "holdForAgency": "IMMIGRATION",
+          "warrantNumber": "403626793",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        },
+        {
+          "charge": "THEFT FROM PERSON",
+          "holdForAgency": "SPECIAL PROGRAMS/ ELECTRONIC MONITORING",
+          "warrantNumber": "F2659678",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 60000.0,
+      "age_status": "41 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "MILLER, JERRELL",
+      "booking_number": "26056169",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1976-12-07",
+      "charges": [
+        "POSS CS PG 1/1-B <1G"
+      ],
+      "booking_datetime": "2026-12-05",
+      "facility_housing": "Kays Tower / KT 02-G",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/c600ec95-019b-f059-efb8-dfc92e4fa973",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26056169",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:02:06Z (UTC, as stated); fetched 2026-12-09T11:02:11-06:00",
+      "fetched_at": "2026-12-09T11:02:11-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2662099",
+          "charge": "POSS CS PG 1/1-B <1G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2662099",
+          "bondAmount": 60000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [],
+      "total_bond_amount": 60000.0,
+      "age_status": "50 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "DAVIS, AUSTIN",
+      "booking_number": "26054998",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1989-11-26",
+      "charges": [
+        "CRIMINAL MISCHIEF >=$100<$750",
+        "INSUFFICIENT BOND - POSS CS PG 1/1-B <1G"
+      ],
+      "booking_datetime": "2026-11-27",
+      "facility_housing": "Kays Tower / KT 02-I",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/8800049a-b5bf-c2c9-e224-445b6a49a0e8",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26054998",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:02:11Z (UTC, as stated); fetched 2026-12-09T11:02:11-06:00",
+      "fetched_at": "2026-12-09T11:02:11-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "M2626141",
+          "charge": "CRIMINAL MISCHIEF >=$100<$750",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "M2626141",
+          "bondAmount": 500.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2641466K",
+          "charge": "INSUFFICIENT BOND - POSS CS PG 1/1-B <1G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2641466K",
+          "bondAmount": 10000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [],
+      "total_bond_amount": 10500.0,
+      "age_status": "37 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "DAVIS, AARON",
+      "booking_number": "26051225",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1980-08-05",
+      "charges": [
+        "INSUFFICIENT BOND - POSS CS PG 1/1-B <1G",
+        "INSUFFICIENT BOND - POSS CS PG 1/1-B <1G"
+      ],
+      "booking_datetime": "2026-11-01",
+      "facility_housing": "Kays Tower / KT 02-D",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/c600ec95-019b-5388-5e63-c18fe348ae74",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26051225",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:02:15Z (UTC, as stated); fetched 2026-12-09T11:02:15-06:00",
+      "fetched_at": "2026-12-09T11:02:15-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2616849R",
+          "charge": "INSUFFICIENT BOND - POSS CS PG 1/1-B <1G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2616849R",
+          "bondAmount": 10000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2616884R",
+          "charge": "INSUFFICIENT BOND - POSS CS PG 1/1-B <1G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2616884R",
+          "bondAmount": 10000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [
+        {
+          "charge": "POSS CS PG 1/1-B <1G",
+          "holdForAgency": "SPECIAL PROGRAM",
+          "warrantNumber": "F2616849",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 20000.0,
+      "age_status": "46 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "DAVIS, ADRIAN",
+      "booking_number": "26018154",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1983-11-23",
+      "charges": [
+        "CONTINUOUS VIOLENCE AGAINST THE FAMILY",
+        "CONTINUOUS VIOLENCE AGAINST THE FAMILY",
+        "INSUFFICIENT BOND - CRIM TRESPASS HABIT/SHLTR/SUPRFUND/INFSTRT",
+        "INSUFFICIENT BOND - CRIM TRESPASS HABIT/SHLTR/SUPRFUND/INFSTRT",
+        "VIOL BOND/PROTECTIVE ORDER ASSAULT/STALK IAT"
+      ],
+      "booking_datetime": "2026-04-20",
+      "facility_housing": "North Tower / 4E01",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/c600ec95-019b-5c7a-10fb-38bc1947993c",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26018154",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:02:20Z (UTC, as stated); fetched 2026-12-09T11:02:20-06:00",
+      "fetched_at": "2026-12-09T11:02:20-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2624268",
+          "charge": "CONTINUOUS VIOLENCE AGAINST THE FAMILY",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2624268",
+          "bondAmount": 0.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2624454",
+          "charge": "CONTINUOUS VIOLENCE AGAINST THE FAMILY",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2624454",
+          "bondAmount": 50000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "M2447939",
+          "charge": "INSUFFICIENT BOND - CRIM TRESPASS HABIT/SHLTR/SUPRFUND/INFSTRT",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "M2447939",
+          "bondAmount": 3500.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "m2547578",
+          "charge": "INSUFFICIENT BOND - CRIM TRESPASS HABIT/SHLTR/SUPRFUND/INFSTRT",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "m2547578",
+          "bondAmount": 3500.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2624455",
+          "charge": "VIOL BOND/PROTECTIVE ORDER ASSAULT/STALK IAT",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2624455",
+          "bondAmount": 50000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [
+        {
+          "charge": "CONTINUOUS VIOLENCE AGAINST THE FAMILY",
+          "holdForAgency": "TDCJ",
+          "warrantNumber": "F2624268",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 107000.0,
+      "age_status": "43 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "RODRIGUEZEURAQUE, KENETH",
+      "booking_number": "26053550",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 2008-02-02",
+      "charges": [
+        "POSS CS PG 2 >= 1G<4G"
+      ],
+      "booking_datetime": "2026-11-17",
+      "facility_housing": "Kays Tower / KT 01-I",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/5b0005b5-d852-2168-e3cd-fb79f7408571",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26053550",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:02:23Z (UTC, as stated); fetched 2026-12-09T11:02:23-06:00",
+      "fetched_at": "2026-12-09T11:02:23-06:00",
+      "ethnicity": "Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2635175",
+          "charge": "POSS CS PG 2 >= 1G<4G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2635175",
+          "bondAmount": 7000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [
+        {
+          "charge": "ILLEGAL ALIEN",
+          "holdForAgency": "IMMIGRATION",
+          "warrantNumber": "404313416",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 7000.0,
+      "age_status": "18 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "RODRIGUEZYERO, LORENZO",
+      "booking_number": "26047895",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 1990-12-22",
+      "charges": [
+        "AGG ASSAULT W/DEADLY WEAPON"
+      ],
+      "booking_datetime": "2026-10-10",
+      "facility_housing": "Kays Tower / KT 02-F",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/2a01dfb4-60fc-98f2-4a89-a485014e86da",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26047895",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:02:28Z (UTC, as stated); fetched 2026-12-09T11:02:28-06:00",
+      "fetched_at": "2026-12-09T11:02:28-06:00",
+      "ethnicity": "Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2660583",
+          "charge": "AGG ASSAULT W/DEADLY WEAPON",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2660583",
+          "bondAmount": 25000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [],
+      "total_bond_amount": 25000.0,
+      "age_status": "35 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "RODRIGUEZRODRIGUEZ, LUIS",
+      "booking_number": "25043851",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 1988-10-25",
+      "charges": [
+        "SEXUAL ASSAULT"
+      ],
+      "booking_datetime": "2025-09-28",
+      "facility_housing": "North Tower / 6W09",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/250166b3-e77c-0774-5564-70aee5448b02",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/25043851",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:02:31Z (UTC, as stated); fetched 2026-12-09T11:02:31-06:00",
+      "fetched_at": "2026-12-09T11:02:31-06:00",
+      "ethnicity": "Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2559275",
+          "charge": "SEXUAL ASSAULT",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2559275",
+          "bondAmount": 50000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [
+        {
+          "charge": "SEXUAL ASSAULT",
+          "holdForAgency": "SPECIAL PROGRAMS/ ELECTRONIC MONITORING",
+          "warrantNumber": "F2559275",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        },
+        {
+          "charge": "ILLEGAL ALIEN",
+          "holdForAgency": "IMMIGRATION",
+          "warrantNumber": "400251726",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 50000.0,
+      "age_status": "38 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "MARTINEZ, MIGUEL",
+      "booking_number": "26056461",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 1984-12-26",
+      "charges": [
+        "INSUFFICIENT BOND - POSS CS PG 1/1-B <1G",
+        "INSUFFICIENT BOND - POSS CS PG 2 < 1G"
+      ],
+      "booking_datetime": "2026-12-07",
+      "facility_housing": "Kays Tower / KT 02-B",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/c600ec95-019b-8c35-6502-88fc174b8a66",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26056461",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:02:35Z (UTC, as stated); fetched 2026-12-09T11:02:35-06:00",
+      "fetched_at": "2026-12-09T11:02:35-06:00",
+      "ethnicity": "Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2655050T",
+          "charge": "INSUFFICIENT BOND - POSS CS PG 1/1-B <1G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2655050T",
+          "bondAmount": 2500.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2655051T",
+          "charge": "INSUFFICIENT BOND - POSS CS PG 2 < 1G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2655051T",
+          "bondAmount": 0.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [],
+      "total_bond_amount": 2500.0,
+      "age_status": "41 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "MARTINEZ, MARIO",
+      "booking_number": "26053199",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 1976-05-30",
+      "charges": [
+        "POSS CS PG 1/1-B <1G"
+      ],
+      "booking_datetime": "2026-11-14",
+      "facility_housing": "Kays Tower / KT 01-C",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/f700f5a2-d5bc-66c7-fc48-4ae8684fb6f3",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26053199",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:02:39Z (UTC, as stated); fetched 2026-12-09T11:02:39-06:00",
+      "fetched_at": "2026-12-09T11:02:39-06:00",
+      "ethnicity": "Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "f2661544",
+          "charge": "POSS CS PG 1/1-B <1G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "f2661544",
+          "bondAmount": 500.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [
+        {
+          "charge": "ILLEGAL ALIEN",
+          "holdForAgency": "IMMIGRATION",
+          "warrantNumber": "404302876",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 500.0,
+      "age_status": "50 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "MARTINEZ, MANUEL",
+      "booking_number": "26052507",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 1983-05-06",
+      "charges": [
+        "PROBATION VIOLATION - POSS CS PG 1/1-B >=1G<4G"
+      ],
+      "booking_datetime": "2026-11-10",
+      "facility_housing": "Kays Tower / KT 03-D",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/c600ec95-019b-eac1-abdb-0a1f0c4185e7",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26052507",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:02:44Z (UTC, as stated); fetched 2026-12-09T11:02:44-06:00",
+      "fetched_at": "2026-12-09T11:02:44-06:00",
+      "ethnicity": "Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2335183M",
+          "charge": "PROBATION VIOLATION - POSS CS PG 1/1-B >=1G<4G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2335183M",
+          "bondAmount": 100000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [],
+      "total_bond_amount": 100000.0,
+      "age_status": "43 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "MARTINEZ, MARIO",
+      "booking_number": "26046952",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 1972-08-05",
+      "charges": [
+        "INSUFFICIENT BOND - POSS CS PG 1/1-B <1G",
+        "POSS CS PG 1/1-B >=1G<4G"
+      ],
+      "booking_datetime": "2026-10-04",
+      "facility_housing": "West Tower / 09P 13",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/c600ec95-019b-292f-dced-1fdfd8478ff8",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26046952",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:02:48Z (UTC, as stated); fetched 2026-12-09T11:02:48-06:00",
+      "fetched_at": "2026-12-09T11:02:48-06:00",
+      "ethnicity": "Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2259962J",
+          "charge": "INSUFFICIENT BOND - POSS CS PG 1/1-B <1G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2259962J",
+          "bondAmount": 100000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "f2660391",
+          "charge": "POSS CS PG 1/1-B >=1G<4G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "f2660391",
+          "bondAmount": 3000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [],
+      "total_bond_amount": 103000.0,
+      "age_status": "54 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "MARTINEZ, MICHEAL",
+      "booking_number": "26046525",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 1980-12-20",
+      "charges": [
+        "POSS CS PG 1/1-B <1G",
+        "TAMPER/FABRICATE PHYS EVID W/INTENT TO IMPAIR"
+      ],
+      "booking_datetime": "2026-10-02",
+      "facility_housing": "North Tower / 4W10",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/c600ec95-019b-eecf-6883-6121fc46a336",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26046525",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:02:51Z (UTC, as stated); fetched 2026-12-09T11:02:51-06:00",
+      "fetched_at": "2026-12-09T11:02:51-06:00",
+      "ethnicity": "Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "f2631365",
+          "charge": "POSS CS PG 1/1-B <1G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "f2631365",
+          "bondAmount": 2500.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2631363",
+          "charge": "TAMPER/FABRICATE PHYS EVID W/INTENT TO IMPAIR",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2631363",
+          "bondAmount": 5000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [],
+      "total_bond_amount": 7500.0,
+      "age_status": "45 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "MARTINEZ , MARIO",
+      "booking_number": "26033882",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 1992-06-09",
+      "charges": [
+        "ABUSE OF CORPSE WITHOUT LEGAL AUTHORITY",
+        "AGG ASSAULT W/DEADLY WEAPON"
+      ],
+      "booking_datetime": "2026-07-17",
+      "facility_housing": "Kays Tower / KT 03-D",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/8800eaa9-2e97-e686-f0bd-fb90704a8d58",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26033882",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:02:55Z (UTC, as stated); fetched 2026-12-09T11:02:55-06:00",
+      "fetched_at": "2026-12-09T11:02:55-06:00",
+      "ethnicity": "Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2625151",
+          "charge": "ABUSE OF CORPSE WITHOUT LEGAL AUTHORITY",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2625151",
+          "bondAmount": 25000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2625146",
+          "charge": "AGG ASSAULT W/DEADLY WEAPON",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2625146",
+          "bondAmount": 150000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [],
+      "total_bond_amount": 175000.0,
+      "age_status": "34 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "MARTINEZ, MANUEL",
+      "booking_number": "26030690",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 1992-05-17",
+      "charges": [
+        "AGG ASSAULT W/DEADLY WEAPON",
+        "BENCH WARRANT - AGG KIDNAPPING BOD INJURY",
+        "BENCH WARRANT - AGG KIDNAPPING BOD INJURY",
+        "BENCH WARRANT - AGG ROBBERY",
+        "BENCH WARRANT - AGG ROBBERY"
+      ],
+      "booking_datetime": "2026-06-30",
+      "facility_housing": "North Tower / 2E06",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/f9009da5-08cc-0325-c1d2-07d81245ba92",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26030690",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:03:00Z (UTC, as stated); fetched 2026-12-09T11:03:00-06:00",
+      "fetched_at": "2026-12-09T11:03:00-06:00",
+      "ethnicity": "Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2471206",
+          "charge": "AGG ASSAULT W/DEADLY WEAPON",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2471206",
+          "bondAmount": 0.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2439809",
+          "charge": "BENCH WARRANT - AGG KIDNAPPING BOD INJURY",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2439809",
+          "bondAmount": 0.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2439810",
+          "charge": "BENCH WARRANT - AGG KIDNAPPING BOD INJURY",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2439810",
+          "bondAmount": 0.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2439811",
+          "charge": "BENCH WARRANT - AGG ROBBERY",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2439811",
+          "bondAmount": 0.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2439812",
+          "charge": "BENCH WARRANT - AGG ROBBERY",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2439812",
+          "bondAmount": 0.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [
+        {
+          "charge": "BENCH WRNT",
+          "holdForAgency": "TDC",
+          "warrantNumber": "02605529",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        },
+        {
+          "charge": "AGG ROBBERY",
+          "holdForAgency": "TDCJ",
+          "warrantNumber": "F2439811",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 0.0,
+      "age_status": "34 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "MARTINEZ, MARCO",
+      "booking_number": "25050655",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 1980-11-15",
+      "charges": [
+        "INDICTMENT - MURDER"
+      ],
+      "booking_datetime": "2025-11-09",
+      "facility_housing": "North Tower / 2W05",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/c600ec95-019b-9e1e-c38b-dba583419f0e",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/25050655",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:03:03Z (UTC, as stated); fetched 2026-12-09T11:03:03-06:00",
+      "fetched_at": "2026-12-09T11:03:03-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2377298J",
+          "charge": "INDICTMENT - MURDER",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2377298J",
+          "bondAmount": 0.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [],
+      "total_bond_amount": 0.0,
+      "age_status": "46 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "full_name": "MARTINEZ-MACIAS, MARIO",
+      "booking_number": "25012222",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 1988-02-04",
+      "charges": [
+        "AGG SEXUAL ASSAULT CHILD"
+      ],
+      "booking_datetime": "2025-03-23",
+      "facility_housing": "North Tower / 4E08",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/05017bb2-7e28-f29b-514c-ebe9614c9b84",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/25012222",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-09T17:03:07Z (UTC, as stated); fetched 2026-12-09T11:03:07-06:00",
+      "fetched_at": "2026-12-09T11:03:07-06:00",
+      "ethnicity": "Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2550802",
+          "charge": "AGG SEXUAL ASSAULT CHILD",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2550802",
+          "bondAmount": 100000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [
+        {
+          "charge": "ILLEGAL ALIEN",
+          "holdForAgency": "IMMIGRATION",
+          "warrantNumber": "398271747",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 100000.0,
+      "age_status": "38 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    }
+  ]
+}
