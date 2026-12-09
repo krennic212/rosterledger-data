@@ -137,8 +137,10 @@ def blank_record():
     return {k: ([] if k in ("charges", "prior_bookings") else "") for k in FIELDS}
 
 
-def write_output(slug, meta, records):
-    """Keep only records with BOTH a photo and a race shown on the official page."""
+def write_output(slug, meta, records, append=False):
+    """Keep only records with BOTH a photo and a race shown on the official page.
+    append=True: merge this batch into the existing work file (checkpointing / resume) and
+    sum the filter stats, so long runs keep their progress if interrupted."""
     placeholders = 0
     for r in records:  # embedded 'no photo' placeholder images do not count as a booking photo
         if r.get("_photo_raw") and is_placeholder(r["_photo_raw"]):
@@ -154,6 +156,15 @@ def write_output(slug, meta, records):
         if raw:
             r["photo_file"] = save_photo(slug, name, raw)
             r["photo_note"] = "photo embedded inline on the official page; one compressed JPEG stored in this repo"
+    path = os.path.join(out_dir(), f"{slug}.json")
+    if append and os.path.exists(path):
+        prev = json.load(open(path, encoding="utf-8"))
+        pm = prev.get("meta", {})
+        for k, v in (pm.get("minor_filter") or {}).items():
+            fstats[k] = fstats.get(k, 0) + v
+        placeholders += pm.get("dropped_placeholder_photo", 0)
+        dropped += pm.get("dropped_missing_photo_or_race", 0)
+        kept = prev.get("records", []) + kept
     # dedupe by booking_number + name
     seen, uniq = set(), []
     for r in kept:
@@ -167,7 +178,6 @@ def write_output(slug, meta, records):
     meta.update({"record_count": len(uniq), "dropped_missing_photo_or_race": dropped,
                  "minor_filter": fstats, "dropped_placeholder_photo": placeholders,
                  "generated_at": now_iso()})
-    path = os.path.join(out_dir(), f"{slug}.json")
     with open(path, "w") as f:
         json.dump({"meta": meta, "records": uniq}, f, indent=2, ensure_ascii=False)
     print(f"[{slug}] wrote {len(uniq)} records -> {path}")
@@ -269,3 +279,33 @@ def rotate(seq, step):
     """Daily rotation so each run covers a different slice: offset = day-ordinal * step."""
     off = (run_day().toordinal() * step) % len(seq)
     return seq[off:] + seq[:off]
+
+
+def checkpoint_keys(slug):
+    """booking_numbers already written to this run's work file (resume after interruption)."""
+    path = os.path.join(out_dir(), f"{slug}.json")
+    if not os.path.exists(path):
+        return set()
+    return {str(r.get("booking_number")) for r in json.load(open(path, encoding="utf-8")).get("records", [])}
+
+
+STATE = os.path.join(ROOT, "state", "rotation.json")
+
+
+def get_rotation(slug):
+    try:
+        return int(json.load(open(STATE)).get(slug, 0))
+    except Exception:
+        return 0
+
+
+def set_rotation(slug, pos):
+    os.makedirs(os.path.dirname(STATE), exist_ok=True)
+    try:
+        d = json.load(open(STATE))
+    except Exception:
+        d = {}
+    d[slug] = int(pos)
+    with open(STATE, "w") as f:
+        json.dump(d, f, indent=2, sort_keys=True)
+        f.write("\n")

@@ -19,7 +19,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 from common import (Fetcher, Blocked, ROBOTS, blank_record, now_iso, write_output,  # noqa
-                    write_status, verify_photo, SURNAME_POOL, rotate)
+                    write_status, verify_photo, SURNAME_POOL, known_keys, get_rotation, set_rotation)
 
 BASE = "https://www.dallascounty.org/jaillookup"
 API = BASE + "/api"
@@ -31,8 +31,8 @@ INITIALS = list("JMDCARSBTKLE")
 
 
 def query_plan():
-    """Each surname x every race option, rotating sex/initial. The plan is rotated by run date
-    (40 steps per day) so successive daily runs walk through the whole surname pool."""
+    """Each surname x every race option, rotating sex/initial (800 queries per cycle).
+    Position is persisted in state/rotation.json so runs walk through the whole pool."""
     init = itertools.cycle(INITIALS)
     sex = itertools.cycle(["M", "M", "F"])  # jail populations are mostly male
     plan = []
@@ -40,12 +40,12 @@ def query_plan():
         for race in RACES:
             plan.append({"firstName": next(init), "lastName": surname, "race": race, "sex": next(sex),
                          "dobMonth": "", "dobDay": "", "dobYear": ""})
-    yield from rotate(plan, 40)
+    return plan
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--max-queries", type=int, default=40)
+    ap.add_argument("--max-queries", type=int, default=200)
     ap.add_argument("--delay", type=float, default=4.0)
     a = ap.parse_args()
     slug = "dallas_county_tx"
@@ -53,9 +53,11 @@ def main():
     ok, robots_note = ROBOTS.check(API + "/search/name")
     status = {"jurisdiction": slug, "url": BASE + "/", "robots_note": robots_note,
               "method": "2: targeted surname search (plain HTTP), incomplete by design"}
-    hits, queries, stop = {}, 0, ""
+    hits, queries, stop, seen_only = {}, 0, "", []
     try:
-        for q in query_plan():
+        plan = query_plan()
+        pos = get_rotation(slug)
+        for q in plan[pos:] + plan[:pos]:
             if queries >= a.max_queries:
                 break
             queries += 1
@@ -65,7 +67,11 @@ def main():
                 continue
             for row in r.json().get("results") or []:
                 hits.setdefault(row["bookinNumber"], row)
-        print(f"[{slug}] {queries} queries, {len(hits)} distinct bookings")
+        set_rotation(slug, (pos + queries) % len(plan))
+        known = known_keys(slug)
+        seen_only = [str(bn) for bn in hits if str(bn) in known]
+        hits = {bn: v for bn, v in hits.items() if str(bn) not in known}
+        print(f"[{slug}] {queries} queries, {len(hits)} new bookings, {len(seen_only)} already stored")
         recs = []
         for bn in hits:
             r = f.get(f"{API}/defendant/{bn}", headers={"Accept": "application/json"})
@@ -100,11 +106,13 @@ def main():
         stop = f"stopped early: {e}"
         print(f"[{slug}] {stop}")
         recs = locals().get("recs", [])
+        if "pos" in locals() and "plan" in locals():
+            set_rotation(slug, (pos + queries) % len(plan))
     samples = [r["photo_url"] for r in recs if r["photo_url"]][:3]
     checks = {s: verify_photo(f, s) for s in samples}
     meta = {"jurisdiction": slug, "source_agency": AGENCY, "source_url": BASE + "/",
             "method": "targeted surname search (Census 2010 top surnames), incomplete by design",
-            "queries_made": queries, "robots_note": robots_note, "photo_url_sample_checks": checks,
+            "queries_made": queries, "seen_only": seen_only, "robots_note": robots_note, "photo_url_sample_checks": checks,
             "stop_reason": stop,
             "note": "Search form requires race and sex selections; race values in records are as returned by the official site, not inferred."}
     path, meta = write_output(slug, meta, recs)

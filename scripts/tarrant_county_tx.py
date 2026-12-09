@@ -21,7 +21,7 @@ from bs4 import BeautifulSoup
 
 sys.path.insert(0, os.path.dirname(__file__))
 from common import (Fetcher, Blocked, ROBOTS, blank_record, now_iso, write_output,  # noqa
-                    write_status, out_dir, SURNAME_POOL, rotate, known_keys, save_photo)
+                    write_status, out_dir, SURNAME_POOL, known_keys, checkpoint_keys, get_rotation, set_rotation)
 
 BASE = "https://inmatesearch.tarrantcounty.com"
 AGENCY = "Tarrant County Sheriff's Office (TX) - Inmate Search"
@@ -30,21 +30,26 @@ XHR = {"X-Requested-With": "XMLHttpRequest"}
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--max-queries", type=int, default=40)
-    ap.add_argument("--max-people", type=int, default=150)
+    ap.add_argument("--max-queries", type=int, default=200)
+    ap.add_argument("--max-people", type=int, default=500)
     ap.add_argument("--delay", type=float, default=3.0)
     a = ap.parse_args()
     slug = "tarrant_county_tx"
-    known = known_keys(slug)  # CIDs already stored (photo saved once; only last_seen is bumped)
+    known = known_keys(slug) | checkpoint_keys(slug)  # stored CIDs + this run's checkpoint (resume)
     seen_only = []
     f = Fetcher(delay=a.delay)
     ok, robots_note = ROBOTS.check(BASE + "/Home/GetSearchResults")
     status = {"jurisdiction": slug, "url": BASE + "/", "robots_note": robots_note,
               "method": "2: targeted surname search (plain HTTP), incomplete by design"}
     people, queries, stop, recs = {}, 0, "", []
+    meta_base = {"jurisdiction": slug, "source_agency": AGENCY, "source_url": BASE + "/", "robots_note": robots_note,
+                 "method": "targeted surname search (Census 2010 top-200 surnames, persisted rotation), incomplete by design"}
     try:
         f.get(BASE + "/")  # session cookie, same as a browser visit
-        for surname in rotate(SURNAME_POOL, 15):
+        pos = get_rotation(slug)  # persisted rotation position in state/rotation.json
+        pool = SURNAME_POOL[pos:] + SURNAME_POOL[:pos]
+        surnames_done = 0
+        for surname in pool:
             start = 0
             while queries < a.max_queries:
                 queries += 1
@@ -62,9 +67,11 @@ def main():
                             people.setdefault(row["CID"], row)
                 start += len(rows)
                 if not rows or start >= int(j.get("TotalRecordCount") or 0):
+                    surnames_done += 1
                     break
             if queries >= a.max_queries:
                 break
+        set_rotation(slug, (pos + surnames_done) % len(SURNAME_POOL))
         print(f"[{slug}] {queries} queries, {len(people)} new + {len(seen_only)} already-stored in-custody people")
         for cid, row in list(people.items())[: a.max_people]:
             url = f"{BASE}/Home/Details?CID={cid}"
@@ -105,8 +112,10 @@ def main():
             rec["source_last_updated"] = f"not stated on page; fetched {fetched}"
             rec["fetched_at"] = fetched
             recs.append(rec)
-            if len(recs) % 25 == 0:
-                print(f"[{slug}] {len(recs)} detail pages", flush=True)
+            if len(recs) >= 50:  # checkpoint (resume-safe)
+                write_output(slug, dict(meta_base, seen_only=seen_only), recs, append=True)
+                print(f"[{slug}] checkpoint +{len(recs)}", flush=True)
+                recs = []
     except Blocked as e:
         stop = f"stopped early: {e}"
         print(f"[{slug}] {stop}")
@@ -116,7 +125,7 @@ def main():
             "detail_pages_opened": len(recs), "max_people_cap": a.max_people,
             "robots_note": robots_note, "stop_reason": stop,
             "photo_note": "Photos are inline data URIs on the official detail page; one compressed copy per person at photos/tarrant_county_tx/<CID>.jpg. booking_number is the CID (stable key)."}
-    path, meta = write_output(slug, meta, recs)
+    path, meta = write_output(slug, meta, recs, append=True)
     status.update(status_="included" if meta["record_count"] else "skipped",
                   reason=("met all rules; name-search only, incomplete by design; photo inline (no separate URL)"
                           if meta["record_count"] else "no qualifying records") + (f"; {stop}" if stop else ""),

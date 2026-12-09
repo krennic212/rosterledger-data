@@ -63,7 +63,9 @@ Examples:
 
 ```
 pip install requests beautifulsoup4 pillow
-scripts/run_all.sh   # whole daily cycle: collect -> minor filter -> verify photos -> merge into master store
+scripts/run_full.sh  # full cycle: every roster in full, the whole Orange FL list, 200 name searches per site
+scripts/run_quick.sh # quick cycle (~15 min, safe every 6 h): bookings from the last 2 days, newest Orange bookings, small name-search caps
+# both: collect -> minor filter -> verify photos -> merge into master store
                      # -> summary/report/index/latest -> commit if changed -> push
 ```
 
@@ -81,4 +83,8 @@ Each collector can also be run on its own:
 | `scripts/verify_photos.py <slug>` | - | checks photo URLs return images; drops ones that do not |
 | `scripts/publish_latest.py` | - | rebuilds data/latest/ and index.json |
 
-Name searches use the 200 most common US surnames (Census 2010), rotated daily so each run covers a different slice, with at least 3 to 4 seconds between requests and about 40 queries per site. They stop at the first rate limit, block or captcha.
+Name searches use the 200 most common US surnames (Census 2010), walked in order with the position saved in state/rotation.json so each run continues where the last stopped, with 3 to 4 seconds between requests and up to 200 queries per site per full run. They stop at the first rate limit, block or captcha.
+
+## Resume safety
+
+Runs never wipe `work/<date>/`. Long collectors (Orange FL, Tarrant, Tyler New World sites) checkpoint every 50 people and skip people already checkpointed that day, so an interrupted run keeps its progress. At the start of each run, any earlier day's collected but unmerged work is merged first. A lock file stops two runs from overlapping.

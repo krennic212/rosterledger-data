@@ -19,7 +19,8 @@ from bs4 import BeautifulSoup
 
 sys.path.insert(0, os.path.dirname(__file__))
 from common import (Fetcher, Blocked, ROBOTS, blank_record, now_iso, write_output,  # noqa
-                    write_status, verify_photo)
+                    write_status, verify_photo, out_dir)
+import datetime
 
 
 def page_url(list_url, n):
@@ -97,8 +98,27 @@ def parse_detail(html, url, agency, fetched):
     return rec
 
 
-def run_site(site, delay, max_people):
+def done_urls(slug):
+    path = os.path.join(out_dir(), f"{slug}.json")
+    if not os.path.exists(path):
+        return set()
+    return {r.get("record_url") for r in json.load(open(path, encoding="utf-8")).get("records", [])}
+
+
+def with_since(list_url, since_days):
+    """Quick mode: the official form's BookingFromDate filter (newest bookings only)."""
+    if not since_days:
+        return list_url
+    d = (datetime.date.today() - datetime.timedelta(days=since_days)).strftime("%m/%d/%Y")
+    p = urlparse(list_url)
+    q = {k: v[0] for k, v in parse_qs(p.query).items()}
+    q["BookingFromDate"] = d
+    return urlunparse(p._replace(query=urlencode(q)))
+
+
+def run_site(site, delay, max_people, since_days=0):
     slug = site["slug"]
+    site = dict(site, list_url=with_since(site["list_url"], since_days))
     f = Fetcher(delay=delay)
     ok, robots_note = ROBOTS.check(site["list_url"])
     status = {"jurisdiction": slug, "url": site["list_url"], "method": "1: full public roster (plain HTTP)",
@@ -121,12 +141,17 @@ def run_site(site, delay, max_people):
             if n > 200:
                 break
         print(f"[{slug}] {len(links)} people on {n-1} roster pages")
+        done = done_urls(slug)  # resume: skip people already checkpointed today
+        todo = [u for u in links if u not in done][: max_people or None]
         recs = []
-        for i, u in enumerate(links[: max_people or None]):
+        for i, u in enumerate(todo):
             r = f.get(u)
             recs.append(parse_detail(r.text, u, site["agency"], now_iso()))
-            if i % 25 == 0:
-                print(f"[{slug}] {i+1}/{len(links)}", flush=True)
+            if len(recs) >= 50:  # checkpoint
+                write_output(slug, {"jurisdiction": slug, "source_agency": site["agency"],
+                                    "source_url": site["list_url"], "robots_note": robots_note}, recs, append=True)
+                print(f"[{slug}] checkpoint {i+1}/{len(todo)}", flush=True)
+                recs = []
     except Blocked as e:
         stop_reason = f"stopped early: {e}"
         print(f"[{slug}] {stop_reason}")
@@ -134,10 +159,11 @@ def run_site(site, delay, max_people):
     samples = [r["photo_url"] for r in recs if r.get("photo_url")][:3]
     checks = [verify_photo(f, s) for s in samples]
     meta = {"jurisdiction": slug, "source_agency": site["agency"], "source_url": site["list_url"],
-            "method": "full public in-custody roster + official detail pages (plain HTTP)",
+            "method": ("in-custody roster filtered to bookings in the last %d days (quick run)" % since_days if since_days
+                       else "full public in-custody roster + official detail pages (plain HTTP)"),
             "robots_note": robots_note, "roster_people_listed": len(links),
             "photo_url_sample_checks": dict(zip(samples, checks)), "stop_reason": stop_reason}
-    path, meta = write_output(slug, meta, recs)
+    path, meta = write_output(slug, meta, recs, append=True)
     status.update(status_="included" if meta["record_count"] else "skipped",
                   reason=("met all rules" if meta["record_count"] else "no records with photo+race")
                   + (f"; {stop_reason}" if stop_reason else ""),
@@ -150,11 +176,12 @@ def main():
     ap.add_argument("slugs", nargs="*")
     ap.add_argument("--delay", type=float, default=2.5)
     ap.add_argument("--max-people", type=int, default=0)
+    ap.add_argument("--since-days", type=int, default=0, help="quick mode: only bookings from the last N days")
     a = ap.parse_args()
     sites = json.load(open(os.path.join(os.path.dirname(__file__), "sites_tyler_newworld.json")))
     for s in sites:
         if not a.slugs or s["slug"] in a.slugs:
-            run_site(s, a.delay, a.max_people)
+            run_site(s, a.delay, a.max_people, a.since_days)
 
 
 if __name__ == "__main__":

@@ -22,7 +22,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from common import MASTER, ROOT, out_dir, run_date, now_iso  # noqa
+from common import MASTER, ROOT, out_dir, run_date, now_iso, is_placeholder  # noqa
 
 MAX_BYTES = 19 * 1024 * 1024
 
@@ -123,6 +123,10 @@ def main():
         merged_now = []
         for r in run["records"]:
             k = key_of(r)
+            pf = r.get("photo_file")
+            if pf and (not os.path.exists(os.path.join(ROOT, pf))
+                       or is_placeholder(open(os.path.join(ROOT, pf), "rb").read())):
+                continue  # stored photo missing or a 'no photo' placeholder: does not meet the photo rule
             if k in where:
                 n, i = where[k]
                 old = shards[n]["records"][i]
