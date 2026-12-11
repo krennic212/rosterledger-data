@@ -5,35 +5,35 @@
     "source_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000?InCustody=True",
     "method": "full public in-custody roster + official detail pages (plain HTTP)",
     "robots_note": "no robots.txt (404) at https://cadwebview.acso-oh.us; path allowed for *",
-    "roster_people_listed": 176,
+    "roster_people_listed": 170,
     "photo_url_sample_checks": {
-      "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90AWFD?type=Full": "ok image/jpeg 43830 bytes",
-      "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90B43S?type=Full": "ok image/jpeg 63847 bytes",
-      "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90AWT5?type=Full": "ok image/jpeg 42380 bytes"
+      "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90B4TV?type=Full": "ok image/jpeg 30182 bytes",
+      "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90ALDD?type=Full": "ok image/jpeg 39825 bytes",
+      "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90B20R?type=Full": "ok image/jpeg 24300 bytes"
     },
     "stop_reason": "",
-    "run_date": "2026-12-10",
-    "record_count": 175,
-    "dropped_missing_photo_or_race": 1,
+    "run_date": "2026-12-11",
+    "record_count": 168,
+    "dropped_missing_photo_or_race": 2,
     "minor_filter": {
-      "input": 175,
-      "kept": 175,
+      "input": 168,
+      "kept": 168,
       "dropped_minor_as_of_run_date": 0,
       "dropped_marked_juvenile_or_expunged": 0,
       "kept_no_age_or_dob": 0,
       "kept_only_because_of_as_of_rule": 0
     },
     "dropped_placeholder_photo": 0,
-    "generated_at": "2026-12-10T02:16:05-06:00",
-    "records_in_this_run": 175,
-    "master_record_count": 177,
+    "generated_at": "2026-12-11T02:20:20-06:00",
+    "records_in_this_run": 168,
+    "master_record_count": 184,
     "master_shards": [
       "data/records/allen_county_oh/allen_county_oh_0001.json"
     ],
     "note": "Pointer copy: the records collected in the newest run (no photo copies). The full accumulated set is in master_shards.",
     "part": 1,
     "parts": 1,
-    "part_record_count": 175
+    "part_record_count": 168
   },
   "records": [
     {
@@ -61,7 +61,7 @@
       "classification": "",
       "age_status": "33 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Ansel, Kenneth Leroy",
@@ -88,7 +88,7 @@
       "classification": "",
       "age_status": "32 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Bagley, Danetta Katrice",
@@ -118,7 +118,7 @@
       "classification": "",
       "age_status": "36 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Bagley, Lovante Degolia",
@@ -148,71 +148,7 @@
       "classification": "",
       "age_status": "20 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
-    },
-    {
-      "full_name": "Battle, Joselyn Regin",
-      "booking_number": "2026-00003171",
-      "race": "B - Black",
-      "sex": "F - Female",
-      "age_or_dob": "DOB 04/03/1990; Age 36",
-      "charges": [
-        "Failure to Stop After Accident - Private Property (Non Moving Violation; Hold for court or bond)"
-      ],
-      "booking_datetime": "12/9/2026 10:33 AM",
-      "facility_housing": "",
-      "photo_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90B97I?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-58006",
-      "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-10T02:08:50-06:00",
-      "fetched_at": "2026-12-10T02:08:50-06:00",
-      "subject_number": "30318",
-      "photo_date": "12/9/2026 11:14 AM",
-      "arresting_or_origin_agency": "",
-      "total_bond": "$5,000.00",
-      "prisoner_type": "",
-      "classification": "",
-      "age_status": "36 as of 2026-12-10 (from DOB)",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
-    },
-    {
-      "full_name": "Baumgartner, Luke Anthony",
-      "booking_number": "2026-00003058",
-      "race": "W - White",
-      "sex": "M - Male",
-      "age_or_dob": "DOB 10/11/1995; Age 31",
-      "charges": [
-        "ILLEGAL USE OF A MINOR IN NUDITY ORIENTED MATERIAL OR PERFORMANCE-PHOTOGRAPH OR TRANSFER (Felony; Hold for transport to ODRC)"
-      ],
-      "booking_datetime": "11/24/2026 4:08 PM",
-      "facility_housing": "",
-      "photo_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90B6RZ?type=Full",
-      "prior_bookings": [
-        {
-          "booking_number": "2026-00002871",
-          "booking_datetime": "11/2/2026 7:14 PM",
-          "release_date": "11/3/2026 1:48 PM",
-          "charges": [
-            "ILLEGAL USE OF A MINOR IN NUDITY ORIENTED MATERIAL OR PERFORMANCE-POSSESS, VIEW (Felony; Bond Posted)",
-            "ILLEGAL USE OF A MINOR IN NUDITY ORIENTED MATERIAL OR PERFORMANCE-PHOTOGRAPH OR TRANSFER (Felony; Bond Posted)"
-          ]
-        }
-      ],
-      "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-70303",
-      "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:18:46-06:00",
-      "fetched_at": "2026-12-09T12:18:46-06:00",
-      "subject_number": "36734",
-      "photo_date": "11/24/2026 5:00 PM",
-      "arresting_or_origin_agency": "",
-      "total_bond": "$0.00",
-      "prisoner_type": "",
-      "classification": "",
-      "age_status": "31 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Bautista, Ruben nmn",
@@ -240,7 +176,7 @@
       "classification": "",
       "age_status": "31 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Bell-Sanders, Andre Damere",
@@ -268,7 +204,7 @@
       "classification": "",
       "age_status": "22 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Bergman, Hanna Marie",
@@ -295,7 +231,34 @@
       "classification": "",
       "age_status": "32 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
+    },
+    {
+      "full_name": "Best, Janea Christine",
+      "booking_number": "2026-00003188",
+      "race": "W - White",
+      "sex": "F - Female",
+      "age_or_dob": "DOB 07/27/1986; Age 40",
+      "charges": [
+        "FAILURE TO APPEAR; ISSUANCE OF WARRANT (Hold for court or bond)"
+      ],
+      "booking_datetime": "12/11/2026 2:28 AM",
+      "facility_housing": "",
+      "photo_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K908RQI?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-31093",
+      "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-11T02:13:27-06:00",
+      "fetched_at": "2026-12-11T02:13:27-06:00",
+      "subject_number": "17276",
+      "photo_date": "8/21/2025 8:16 PM",
+      "arresting_or_origin_agency": "",
+      "total_bond": "$500.00",
+      "prisoner_type": "",
+      "classification": "",
+      "age_status": "40 as of 2026-12-11 (from DOB)",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Blakeley, Benjamin James",
@@ -323,7 +286,7 @@
       "classification": "",
       "age_status": "41 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Bowens, Kahleel Artese",
@@ -349,17 +312,17 @@
       ],
       "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-65923",
       "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-10T02:09:05-06:00",
-      "fetched_at": "2026-12-10T02:09:05-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-11T02:13:32-06:00",
+      "fetched_at": "2026-12-11T02:13:32-06:00",
       "subject_number": "34345",
       "photo_date": "12/9/2026 1:07 PM",
       "arresting_or_origin_agency": "",
       "total_bond": "$0.00",
       "prisoner_type": "",
       "classification": "",
-      "age_status": "19 as of 2026-12-10 (from DOB)",
+      "age_status": "19 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Boyd, Aaron Tavares",
@@ -387,7 +350,7 @@
       "classification": "",
       "age_status": "49 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Brooks, Ontra Lamar",
@@ -416,7 +379,7 @@
       "classification": "",
       "age_status": "58 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Burge, Kyleil Kildare",
@@ -444,7 +407,7 @@
       "classification": "",
       "age_status": "22 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Burris, Steven J. Junior",
@@ -471,7 +434,7 @@
       "classification": "",
       "age_status": "53 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Burse, Syyeer Sadique Rashad",
@@ -501,7 +464,7 @@
       "classification": "",
       "age_status": "20 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Cage, David Dyshell",
@@ -528,34 +491,7 @@
       "classification": "",
       "age_status": "47 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
-    },
-    {
-      "full_name": "Campbell, Jaron Dwayne",
-      "booking_number": "2026-00002942",
-      "race": "B - Black",
-      "sex": "M - Male",
-      "age_or_dob": "DOB 06/04/2006; Age 20",
-      "charges": [
-        "CRIMINAL MISCHIEF (Misdemeanor; Convicted)"
-      ],
-      "booking_datetime": "11/10/2026 4:08 PM",
-      "facility_housing": "",
-      "photo_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90B4BL?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-56769",
-      "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:19:14-06:00",
-      "fetched_at": "2026-12-09T12:19:14-06:00",
-      "subject_number": "29649",
-      "photo_date": "11/10/2026 4:50 PM",
-      "arresting_or_origin_agency": "",
-      "total_bond": "$20,000.00",
-      "prisoner_type": "",
-      "classification": "",
-      "age_status": "20 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Cason, Justin Kyle",
@@ -583,7 +519,7 @@
       "classification": "",
       "age_status": "37 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Cazares, Shasta Marie",
@@ -610,7 +546,7 @@
       "classification": "",
       "age_status": "40 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Chandler, Anthony Dawon",
@@ -638,7 +574,7 @@
       "classification": "",
       "age_status": "40 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Clark, Patricia Margaret",
@@ -647,7 +583,7 @@
       "sex": "F - Female",
       "age_or_dob": "DOB 07/10/1965; Age 61",
       "charges": [
-        "FELONIOUS ASSAULT (Felony; Hold for LPD/Bond)"
+        "FELONIOUS ASSAULT (Felony; BOGJ)"
       ],
       "booking_datetime": "12/4/2026 4:39 PM",
       "facility_housing": "",
@@ -655,17 +591,17 @@
       "prior_bookings": [],
       "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-70737",
       "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:19:24-06:00",
-      "fetched_at": "2026-12-09T12:19:24-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-11T02:13:57-06:00",
+      "fetched_at": "2026-12-11T02:13:57-06:00",
       "subject_number": "36931",
       "photo_date": "12/4/2026 7:13 PM",
       "arresting_or_origin_agency": "",
       "total_bond": "$200,085.00",
       "prisoner_type": "",
       "classification": "",
-      "age_status": "61 as of 2026-12-09 (from DOB)",
+      "age_status": "61 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Cloud, Frederick Eugene Junior",
@@ -683,17 +619,17 @@
       "prior_bookings": [],
       "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-33578",
       "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-10T02:09:35-06:00",
-      "fetched_at": "2026-12-10T02:09:35-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-11T02:14:00-06:00",
+      "fetched_at": "2026-12-11T02:14:00-06:00",
       "subject_number": "18579",
       "photo_date": "12/6/2026 4:35 AM",
       "arresting_or_origin_agency": "",
       "total_bond": "$0.00",
       "prisoner_type": "",
       "classification": "",
-      "age_status": "23 as of 2026-12-10 (from DOB)",
+      "age_status": "23 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Clowers, William Cody",
@@ -720,34 +656,7 @@
       "classification": "",
       "age_status": "44 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
-    },
-    {
-      "full_name": "Cockrell, Martin Leavon",
-      "booking_number": "2026-00003154",
-      "race": "B - Black",
-      "sex": "M - Male",
-      "age_or_dob": "DOB 02/08/1994; Age 32",
-      "charges": [
-        "AGGRAVATED BURGLARY - INFLICT HARM (Felony; Hold for court or bond)"
-      ],
-      "booking_datetime": "12/7/2026 12:26 PM",
-      "facility_housing": "",
-      "photo_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90B8US?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-13145",
-      "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:11:20-06:00",
-      "fetched_at": "2026-12-09T12:11:20-06:00",
-      "subject_number": "7934",
-      "photo_date": "12/7/2026 12:47 PM",
-      "arresting_or_origin_agency": "",
-      "total_bond": "$100,085.00",
-      "prisoner_type": "",
-      "classification": "",
-      "age_status": "32 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Cole, Mark Jerome",
@@ -785,7 +694,7 @@
       "classification": "",
       "age_status": "46 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Cook, Travis Wayne",
@@ -812,7 +721,7 @@
       "classification": "",
       "age_status": "32 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Cotton, Markevion Lavell",
@@ -844,7 +753,36 @@
       "classification": "",
       "age_status": "19 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
+    },
+    {
+      "full_name": "Cox, Owen David",
+      "booking_number": "2026-00003186",
+      "race": "W - White",
+      "sex": "M - Male",
+      "age_or_dob": "DOB 11/08/1995; Age 31",
+      "charges": [
+        "CRIMINAL TRESPASS (Misdemeanor; Hold for court or bond)",
+        "CRIMINAL TRESPASS (Misdemeanor; Hold for court or bond)",
+        "CRIMINAL TRESPASS (Misdemeanor; Hold for court or bond)"
+      ],
+      "booking_datetime": "12/10/2026 11:41 PM",
+      "facility_housing": "",
+      "photo_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90B9HV?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-46551",
+      "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-11T02:14:12-06:00",
+      "fetched_at": "2026-12-11T02:14:12-06:00",
+      "subject_number": "24514",
+      "photo_date": "12/11/2026 2:34 AM",
+      "arresting_or_origin_agency": "",
+      "total_bond": "$15,000.00",
+      "prisoner_type": "",
+      "classification": "",
+      "age_status": "31 as of 2026-12-11 (from DOB)",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Crisp, George Manuel Junior",
@@ -871,7 +809,7 @@
       "classification": "",
       "age_status": "72 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Dade, Saif Dayjohn",
@@ -899,7 +837,7 @@
       "classification": "",
       "age_status": "28 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Daniel, Cheyenna Chemere",
@@ -930,7 +868,7 @@
       "classification": "",
       "age_status": "39 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Davis, Branden Michael",
@@ -961,7 +899,7 @@
       "classification": "",
       "age_status": "34 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Deberry, Andrew Thomas Junior",
@@ -992,7 +930,7 @@
       "classification": "",
       "age_status": "31 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Dershem, Zylin",
@@ -1020,7 +958,7 @@
       "classification": "",
       "age_status": "19 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Drake, Kiree Lamont",
@@ -1064,7 +1002,7 @@
       "classification": "",
       "age_status": "29 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Dreffer, Lindsay Ann",
@@ -1093,7 +1031,7 @@
       "classification": "",
       "age_status": "43 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Dunn, Michael Anthony",
@@ -1120,7 +1058,7 @@
       "classification": "",
       "age_status": "39 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Edwards, Brady Matthews",
@@ -1150,7 +1088,7 @@
       "classification": "",
       "age_status": "29 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Eschedor, Jerry Lynn Junior",
@@ -1177,7 +1115,7 @@
       "classification": "",
       "age_status": "57 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Estrada, Ernesto Ezequiel",
@@ -1204,7 +1142,7 @@
       "classification": "",
       "age_status": "36 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Farmer, Amber Lynn",
@@ -1234,34 +1172,7 @@
       "classification": "",
       "age_status": "36 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
-    },
-    {
-      "full_name": "Folk, Mitchell James Junior",
-      "booking_number": "2026-00003102",
-      "race": "W - White",
-      "sex": "M - Male",
-      "age_or_dob": "DOB 09/09/1996; Age 30",
-      "charges": [
-        "Probation Violation (Felony; Hold for APA)"
-      ],
-      "booking_datetime": "12/2/2026 9:42 AM",
-      "facility_housing": "",
-      "photo_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90B7Z1?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-76466",
-      "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:20:06-06:00",
-      "fetched_at": "2026-12-09T12:20:06-06:00",
-      "subject_number": "40103",
-      "photo_date": "12/2/2026 10:23 AM",
-      "arresting_or_origin_agency": "",
-      "total_bond": "$0.00",
-      "prisoner_type": "",
-      "classification": "",
-      "age_status": "30 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Ford, William Glenn Junior",
@@ -1270,6 +1181,7 @@
       "sex": "M - Male",
       "age_or_dob": "DOB 07/13/1976; Age 50",
       "charges": [
+        "Probation Violation (Felony; Hold for APA)",
         "Possession of Schedule I or II >or= 100 x Bulk (Felony; Hold for court/No bond)"
       ],
       "booking_datetime": "12/9/2026 9:37 PM",
@@ -1278,17 +1190,17 @@
       "prior_bookings": [],
       "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-78247",
       "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-10T02:10:26-06:00",
-      "fetched_at": "2026-12-10T02:10:26-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-11T02:14:47-06:00",
+      "fetched_at": "2026-12-11T02:14:47-06:00",
       "subject_number": "41061",
       "photo_date": "12/9/2026 10:19 PM",
       "arresting_or_origin_agency": "",
       "total_bond": "$0.00",
       "prisoner_type": "",
       "classification": "",
-      "age_status": "50 as of 2026-12-10 (from DOB)",
+      "age_status": "50 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Foust, Christopher Matthew",
@@ -1315,7 +1227,7 @@
       "classification": "",
       "age_status": "26 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Fout, Jasper Tamas",
@@ -1348,7 +1260,7 @@
       "classification": "",
       "age_status": "32 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Franklin, Marken Deshon",
@@ -1375,7 +1287,7 @@
       "classification": "",
       "age_status": "54 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Freeman, Juan Enrique",
@@ -1407,7 +1319,7 @@
       "classification": "",
       "age_status": "59 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Fulmer, Justin Jamaal",
@@ -1435,7 +1347,7 @@
       "classification": "",
       "age_status": "39 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Gallagher, Liam Thomas",
@@ -1462,7 +1374,7 @@
       "classification": "",
       "age_status": "20 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Gibson, Joseph Lincoln",
@@ -1491,7 +1403,7 @@
       "classification": "",
       "age_status": "37 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Gilbert, Vonda Lou",
@@ -1519,7 +1431,7 @@
       "classification": "",
       "age_status": "62 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Gilcrease, Javionte Lavon",
@@ -1550,7 +1462,7 @@
       "classification": "",
       "age_status": "28 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Godsey, Kevin Davahon",
@@ -1578,7 +1490,7 @@
       "classification": "",
       "age_status": "30 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Gordon, Jarius Tyrell",
@@ -1606,7 +1518,7 @@
       "classification": "",
       "age_status": "19 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Green, Damien T",
@@ -1633,7 +1545,7 @@
       "classification": "",
       "age_status": "49 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Griffin Jr, Tobias Brondre",
@@ -1663,7 +1575,7 @@
       "classification": "",
       "age_status": "27 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Griggs, Kenneth Michael Alan",
@@ -1690,7 +1602,7 @@
       "classification": "",
       "age_status": "19 as of 2026-12-10 (from DOB)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Guice, William Clark",
@@ -1717,36 +1629,7 @@
       "classification": "",
       "age_status": "50 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
-    },
-    {
-      "full_name": "Gunn, Jerome Lindell",
-      "booking_number": "2026-00002124",
-      "race": "B - Black",
-      "sex": "M - Male",
-      "age_or_dob": "DOB 02/08/1981; Age 45",
-      "charges": [
-        "THEFT (Misdemeanor; Time Served)",
-        "Assault (Misdemeanor; Time Served)",
-        "Strangulation- Risk of Serious harm (F3) (Felony; Hold for transport to ODRC)"
-      ],
-      "booking_datetime": "8/14/2026 2:52 AM",
-      "facility_housing": "",
-      "photo_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90AN2T?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-1605",
-      "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:20:39-06:00",
-      "fetched_at": "2026-12-09T12:20:39-06:00",
-      "subject_number": "366",
-      "photo_date": "8/14/2026 3:58 AM",
-      "arresting_or_origin_agency": "",
-      "total_bond": "$0.00",
-      "prisoner_type": "",
-      "classification": "",
-      "age_status": "45 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Hagood, Shawn Maurice",
@@ -1773,7 +1656,7 @@
       "classification": "",
       "age_status": "59 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Hardesty, Jacob Franklin",
@@ -1801,7 +1684,7 @@
       "classification": "",
       "age_status": "29 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Harris, Brian Michael",
@@ -1828,7 +1711,7 @@
       "classification": "",
       "age_status": "24 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Harris, Morgan Denzel-Cody",
@@ -1856,7 +1739,7 @@
       "classification": "",
       "age_status": "32 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Harvey, Shanita Shonta",
@@ -1883,7 +1766,7 @@
       "classification": "",
       "age_status": "37 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Hawkins, Darvin Dee",
@@ -1920,7 +1803,7 @@
       "classification": "",
       "age_status": "58 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Hillyard, Fredrick Lloyd Second",
@@ -1949,7 +1832,7 @@
       "classification": "",
       "age_status": "35 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Hirn, Brandon Karl",
@@ -1977,7 +1860,7 @@
       "classification": "",
       "age_status": "42 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Holt, Milo Burns Junior",
@@ -2004,7 +1887,7 @@
       "classification": "",
       "age_status": "28 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Horton, Kyle Lamonte",
@@ -2031,7 +1914,7 @@
       "classification": "",
       "age_status": "50 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Howard, Ahmad Edward",
@@ -2061,7 +1944,7 @@
       "classification": "",
       "age_status": "19 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Huff, April Marie",
@@ -2088,7 +1971,7 @@
       "classification": "",
       "age_status": "44 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Hullinger, Thomas Michael",
@@ -2129,10 +2012,10 @@
       "classification": "",
       "age_status": "31 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
-      "full_name": "Hurley, Malachi Ty Rees",
+      "full_name": "Hurley, Malachi Tyrese",
       "booking_number": "2026-00003174",
       "race": "B - Black",
       "sex": "M - Male",
@@ -2146,17 +2029,17 @@
       "prior_bookings": [],
       "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-66688",
       "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-10T02:11:40-06:00",
-      "fetched_at": "2026-12-10T02:11:40-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-11T02:16:00-06:00",
+      "fetched_at": "2026-12-11T02:16:00-06:00",
       "subject_number": "34663",
       "photo_date": "12/9/2026 3:40 PM",
       "arresting_or_origin_agency": "",
       "total_bond": "$0.00",
       "prisoner_type": "",
       "classification": "",
-      "age_status": "19 as of 2026-12-10 (from DOB)",
+      "age_status": "19 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Ingram, Jason",
@@ -2188,7 +2071,7 @@
       "classification": "",
       "age_status": "43 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Irons, Terrence Donnell",
@@ -2215,7 +2098,7 @@
       "classification": "",
       "age_status": "38 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Island, Cantrell  Third",
@@ -2242,7 +2125,7 @@
       "classification": "",
       "age_status": "48 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Jacobs, Stephen Charles Junior",
@@ -2271,7 +2154,7 @@
       "classification": "",
       "age_status": "34 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Jennings, Brian Scott Senior",
@@ -2299,7 +2182,7 @@
       "classification": "",
       "age_status": "57 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Jennings, Robin Rochelle",
@@ -2337,7 +2220,7 @@
       "classification": "",
       "age_status": "63 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Johenkins-Walkes, Michael Anthony",
@@ -2374,7 +2257,35 @@
       "classification": "",
       "age_status": "29 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
+    },
+    {
+      "full_name": "Jones, Jesse Lee",
+      "booking_number": "2026-00003181",
+      "race": "B - Black",
+      "sex": "M - Male",
+      "age_or_dob": "DOB 08/23/1990; Age 36",
+      "charges": [
+        "Speed (Moving Violation; Hold for court or bond)",
+        "Driving Under Suspension (Misdemeanor; Hold for court or bond)"
+      ],
+      "booking_datetime": "12/10/2026 3:32 PM",
+      "facility_housing": "",
+      "photo_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90B9FW?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-78897",
+      "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-11T02:16:20-06:00",
+      "fetched_at": "2026-12-11T02:16:20-06:00",
+      "subject_number": "41406",
+      "photo_date": "12/10/2026 4:08 PM",
+      "arresting_or_origin_agency": "",
+      "total_bond": "$5,064.00",
+      "prisoner_type": "",
+      "classification": "",
+      "age_status": "36 as of 2026-12-11 (from DOB)",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Jones, Mitchell Aliah",
@@ -2384,7 +2295,7 @@
       "age_or_dob": "DOB 10/06/1991; Age 35",
       "charges": [
         "Strangulation- risk of harm (F5) (Felony; No File)",
-        "Domestic Violence (Felony; Hold for PSI/Bond)"
+        "Domestic Violence (Felony; Convicted)"
       ],
       "booking_datetime": "8/23/2026 12:07 AM",
       "facility_housing": "",
@@ -2392,17 +2303,17 @@
       "prior_bookings": [],
       "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-75801",
       "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:21:29-06:00",
-      "fetched_at": "2026-12-09T12:21:29-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-11T02:16:22-06:00",
+      "fetched_at": "2026-12-11T02:16:22-06:00",
       "subject_number": "39772",
       "photo_date": "8/23/2026 1:34 AM",
       "arresting_or_origin_agency": "",
       "total_bond": "$20,085.00",
       "prisoner_type": "",
       "classification": "",
-      "age_status": "35 as of 2026-12-09 (from DOB)",
+      "age_status": "35 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Jones, Trevor",
@@ -2432,7 +2343,7 @@
       "classification": "",
       "age_status": "43 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Keirns, Nichole Lynn",
@@ -2459,7 +2370,7 @@
       "classification": "",
       "age_status": "39 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Kelly, Shiro Devill",
@@ -2489,7 +2400,7 @@
       "classification": "",
       "age_status": "32 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Kitchen, Lavar Donnelle",
@@ -2516,7 +2427,7 @@
       "classification": "",
       "age_status": "39 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Laws, Raimiel Quavaunt",
@@ -2546,7 +2457,7 @@
       "classification": "",
       "age_status": "23 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Lemaster, Joshua Ryan David",
@@ -2583,7 +2494,7 @@
       "classification": "",
       "age_status": "46 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Lewis, David Lee Morrison",
@@ -2611,7 +2522,7 @@
       "classification": "",
       "age_status": "19 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Lewis, Timothy Allen Senior",
@@ -2648,7 +2559,7 @@
       "classification": "",
       "age_status": "47 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Lhamon, Douglas Austin Senior",
@@ -2675,7 +2586,7 @@
       "classification": "",
       "age_status": "31 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Little, Larisco Lamon Junior",
@@ -2702,7 +2613,7 @@
       "classification": "",
       "age_status": "21 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Long, Brittany Rose",
@@ -2731,7 +2642,7 @@
       "classification": "",
       "age_status": "34 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Luckett, Dennis Lee",
@@ -2763,7 +2674,7 @@
       "classification": "",
       "age_status": "65 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Luster, Alonza Charles Junior",
@@ -2790,7 +2701,7 @@
       "classification": "",
       "age_status": "27 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Malcom, Clinton Derek",
@@ -2818,7 +2729,7 @@
       "classification": "",
       "age_status": "36 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Martin, Kiel Anthony",
@@ -2855,7 +2766,7 @@
       "classification": "",
       "age_status": "40 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "May, Scott Anthony",
@@ -2884,7 +2795,7 @@
       "classification": "",
       "age_status": "65 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Mays, Aaron Lee",
@@ -2911,7 +2822,7 @@
       "classification": "",
       "age_status": "65 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "McDonald, Darious Marquise",
@@ -2938,45 +2849,7 @@
       "classification": "",
       "age_status": "26 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
-    },
-    {
-      "full_name": "Mears, Richard Allen",
-      "booking_number": "2026-00003124",
-      "race": "W - White",
-      "sex": "M - Male",
-      "age_or_dob": "DOB 04/04/1994; Age 32",
-      "charges": [
-        "POSSESSION OF DRUGS (Felony; Hold for Court)",
-        "Driving Under Suspension - FRA (Non Moving Violation; Hold for court or bond)"
-      ],
-      "booking_datetime": "12/4/2026 3:45 AM",
-      "facility_housing": "",
-      "photo_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90B8AB?type=Full",
-      "prior_bookings": [
-        {
-          "booking_number": "2026-00002681",
-          "booking_datetime": "10/13/2026 3:02 AM",
-          "release_date": "10/13/2026 3:54 AM",
-          "charges": [
-            "Driving Under Suspension - FRA (Non Moving Violation; Bond Posted)",
-            "POSSESSION OF DRUGS - SCHEDULE I OR II SUBSTANCE (Felony; Released on OR Bond)"
-          ]
-        }
-      ],
-      "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-30650",
-      "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:22:14-06:00",
-      "fetched_at": "2026-12-09T12:22:14-06:00",
-      "subject_number": "17044",
-      "photo_date": "12/4/2026 4:34 AM",
-      "arresting_or_origin_agency": "",
-      "total_bond": "$5,000.00",
-      "prisoner_type": "",
-      "classification": "",
-      "age_status": "32 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Meeker, Joseph Michael",
@@ -3003,7 +2876,7 @@
       "classification": "",
       "age_status": "39 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Michael, Kemarus Lee",
@@ -3030,7 +2903,7 @@
       "classification": "",
       "age_status": "26 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Miller, Ryan Adam",
@@ -3057,7 +2930,7 @@
       "classification": "",
       "age_status": "41 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Miller, Shawn Allen",
@@ -3084,7 +2957,7 @@
       "classification": "",
       "age_status": "43 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Miller, William Lee",
@@ -3112,7 +2985,7 @@
       "classification": "",
       "age_status": "49 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Monosmith, Timothy Scott",
@@ -3140,7 +3013,7 @@
       "classification": "",
       "age_status": "40 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Monroe, Marquavious Antwan",
@@ -3167,7 +3040,7 @@
       "classification": "",
       "age_status": "30 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Moore, Michiel Darniel",
@@ -3199,7 +3072,7 @@
       "classification": "",
       "age_status": "42 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Moore, Randy Corey",
@@ -3235,7 +3108,7 @@
       "classification": "",
       "age_status": "38 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Morgan, Dewaughn Issac",
@@ -3264,7 +3137,7 @@
       "classification": "",
       "age_status": "29 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Neff, Timothy Edward",
@@ -3302,7 +3175,43 @@
       "classification": "",
       "age_status": "67 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
+    },
+    {
+      "full_name": "Newton, Javaris Kemp Senior",
+      "booking_number": "2026-00003183",
+      "race": "B - Black",
+      "sex": "M - Male",
+      "age_or_dob": "DOB 08/28/1991; Age 35",
+      "charges": [
+        "Probation Violation (Felony; Hold for another county)"
+      ],
+      "booking_datetime": "12/10/2026 4:40 PM",
+      "facility_housing": "",
+      "photo_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90B9GD?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00002426",
+          "booking_datetime": "9/17/2026 3:34 PM",
+          "release_date": "10/16/2026 7:37 AM",
+          "charges": [
+            "Possession of Cocaine < 5 grams (Felony; Sentence Completed)"
+          ]
+        }
+      ],
+      "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-14690",
+      "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-11T02:17:42-06:00",
+      "fetched_at": "2026-12-11T02:17:42-06:00",
+      "subject_number": "8863",
+      "photo_date": "12/10/2026 5:40 PM",
+      "arresting_or_origin_agency": "",
+      "total_bond": "$0.00",
+      "prisoner_type": "",
+      "classification": "",
+      "age_status": "35 as of 2026-12-11 (from DOB)",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Oaks, Tyler Ryan",
@@ -3330,7 +3239,7 @@
       "classification": "",
       "age_status": "38 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Osborne, Mark",
@@ -3358,7 +3267,7 @@
       "classification": "",
       "age_status": "52 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Owens, Natasha Renee",
@@ -3386,7 +3295,7 @@
       "classification": "",
       "age_status": "50 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Page, Rebecca Ann",
@@ -3413,7 +3322,7 @@
       "classification": "",
       "age_status": "39 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Pearson, Dameon",
@@ -3440,7 +3349,7 @@
       "classification": "",
       "age_status": "49 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Phillips, Ricky Lawrence",
@@ -3467,7 +3376,7 @@
       "classification": "",
       "age_status": "41 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Porter, Antre Terriel",
@@ -3498,7 +3407,7 @@
       "classification": "",
       "age_status": "42 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Potter, Brandon Michael",
@@ -3527,35 +3436,7 @@
       "classification": "",
       "age_status": "41 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
-    },
-    {
-      "full_name": "Quatman, Ryan William",
-      "booking_number": "2026-00003057",
-      "race": "W - White",
-      "sex": "M - Male",
-      "age_or_dob": "DOB 05/02/1984; Age 42",
-      "charges": [
-        "DISSEMINATING MATTER HARMFUL TO JUVENILES (Misdemeanor; Hold for transport to ODRC)",
-        "ILLEGAL USE OF A MINOR IN NUDITY ORIENTED MATERIAL OR PERFORMANCE-PHOTOGRAPH OR TRANSFER (Felony; Hold for transport to ODRC)"
-      ],
-      "booking_datetime": "11/24/2026 3:28 PM",
-      "facility_housing": "",
-      "photo_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90B6RR?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-67305",
-      "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:23:04-06:00",
-      "fetched_at": "2026-12-09T12:23:04-06:00",
-      "subject_number": "35032",
-      "photo_date": "11/24/2026 4:31 PM",
-      "arresting_or_origin_agency": "",
-      "total_bond": "$0.00",
-      "prisoner_type": "",
-      "classification": "",
-      "age_status": "42 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Reaves, Antonio Lacar",
@@ -3582,34 +3463,7 @@
       "classification": "",
       "age_status": "37 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
-    },
-    {
-      "full_name": "Reed, Rodney K",
-      "booking_number": "2026-00002803",
-      "race": "B - Black",
-      "sex": "M - Male",
-      "age_or_dob": "DOB 05/13/1965; Age 61",
-      "charges": [
-        "MISUSE OF CREDIT CARDS - USE EXPIRED, REVOKED, ETC. (Misdemeanor; Hold for court or bond)"
-      ],
-      "booking_datetime": "10/26/2026 9:45 PM",
-      "facility_housing": "",
-      "photo_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90B1KY?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-21535",
-      "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:23:09-06:00",
-      "fetched_at": "2026-12-09T12:23:09-06:00",
-      "subject_number": "12548",
-      "photo_date": "10/26/2026 10:17 PM",
-      "arresting_or_origin_agency": "",
-      "total_bond": "$5,000.00",
-      "prisoner_type": "",
-      "classification": "",
-      "age_status": "61 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Reeves, Joshua Nathaniel",
@@ -3636,7 +3490,7 @@
       "classification": "",
       "age_status": "29 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Reynolds, Dimereis Tyrone",
@@ -3664,7 +3518,7 @@
       "classification": "",
       "age_status": "26 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Riley, Terry Tramaine Senior",
@@ -3693,7 +3547,7 @@
       "classification": "",
       "age_status": "43 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Roberson, Jackie Shondale",
@@ -3721,7 +3575,7 @@
       "classification": "",
       "age_status": "53 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Roby, Thomas Matthew",
@@ -3760,7 +3614,7 @@
       "classification": "",
       "age_status": "49 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Rowe, Jerry",
@@ -3788,35 +3642,34 @@
       "classification": "",
       "age_status": "18 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
-      "full_name": "Russell, Nikhail Armond",
-      "booking_number": "2026-00003117",
-      "race": "B - Black",
+      "full_name": "Russell, Austin Prime",
+      "booking_number": "2026-00003179",
+      "race": "H - Hispanic or Latino",
       "sex": "M - Male",
-      "age_or_dob": "DOB 07/16/2002; Age 24",
+      "age_or_dob": "DOB 07/25/2001; Age 25",
       "charges": [
-        "Assault (Misdemeanor; Hold for court or bond)",
-        "DOMESTIC VIOLENCE - KNOWINGLY CAUSE PHYSICAL HARM (Misdemeanor; Hold for court or bond)"
+        "HAVING WEAPONS WHILE UNDER DISABILITY (Felony; Hold for court/No bond)"
       ],
-      "booking_datetime": "12/3/2026 2:14 AM",
+      "booking_datetime": "12/10/2026 5:54 AM",
       "facility_housing": "",
-      "photo_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90B84C?type=Full",
+      "photo_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90B9BI?type=Full",
       "prior_bookings": [],
-      "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-2757",
+      "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-78868",
       "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:23:27-06:00",
-      "fetched_at": "2026-12-09T12:23:27-06:00",
-      "subject_number": "1249",
-      "photo_date": "12/3/2026 5:40 AM",
+      "source_last_updated": "not stated on page; fetched 2026-12-11T02:18:22-06:00",
+      "fetched_at": "2026-12-11T02:18:22-06:00",
+      "subject_number": "41386",
+      "photo_date": "12/10/2026 6:55 AM",
       "arresting_or_origin_agency": "",
-      "total_bond": "$5,064.00",
+      "total_bond": "$0.00",
       "prisoner_type": "",
       "classification": "",
-      "age_status": "24 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "age_status": "25 as of 2026-12-11 (from DOB)",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Sanchez, Bryce Timothy",
@@ -3844,7 +3697,7 @@
       "classification": "",
       "age_status": "38 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Sanders, Michael Levi",
@@ -3853,7 +3706,7 @@
       "sex": "M - Male",
       "age_or_dob": "DOB 03/15/1994; Age 32",
       "charges": [
-        "AGGRAVATED BURGLARY - INFLICT HARM (Felony; Hold for court or bond)"
+        "AGGRAVATED BURGLARY - INFLICT HARM (Felony; BOGJ)"
       ],
       "booking_datetime": "12/2/2026 8:33 PM",
       "facility_housing": "",
@@ -3861,17 +3714,17 @@
       "prior_bookings": [],
       "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-15753",
       "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:23:32-06:00",
-      "fetched_at": "2026-12-09T12:23:32-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-11T02:18:27-06:00",
+      "fetched_at": "2026-12-11T02:18:27-06:00",
       "subject_number": "9544",
       "photo_date": "12/2/2026 9:34 PM",
       "arresting_or_origin_agency": "",
       "total_bond": "$150,085.00",
       "prisoner_type": "",
       "classification": "",
-      "age_status": "32 as of 2026-12-09 (from DOB)",
+      "age_status": "32 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Sargent, Joshua David",
@@ -3898,7 +3751,7 @@
       "classification": "",
       "age_status": "27 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Schneider, Richard Sean",
@@ -3927,7 +3780,7 @@
       "classification": "",
       "age_status": "40 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Schulte, Trevon Deville",
@@ -3954,7 +3807,7 @@
       "classification": "",
       "age_status": "19 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Seay, Bryan Scott",
@@ -3982,7 +3835,7 @@
       "classification": "",
       "age_status": "59 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Service, Cutie Alexus",
@@ -4010,7 +3863,7 @@
       "classification": "",
       "age_status": "30 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Shaw, Mark Allen",
@@ -4041,34 +3894,7 @@
       "classification": "",
       "age_status": "29 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
-    },
-    {
-      "full_name": "Sherbrook, Jeremy Edward",
-      "booking_number": "2026-00003130",
-      "race": "W - White",
-      "sex": "M - Male",
-      "age_or_dob": "DOB 10/01/1986; Age 40",
-      "charges": [
-        "Parole Violation (Felony; Hold for APA)"
-      ],
-      "booking_datetime": "12/4/2026 3:16 PM",
-      "facility_housing": "",
-      "photo_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90B8FY?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-78744",
-      "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:23:49-06:00",
-      "fetched_at": "2026-12-09T12:23:49-06:00",
-      "subject_number": "41331",
-      "photo_date": "12/4/2026 3:41 PM",
-      "arresting_or_origin_agency": "",
-      "total_bond": "$0.00",
-      "prisoner_type": "",
-      "classification": "",
-      "age_status": "40 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Shulaw, Larry Dale",
@@ -4096,7 +3922,7 @@
       "classification": "",
       "age_status": "58 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Shurelds, Courtney Devon",
@@ -4124,7 +3950,7 @@
       "classification": "",
       "age_status": "35 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Sibert, Tony Terrell Second",
@@ -4156,7 +3982,7 @@
       "classification": "",
       "age_status": "29 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Simmons, Ellis  Junior",
@@ -4183,7 +4009,7 @@
       "classification": "",
       "age_status": "56 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Slagle, Patricia Ann",
@@ -4210,7 +4036,7 @@
       "classification": "",
       "age_status": "42 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Smith, Maurice Antoine",
@@ -4240,7 +4066,7 @@
       "classification": "",
       "age_status": "50 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Smith, Terri Lynn",
@@ -4278,7 +4104,7 @@
       "classification": "",
       "age_status": "64 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Sparks, Dewan Shaquielle",
@@ -4305,7 +4131,7 @@
       "classification": "",
       "age_status": "31 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Spencer, Joshua Hager",
@@ -4332,7 +4158,7 @@
       "classification": "",
       "age_status": "45 as of 2026-12-10 (from DOB)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Starkey, Dustin Ryan",
@@ -4362,7 +4188,7 @@
       "classification": "",
       "age_status": "30 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Stiggers, Zyshon Tor El Senior",
@@ -4389,7 +4215,7 @@
       "classification": "",
       "age_status": "25 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Sturgill, Levi Hunter",
@@ -4416,35 +4242,7 @@
       "classification": "",
       "age_status": "20 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
-    },
-    {
-      "full_name": "Tadeo, Mateo Tadeo",
-      "booking_number": "2026-00002928",
-      "race": "H - Hispanic or Latino",
-      "sex": "M - Male",
-      "age_or_dob": "DOB 12/22/1998; Age 27",
-      "charges": [
-        "OVI (Non-Criminal Traffic; Convicted)",
-        "Failure to Stop After Accident - Private Property (Non Moving Violation; Convicted)"
-      ],
-      "booking_datetime": "11/9/2026 11:05 AM",
-      "facility_housing": "",
-      "photo_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90B43S?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-78089",
-      "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:24:16-06:00",
-      "fetched_at": "2026-12-09T12:24:16-06:00",
-      "subject_number": "40964",
-      "photo_date": "11/9/2026 12:45 PM",
-      "arresting_or_origin_agency": "",
-      "total_bond": "$0.00",
-      "prisoner_type": "",
-      "classification": "",
-      "age_status": "27 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Tata, James Anthony",
@@ -4472,7 +4270,35 @@
       "classification": "",
       "age_status": "56 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
+    },
+    {
+      "full_name": "Tate, Lakeisha Marie",
+      "booking_number": "2026-00003185",
+      "race": "B - Black",
+      "sex": "F - Female",
+      "age_or_dob": "DOB 03/20/1988; Age 38",
+      "charges": [
+        "ILLEGAL USE OR POSSESSION OF DRUG PARAPHERNALIA (Misdemeanor; Hold for LPD/Bond)",
+        "No Drivers License (NO OL) (Moving Violation; Hold for LPD/Bond)"
+      ],
+      "booking_datetime": "12/10/2026 6:20 PM",
+      "facility_housing": "",
+      "photo_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90B9H9?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-42036",
+      "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-11T02:19:17-06:00",
+      "fetched_at": "2026-12-11T02:19:17-06:00",
+      "subject_number": "22370",
+      "photo_date": "12/10/2026 8:59 PM",
+      "arresting_or_origin_agency": "",
+      "total_bond": "$3,378.00",
+      "prisoner_type": "",
+      "classification": "",
+      "age_status": "38 as of 2026-12-11 (from DOB)",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Taylor, Eric Fitzgerald",
@@ -4499,7 +4325,7 @@
       "classification": "",
       "age_status": "61 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Teeters, Thomas Kolbe",
@@ -4535,7 +4361,7 @@
       "classification": "",
       "age_status": "35 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Thompson, Dustan Ray",
@@ -4571,34 +4397,7 @@
       "classification": "",
       "age_status": "42 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
-    },
-    {
-      "full_name": "Thompson, Timothy Alan Second",
-      "booking_number": "2026-00003131",
-      "race": "W - White",
-      "sex": "M - Male",
-      "age_or_dob": "DOB 05/22/1987; Age 39",
-      "charges": [
-        "Parole Violation (Felony; Hold for APA)"
-      ],
-      "booking_datetime": "12/4/2026 3:32 PM",
-      "facility_housing": "",
-      "photo_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90B8G6?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-78745",
-      "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:24:29-06:00",
-      "fetched_at": "2026-12-09T12:24:29-06:00",
-      "subject_number": "41332",
-      "photo_date": "12/4/2026 4:45 PM",
-      "arresting_or_origin_agency": "",
-      "total_bond": "$0.00",
-      "prisoner_type": "",
-      "classification": "",
-      "age_status": "39 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Tice, Ronald Eugene",
@@ -4627,7 +4426,7 @@
       "classification": "",
       "age_status": "51 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Toomer, Justin Indian Andrew",
@@ -4657,7 +4456,7 @@
       "classification": "",
       "age_status": "48 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Topp, Seth Aaron",
@@ -4684,10 +4483,10 @@
       "classification": "",
       "age_status": "26 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
-      "full_name": "Tucker, Treveon Jeremiah",
+      "full_name": "TUCKER, TREVEON JEREMIAH",
       "booking_number": "2026-00003054",
       "race": "B - Black",
       "sex": "M - Male",
@@ -4701,47 +4500,17 @@
       "prior_bookings": [],
       "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-71907",
       "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:24:39-06:00",
-      "fetched_at": "2026-12-09T12:24:39-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-11T02:19:35-06:00",
+      "fetched_at": "2026-12-11T02:19:35-06:00",
       "subject_number": "37563",
       "photo_date": "11/24/2026 1:58 PM",
       "arresting_or_origin_agency": "",
       "total_bond": "$5,064.00",
       "prisoner_type": "",
       "classification": "",
-      "age_status": "28 as of 2026-12-09 (from DOB)",
+      "age_status": "28 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
-    },
-    {
-      "full_name": "Tyson, Duran Thomas",
-      "booking_number": "2026-00003169",
-      "race": "B - Black",
-      "sex": "M - Male",
-      "age_or_dob": "DOB 01/30/1977; Age 49",
-      "charges": [
-        "NONSUPPORT OF DEPENDANTS (Misdemeanor; Hold for court or bond)",
-        "NONSUPPORT OF DEPENDANTS (Misdemeanor; Hold for court or bond)",
-        "NONSUPPORT OF DEPENDANTS (Misdemeanor; Hold for court or bond)",
-        "NONSUPPORT OF DEPENDANTS (Misdemeanor; Hold for court or bond)"
-      ],
-      "booking_datetime": "12/9/2026 12:32 AM",
-      "facility_housing": "",
-      "photo_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90B959?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-23925",
-      "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:11:48-06:00",
-      "fetched_at": "2026-12-09T12:11:48-06:00",
-      "subject_number": "13663",
-      "photo_date": "12/9/2026 5:32 AM",
-      "arresting_or_origin_agency": "",
-      "total_bond": "$1,000.00",
-      "prisoner_type": "",
-      "classification": "",
-      "age_status": "49 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Upthegrove, Ravon Marquis",
@@ -4770,7 +4539,7 @@
       "classification": "",
       "age_status": "36 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Vandever, Reid Matthew",
@@ -4832,7 +4601,7 @@
       "classification": "",
       "age_status": "32 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Varno, Kenith Lee",
@@ -4842,7 +4611,7 @@
       "age_or_dob": "DOB 02/04/1967; Age 59",
       "charges": [
         "DRUG PARAPHERNALIA (Misdemeanor; Invalid charge)",
-        "4511.19 (Felony) (Criminal Traffic; Hold for court/No bond)"
+        "4511.19 (Felony) (Criminal Traffic; BOGJ)"
       ],
       "booking_datetime": "12/5/2026 4:05 AM",
       "facility_housing": "",
@@ -4850,17 +4619,17 @@
       "prior_bookings": [],
       "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-58463",
       "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:24:47-06:00",
-      "fetched_at": "2026-12-09T12:24:47-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-11T02:19:42-06:00",
+      "fetched_at": "2026-12-11T02:19:42-06:00",
       "subject_number": "30555",
       "photo_date": "12/5/2026 5:25 AM",
       "arresting_or_origin_agency": "",
       "total_bond": "$150,000.00",
       "prisoner_type": "",
       "classification": "",
-      "age_status": "59 as of 2026-12-09 (from DOB)",
+      "age_status": "59 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Voelkert, Brett Thomas",
@@ -4887,7 +4656,7 @@
       "classification": "",
       "age_status": "38 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Walton, Alexis Monique",
@@ -4915,7 +4684,7 @@
       "classification": "",
       "age_status": "30 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Ward, Danny Darrian Leroy Junior",
@@ -4942,7 +4711,7 @@
       "classification": "",
       "age_status": "28 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Ware, Earvin Alan",
@@ -4974,7 +4743,7 @@
       "classification": "",
       "age_status": "47 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Watkins-Miller, Dameon Demetrius",
@@ -5015,7 +4784,7 @@
       "classification": "",
       "age_status": "28 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Watts, Tylandace Dramane Junior",
@@ -5054,7 +4823,7 @@
       "classification": "",
       "age_status": "24 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Webb, Kelsea Elaine",
@@ -5082,7 +4851,7 @@
       "classification": "",
       "age_status": "32 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Wheatley, Kevin Dwaine",
@@ -5111,7 +4880,7 @@
       "classification": "",
       "age_status": "57 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Whitfield-Peoples, Donovan Brady",
@@ -5138,7 +4907,7 @@
       "classification": "",
       "age_status": "29 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Williams, Lamont Haki",
@@ -5168,7 +4937,7 @@
       "classification": "",
       "age_status": "34 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "full_name": "Woten, Larry John Lee",
@@ -5195,7 +4964,34 @@
       "classification": "",
       "age_status": "65 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
+    },
+    {
+      "full_name": "Yochum, Robert Lee",
+      "booking_number": "2026-00003182",
+      "race": "W - White",
+      "sex": "M - Male",
+      "age_or_dob": "DOB 08/22/1994; Age 32",
+      "charges": [
+        "DOMESTIC VIOLENCE - KNOWINGLY CAUSE PHYSICAL HARM (Misdemeanor; Hold for court/No bond)"
+      ],
+      "booking_datetime": "12/10/2026 3:40 PM",
+      "facility_housing": "",
+      "photo_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90B9G1?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-21125",
+      "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-11T02:20:12-06:00",
+      "fetched_at": "2026-12-11T02:20:12-06:00",
+      "subject_number": "12352",
+      "photo_date": "12/10/2026 4:23 PM",
+      "arresting_or_origin_agency": "",
+      "total_bond": "$0.00",
+      "prisoner_type": "",
+      "classification": "",
+      "age_status": "32 as of 2026-12-11 (from DOB)",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
     }
   ]
 }
