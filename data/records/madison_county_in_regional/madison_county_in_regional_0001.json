@@ -2,8 +2,8 @@
   "meta": {
     "jurisdiction": "madison_county_in_regional",
     "shard": 1,
-    "record_count": 369,
-    "updated_at": "2026-12-11T05:55:01-06:00"
+    "record_count": 380,
+    "updated_at": "2026-12-12T02:32:19-06:00"
   },
   "records": [
     {
@@ -50,15 +50,15 @@
       "prior_bookings": [],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-577380",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:11:15-06:00",
-      "fetched_at": "2026-12-09T12:11:15-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-12T02:14:48-06:00",
+      "fetched_at": "2026-12-12T02:14:48-06:00",
       "subject_number": "33436",
       "photo_date": "4/23/2024 10:23 PM",
       "arresting_or_origin_agency": "",
-      "total_bond": "$0.00",
+      "total_bond": "$30,000.00",
       "prisoner_type": "Pre-Trial",
       "classification": "",
-      "age_status": "45 as of 2026-12-09 (from DOB)",
+      "age_status": "45 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-09"
     },
     {
@@ -1125,7 +1125,7 @@
       "age_or_dob": "DOB 07/13/1996; Age 30",
       "charges": [
         "Hold for ICE - Jail Booking",
-        "Public Intoxication (Alcohol)",
+        "Public Intoxication (Alcohol) (Court Order Release)",
         "Failure To Appear - Jail Booking"
       ],
       "booking_datetime": "12/3/2026 10:17 PM",
@@ -1134,15 +1134,15 @@
       "prior_bookings": [],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1250877",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:19:29-06:00",
-      "fetched_at": "2026-12-09T12:19:29-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-12T02:12:43-06:00",
+      "fetched_at": "2026-12-12T02:12:43-06:00",
       "subject_number": "421871",
       "photo_date": "12/4/2026 8:33 PM",
       "arresting_or_origin_agency": "Anderson Police",
       "total_bond": "$0.00",
       "prisoner_type": "Pre-Trial",
       "classification": "Medium",
-      "age_status": "30 as of 2026-12-09 (from DOB)",
+      "age_status": "30 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-09"
     },
     {
@@ -2173,27 +2173,19 @@
             "Hold for Parole Violation - Jail Booking (Lift & Void)",
             "Battery - against public safety official (level 6 felony) (Court Order Release)"
           ]
-        },
-        {
-          "booking_number": "2025-00004867",
-          "booking_datetime": "12/9/2025 10:23 AM",
-          "release_date": "12/11/2025 10:25 AM",
-          "charges": [
-            "Hold for Parole Violation - Jail Booking (Release to Other Agency)"
-          ]
         }
       ],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-450976",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:20:51-06:00",
-      "fetched_at": "2026-12-09T12:20:51-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-12T02:14:11-06:00",
+      "fetched_at": "2026-12-12T02:14:11-06:00",
       "subject_number": "28589",
       "photo_date": "7/28/2026 11:06 PM",
       "arresting_or_origin_agency": "Anderson Police",
       "total_bond": "$10,000.00",
       "prisoner_type": "Pre-Trial",
       "classification": "Medium",
-      "age_status": "46 as of 2026-12-09 (from DOB)",
+      "age_status": "46 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-09"
     },
     {
@@ -2259,15 +2251,15 @@
       ],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1327601",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:20:57-06:00",
-      "fetched_at": "2026-12-09T12:20:57-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-12T02:14:16-06:00",
+      "fetched_at": "2026-12-12T02:14:16-06:00",
       "subject_number": "433247",
       "photo_date": "11/6/2026 1:34 PM",
       "arresting_or_origin_agency": "Madison County Sheriff",
-      "total_bond": "$1,000.00",
+      "total_bond": "$0.00",
       "prisoner_type": "Pre-Trial",
       "classification": "Minimum",
-      "age_status": "55 as of 2026-12-09 (from DOB)",
+      "age_status": "55 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-09"
     },
     {
@@ -3336,27 +3328,19 @@
           "charges": [
             "Domestic battery (A/M)  Simple (Court Order Release)"
           ]
-        },
-        {
-          "booking_number": "2025-00004793",
-          "booking_datetime": "12/3/2025 1:52 AM",
-          "release_date": "12/11/2025 10:23 AM",
-          "charges": [
-            "Hold for Parole Violation - Jail Booking (Release to Other Agency)"
-          ]
         }
       ],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-38753",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:22:22-06:00",
-      "fetched_at": "2026-12-09T12:22:22-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-12T02:15:58-06:00",
+      "fetched_at": "2026-12-12T02:15:58-06:00",
       "subject_number": "355941",
       "photo_date": "9/11/2026 12:42 AM",
       "arresting_or_origin_agency": "Anderson Police",
       "total_bond": "$100,000.00",
       "prisoner_type": "Pre-Trial",
       "classification": "Medium",
-      "age_status": "37 as of 2026-12-09 (from DOB)",
+      "age_status": "37 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-09"
     },
     {
@@ -4176,9 +4160,9 @@
       "sex": "Male",
       "age_or_dob": "DOB 07/21/1992; Age 34",
       "charges": [
-        "Possession paraphernalia",
-        "Possession methamphetamine",
-        "Criminal trespass"
+        "Possession paraphernalia (Court Order Release)",
+        "Possession methamphetamine (Court Order Release)",
+        "Criminal trespass (Court Order Release)"
       ],
       "booking_datetime": "9/30/2026 8:15 PM",
       "facility_housing": "",
@@ -4195,15 +4179,15 @@
       ],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-33446",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:23:24-06:00",
-      "fetched_at": "2026-12-09T12:23:24-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-12T02:17:08-06:00",
+      "fetched_at": "2026-12-12T02:17:08-06:00",
       "subject_number": "354034",
       "photo_date": "10/1/2026 7:41 PM",
       "arresting_or_origin_agency": "Anderson Police",
       "total_bond": "$5,000.00",
       "prisoner_type": "Pre-Trial",
       "classification": "Medium",
-      "age_status": "34 as of 2026-12-09 (from DOB)",
+      "age_status": "34 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-09"
     },
     {
@@ -7008,10 +6992,10 @@
       "sex": "Male",
       "age_or_dob": "DOB 10/20/1980; Age 46",
       "charges": [
+        "RLE",
         "Hold for Parole Violation - Jail Booking",
         "Violation of Probation - Jail Booking",
-        "Residential Entry (Charge Not Filed)",
-        "RLE (Court Order Release)"
+        "Residential Entry (Charge Not Filed)"
       ],
       "booking_datetime": "10/8/2026 11:08 PM",
       "facility_housing": "",
@@ -7019,15 +7003,15 @@
       "prior_bookings": [],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-31265",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:27:02-06:00",
-      "fetched_at": "2026-12-09T12:27:02-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-12T02:20:33-06:00",
+      "fetched_at": "2026-12-12T02:20:33-06:00",
       "subject_number": "353119",
       "photo_date": "10/8/2026 11:55 PM",
       "arresting_or_origin_agency": "Anderson Police",
       "total_bond": "$10,500.00",
       "prisoner_type": "Pre-Trial",
       "classification": "Medium",
-      "age_status": "46 as of 2026-12-09 (from DOB)",
+      "age_status": "46 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-09"
     },
     {
@@ -7651,7 +7635,7 @@
       "charges": [
         "Hold for Other Jurisdiction - Jail Booking",
         "Hold for Other Jurisdiction - Jail Booking",
-        "Violation of Probation - Jail Booking"
+        "Violation of Probation - Jail Booking (Bond Posted)"
       ],
       "booking_datetime": "12/3/2026 1:43 PM",
       "facility_housing": "",
@@ -7659,15 +7643,15 @@
       "prior_bookings": [],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1265048",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:27:50-06:00",
-      "fetched_at": "2026-12-09T12:27:50-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-12T02:21:21-06:00",
+      "fetched_at": "2026-12-12T02:21:21-06:00",
       "subject_number": "424079",
       "photo_date": "12/3/2026 10:46 PM",
       "arresting_or_origin_agency": "",
-      "total_bond": "$2,500.00",
+      "total_bond": "$0.00",
       "prisoner_type": "Pre-Trial",
       "classification": "Minimum",
-      "age_status": "55 as of 2026-12-09 (from DOB)",
+      "age_status": "55 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-09"
     },
     {
@@ -12172,15 +12156,15 @@
       "prior_bookings": [],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1073974",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-11T02:20:35-06:00",
-      "fetched_at": "2026-12-11T02:20:35-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-12T02:19:23-06:00",
+      "fetched_at": "2026-12-12T02:19:23-06:00",
       "subject_number": "392445",
       "photo_date": "12/10/2026 10:50 AM",
       "arresting_or_origin_agency": "Anderson Police",
-      "total_bond": "$0.00",
+      "total_bond": "$1,000.00",
       "prisoner_type": "Pre-Trial",
       "classification": "Medium",
-      "age_status": "26 as of 2026-12-11 (from DOB)",
+      "age_status": "26 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-11"
     },
     {
@@ -12199,16 +12183,381 @@
       "prior_bookings": [],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1333902",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-11T02:26:47-06:00",
-      "fetched_at": "2026-12-11T02:26:47-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-12T02:25:36-06:00",
+      "fetched_at": "2026-12-12T02:25:36-06:00",
       "subject_number": "434481",
       "photo_date": "12/11/2026 1:48 AM",
       "arresting_or_origin_agency": "Summitville Police",
+      "total_bond": "$500.00",
+      "prisoner_type": "Pre-Trial",
+      "classification": "Minimum",
+      "age_status": "36 as of 2026-12-12 (from DOB)",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "full_name": "Beverly, Martaes Lewaun Senior",
+      "booking_number": "2026-00004462",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 11/26/1993; Age 33",
+      "charges": [
+        "Return to County Jail Per Court Order - Jail Bookings"
+      ],
+      "booking_datetime": "12/11/2026 11:58 AM",
+      "facility_housing": "",
+      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X23DTK?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00002235",
+          "booking_datetime": "6/19/2026 1:00 PM",
+          "release_date": "6/26/2026 5:03 AM",
+          "charges": [
+            "Return to County Jail Per Court Order - Jail Bookings (Release to Other Agency)"
+          ]
+        }
+      ],
+      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-33023",
+      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
+      "source_last_updated": "not stated on page; fetched 2026-12-12T02:13:03-06:00",
+      "fetched_at": "2026-12-12T02:13:03-06:00",
+      "subject_number": "353869",
+      "photo_date": "12/11/2026 12:44 PM",
+      "arresting_or_origin_agency": "Madison County Sheriff",
       "total_bond": "$0.00",
       "prisoner_type": "Pre-Trial",
       "classification": "",
-      "age_status": "36 as of 2026-12-11 (from DOB)",
-      "first_seen": "2026-12-11"
+      "age_status": "33 as of 2026-12-12 (from DOB)",
+      "first_seen": "2026-12-12"
+    },
+    {
+      "full_name": "Cartmel, Jennifer Kathleen",
+      "booking_number": "2026-00004468",
+      "race": "White",
+      "sex": "Female",
+      "age_or_dob": "DOB 03/08/1984; Age 42",
+      "charges": [
+        "Possession paraphernalia",
+        "Possession methamphetamine",
+        "Failure To Appear - Jail Booking"
+      ],
+      "booking_datetime": "12/11/2026 7:46 PM",
+      "facility_housing": "",
+      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X23E3M?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00002443",
+          "booking_datetime": "7/6/2026 4:18 PM",
+          "release_date": "7/9/2026 4:10 PM",
+          "charges": [
+            "Theft- pocket-picking - value of property at least $750 and less than $50,000 - nibrs (Court Order Release)",
+            "Theft- all other larceny - valuable metal - nibrs (Court Order Release)"
+          ]
+        }
+      ],
+      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1288847",
+      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
+      "source_last_updated": "not stated on page; fetched 2026-12-12T02:14:26-06:00",
+      "fetched_at": "2026-12-12T02:14:26-06:00",
+      "subject_number": "427522",
+      "photo_date": "12/12/2026 1:39 AM",
+      "arresting_or_origin_agency": "Anderson Police",
+      "total_bond": "$0.00",
+      "prisoner_type": "Pre-Trial",
+      "classification": "",
+      "age_status": "42 as of 2026-12-12 (from DOB)",
+      "first_seen": "2026-12-12"
+    },
+    {
+      "full_name": "Edwards, Erik Joseph",
+      "booking_number": "2026-00004467",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 01/25/1985; Age 41",
+      "charges": [
+        "Hold for Other Jurisdiction - Jail Booking"
+      ],
+      "booking_datetime": "12/11/2026 3:54 PM",
+      "facility_housing": "",
+      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X23DWZ?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1333951",
+      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
+      "source_last_updated": "not stated on page; fetched 2026-12-12T02:15:43-06:00",
+      "fetched_at": "2026-12-12T02:15:43-06:00",
+      "subject_number": "434483",
+      "photo_date": "12/11/2026 4:43 PM",
+      "arresting_or_origin_agency": "Madison County Sheriff",
+      "total_bond": "$0.00",
+      "prisoner_type": "Pre-Trial",
+      "classification": "",
+      "age_status": "41 as of 2026-12-12 (from DOB)",
+      "first_seen": "2026-12-12"
+    },
+    {
+      "full_name": "Gooding, Michael Alfonzo",
+      "booking_number": "2026-00004470",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 06/06/1979; Age 47",
+      "charges": [
+        "Theft- all other larceny - value of property at least $750 and less than $50,000 - nibrs",
+        "Theft- all other larceny - prior unrelated conviction for theft or conversion - nibrs",
+        "Failure To Appear - Jail Booking"
+      ],
+      "booking_datetime": "12/11/2026 10:46 PM",
+      "facility_housing": "",
+      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X23E23?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00002990",
+          "booking_datetime": "8/13/2026 5:10 PM",
+          "release_date": "8/14/2026 12:49 PM",
+          "charges": [
+            "Theft- shoplifting - value of property at least $750 and less than $50,000 - nibrs (Court Order Release)",
+            "Theft- pocket-picking - value of property at least $750 and less than $50,000 - nibrs (Court Order Release)"
+          ]
+        }
+      ],
+      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1326289",
+      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
+      "source_last_updated": "not stated on page; fetched 2026-12-12T02:16:43-06:00",
+      "fetched_at": "2026-12-12T02:16:43-06:00",
+      "subject_number": "433014",
+      "photo_date": "12/11/2026 11:21 PM",
+      "arresting_or_origin_agency": "Madison County Sheriff",
+      "total_bond": "$0.00",
+      "prisoner_type": "Pre-Trial",
+      "classification": "",
+      "age_status": "47 as of 2026-12-12 (from DOB)",
+      "first_seen": "2026-12-12"
+    },
+    {
+      "full_name": "Grinston-Huddleston, Terrenzo Lamont",
+      "booking_number": "2026-00004472",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 02/16/1992; Age 34",
+      "charges": [
+        "Possession paraphernalia",
+        "Possession marijuana/hash oil/hashish/salvia",
+        "Possession methamphetamine",
+        "Possession cocaine or narcotic drug",
+        "Failure To Appear - Jail Booking"
+      ],
+      "booking_datetime": "12/12/2026 12:05 AM",
+      "facility_housing": "",
+      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X23E39?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00001022",
+          "booking_datetime": "3/22/2026 1:30 AM",
+          "release_date": "3/24/2026 3:12 PM",
+          "charges": [
+            "Possession marijuana/hash oil/hashish/salvia (Bond Posted)",
+            "Possession methamphetamine (Bond Posted)",
+            "RLE (Bond Posted)"
+          ]
+        }
+      ],
+      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-37331",
+      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
+      "source_last_updated": "not stated on page; fetched 2026-12-12T02:17:01-06:00",
+      "fetched_at": "2026-12-12T02:17:01-06:00",
+      "subject_number": "355504",
+      "photo_date": "12/12/2026 1:02 AM",
+      "arresting_or_origin_agency": "Madison County Sheriff",
+      "total_bond": "$0.00",
+      "prisoner_type": "Pre-Trial",
+      "classification": "",
+      "age_status": "34 as of 2026-12-12 (from DOB)",
+      "first_seen": "2026-12-12"
+    },
+    {
+      "full_name": "Juday, Jay Edward",
+      "booking_number": "2026-00004461",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 08/23/1969; Age 57",
+      "charges": [
+        "Hold for Parole Violation - Jail Booking"
+      ],
+      "booking_datetime": "12/11/2026 10:55 AM",
+      "facility_housing": "",
+      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X23E3H?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-62765",
+      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
+      "source_last_updated": "not stated on page; fetched 2026-12-12T02:18:43-06:00",
+      "fetched_at": "2026-12-12T02:18:43-06:00",
+      "subject_number": "6858",
+      "photo_date": "12/12/2026 1:18 AM",
+      "arresting_or_origin_agency": "",
+      "total_bond": "$0.00",
+      "prisoner_type": "Pre-Trial",
+      "classification": "",
+      "age_status": "57 as of 2026-12-12 (from DOB)",
+      "first_seen": "2026-12-12"
+    },
+    {
+      "full_name": "King, Jason Brian",
+      "booking_number": "2026-00004465",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 10/08/1976; Age 50",
+      "charges": [
+        "Failure To Appear - Jail Booking"
+      ],
+      "booking_datetime": "12/11/2026 1:48 PM",
+      "facility_housing": "",
+      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X23DVM?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2025-00004409",
+          "booking_datetime": "11/1/2025 3:50 PM",
+          "release_date": "1/23/2026 7:59 AM",
+          "charges": [
+            "Violation of Probation - Jail Booking (Sentenced to DOC)",
+            "Failure To Appear - Jail Booking (Court Order Release)"
+          ]
+        }
+      ],
+      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-704705",
+      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
+      "source_last_updated": "not stated on page; fetched 2026-12-12T02:18:56-06:00",
+      "fetched_at": "2026-12-12T02:18:56-06:00",
+      "subject_number": "264105",
+      "photo_date": "12/11/2026 3:11 PM",
+      "arresting_or_origin_agency": "Anderson Police",
+      "total_bond": "$0.00",
+      "prisoner_type": "Pre-Trial",
+      "classification": "",
+      "age_status": "50 as of 2026-12-12 (from DOB)",
+      "first_seen": "2026-12-12"
+    },
+    {
+      "full_name": "Mcfadden, Carl Winfred",
+      "booking_number": "2026-00004466",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 08/11/1978; Age 48",
+      "charges": [
+        "Court Commitment"
+      ],
+      "booking_datetime": "12/11/2026 3:35 PM",
+      "facility_housing": "",
+      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X23DWH?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00001370",
+          "booking_datetime": "4/17/2026 2:20 AM",
+          "release_date": "4/17/2026 9:02 AM",
+          "charges": [
+            "Operating a vehicle with BAC .08 to .15 (Own Recognizance)",
+            "Operating a vehicle while intoxicated- endangerment (Own Recognizance)"
+          ]
+        }
+      ],
+      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1315998",
+      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
+      "source_last_updated": "not stated on page; fetched 2026-12-12T02:20:03-06:00",
+      "fetched_at": "2026-12-12T02:20:03-06:00",
+      "subject_number": "431564",
+      "photo_date": "12/11/2026 4:07 PM",
+      "arresting_or_origin_agency": "",
+      "total_bond": "$0.00",
+      "prisoner_type": "Pre-Trial",
+      "classification": "",
+      "age_status": "48 as of 2026-12-12 (from DOB)",
+      "first_seen": "2026-12-12"
+    },
+    {
+      "full_name": "Moles, Aria'na Taylor",
+      "booking_number": "2026-00004471",
+      "race": "White",
+      "sex": "Female",
+      "age_or_dob": "DOB 09/19/2003; Age 23",
+      "charges": [
+        "Domestic battery (A/M)  Simple"
+      ],
+      "booking_datetime": "12/11/2026 11:34 PM",
+      "facility_housing": "",
+      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X23E2L?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1320924",
+      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
+      "source_last_updated": "not stated on page; fetched 2026-12-12T02:20:48-06:00",
+      "fetched_at": "2026-12-12T02:20:48-06:00",
+      "subject_number": "432244",
+      "photo_date": "12/12/2026 12:09 AM",
+      "arresting_or_origin_agency": "Anderson Police",
+      "total_bond": "$0.00",
+      "prisoner_type": "Pre-Trial",
+      "classification": "",
+      "age_status": "23 as of 2026-12-12 (from DOB)",
+      "first_seen": "2026-12-12"
+    },
+    {
+      "full_name": "Roberts, Kelly Lee",
+      "booking_number": "2026-00004469",
+      "race": "White",
+      "sex": "Female",
+      "age_or_dob": "DOB 06/09/1988; Age 38",
+      "charges": [],
+      "booking_datetime": "12/11/2026 8:22 PM",
+      "facility_housing": "",
+      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X1VW5V?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-30703",
+      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
+      "source_last_updated": "not stated on page; fetched 2026-12-12T02:22:36-06:00",
+      "fetched_at": "2026-12-12T02:22:36-06:00",
+      "subject_number": "352914",
+      "photo_date": "8/21/2025 7:16 PM",
+      "arresting_or_origin_agency": "Anderson Police",
+      "total_bond": "",
+      "prisoner_type": "Pre-Trial",
+      "classification": "",
+      "age_status": "38 as of 2026-12-12 (from DOB)",
+      "first_seen": "2026-12-12"
+    },
+    {
+      "full_name": "Thompson, Dakota Dowe",
+      "booking_number": "2026-00004463",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 08/29/1997; Age 29",
+      "charges": [
+        "Violation Community Corrections"
+      ],
+      "booking_datetime": "12/11/2026 12:00 PM",
+      "facility_housing": "",
+      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X23DU7?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2025-00003617",
+          "booking_datetime": "9/4/2025 5:11 PM",
+          "release_date": "1/23/2026 7:59 AM",
+          "charges": [
+            "Battery - Bodily Injury (A/M) (Sentenced to DOC)",
+            "Theft- all other larceny - value of property at least $750 and less than $50,000 - nibrs (Sentenced to DOC)",
+            "Criminal Vandalism (B/M) (Sentenced to DOC)",
+            "Confinement (Charge Not Filed)",
+            "Robbery (Sentenced to DOC)"
+          ]
+        }
+      ],
+      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-138100",
+      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
+      "source_last_updated": "not stated on page; fetched 2026-12-12T02:24:38-06:00",
+      "fetched_at": "2026-12-12T02:24:38-06:00",
+      "subject_number": "126643",
+      "photo_date": "12/11/2026 1:05 PM",
+      "arresting_or_origin_agency": "Madison County Sheriff",
+      "total_bond": "$0.00",
+      "prisoner_type": "Pre-Trial",
+      "classification": "",
+      "age_status": "29 as of 2026-12-12 (from DOB)",
+      "first_seen": "2026-12-12"
     }
   ]
 }
