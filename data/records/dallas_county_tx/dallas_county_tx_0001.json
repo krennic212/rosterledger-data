@@ -2,8 +2,8 @@
   "meta": {
     "jurisdiction": "dallas_county_tx",
     "shard": 1,
-    "record_count": 149,
-    "updated_at": "2026-12-12T02:32:19-06:00"
+    "record_count": 151,
+    "updated_at": "2026-12-13T04:35:53-06:00"
   },
   "records": [
     {
@@ -9761,6 +9761,84 @@
       "total_bond_amount": 100000.0,
       "age_status": "34 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-12"
+    },
+    {
+      "full_name": "MARTINEZ, STEVEN",
+      "booking_number": "26057086",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 1981-11-24",
+      "charges": [
+        "POSS CS PG 1/1-B <1G"
+      ],
+      "booking_datetime": "2026-12-11",
+      "facility_housing": "Kays Tower / KT 02-G",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/bc002a99-c058-3dcb-70c8-1cdaa14dbec2",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26057086",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-13T08:30:33Z (UTC, as stated); fetched 2026-12-13T02:30:33-06:00",
+      "fetched_at": "2026-12-13T02:30:33-06:00",
+      "ethnicity": "Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2642258",
+          "charge": "POSS CS PG 1/1-B <1G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2642258",
+          "bondAmount": 2500.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [],
+      "total_bond_amount": 2500.0,
+      "age_status": "45 as of 2026-12-13 (from DOB)",
+      "first_seen": "2026-12-13"
+    },
+    {
+      "full_name": "WALKER, JORRYN",
+      "booking_number": "26057029",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 2001-06-26",
+      "charges": [
+        "ASSAULT CAUSES BODILY INJ"
+      ],
+      "booking_datetime": "2026-12-11",
+      "facility_housing": "West Tower / 03P 01",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/97005faf-c630-27e4-914f-a2e2ad4faf21",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26057029",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-13T08:30:37Z (UTC, as stated); fetched 2026-12-13T02:30:37-06:00",
+      "fetched_at": "2026-12-13T02:30:37-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "M2644910",
+          "charge": "ASSAULT CAUSES BODILY INJ",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "M2644910",
+          "bondAmount": 1500.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [],
+      "total_bond_amount": 1500.0,
+      "age_status": "25 as of 2026-12-13 (from DOB)",
+      "first_seen": "2026-12-13"
     }
   ]
 }

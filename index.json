@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T02:32:20-06:00",
-  "latest_run": "2026-12-12",
-  "total_unique_records": 8049,
+  "generated_at": "2026-12-13T04:35:55-06:00",
+  "latest_run": "2026-12-13",
+  "total_unique_records": 8644,
   "url_patterns": {
     "raw": "https://raw.githubusercontent.com/krennic212/rosterledger-data/main/<path>",
     "pages": "https://krennic212.github.io/rosterledger-data/<path>"
@@ -55,199 +55,199 @@
   },
   "jurisdictions": {
     "allen_county_oh": {
-      "record_count": 194,
+      "record_count": 200,
       "shards": [
         {
           "path": "data/records/allen_county_oh/allen_county_oh_0001.json",
-          "record_count": 194,
-          "updated_at": "2026-12-12T02:32:19-06:00",
-          "bytes": 246143,
+          "record_count": 200,
+          "updated_at": "2026-12-13T04:35:53-06:00",
+          "bytes": 253854,
           "first_seen_min": "2026-12-09",
-          "last_seen_max": "2026-12-12"
+          "last_seen_max": "2026-12-13"
         }
       ],
       "last_seen_file": "data/records/allen_county_oh/last_seen.json",
-      "last_seen_max": "2026-12-12"
+      "last_seen_max": "2026-12-13"
     },
     "birmingham_al": {
-      "record_count": 183,
+      "record_count": 187,
       "shards": [
         {
           "path": "data/records/birmingham_al/birmingham_al_0001.json",
-          "record_count": 183,
-          "updated_at": "2026-12-12T02:32:19-06:00",
-          "bytes": 233435,
+          "record_count": 187,
+          "updated_at": "2026-12-13T04:35:53-06:00",
+          "bytes": 238739,
           "first_seen_min": "2026-12-09",
-          "last_seen_max": "2026-12-12"
+          "last_seen_max": "2026-12-13"
         }
       ],
       "last_seen_file": "data/records/birmingham_al/last_seen.json",
-      "last_seen_max": "2026-12-12"
+      "last_seen_max": "2026-12-13"
     },
     "chesapeake_va": {
-      "record_count": 632,
+      "record_count": 639,
       "shards": [
         {
           "path": "data/records/chesapeake_va/chesapeake_va_0001.json",
-          "record_count": 632,
-          "updated_at": "2026-12-12T02:32:19-06:00",
-          "bytes": 970656,
+          "record_count": 639,
+          "updated_at": "2026-12-13T04:35:53-06:00",
+          "bytes": 980571,
           "first_seen_min": "2026-12-09",
-          "last_seen_max": "2026-12-12"
+          "last_seen_max": "2026-12-13"
         }
       ],
       "last_seen_file": "data/records/chesapeake_va/last_seen.json",
-      "last_seen_max": "2026-12-12"
+      "last_seen_max": "2026-12-13"
     },
     "crawford_county_ks": {
-      "record_count": 115,
+      "record_count": 118,
       "shards": [
         {
           "path": "data/records/crawford_county_ks/crawford_county_ks_0001.json",
-          "record_count": 115,
-          "updated_at": "2026-12-12T02:32:19-06:00",
-          "bytes": 342517,
+          "record_count": 118,
+          "updated_at": "2026-12-13T04:35:53-06:00",
+          "bytes": 348083,
           "first_seen_min": "2026-12-09",
-          "last_seen_max": "2026-12-12"
+          "last_seen_max": "2026-12-13"
         }
       ],
       "last_seen_file": "data/records/crawford_county_ks/last_seen.json",
-      "last_seen_max": "2026-12-12"
+      "last_seen_max": "2026-12-13"
     },
     "dallas_county_tx": {
-      "record_count": 149,
+      "record_count": 151,
       "shards": [
         {
           "path": "data/records/dallas_county_tx/dallas_county_tx_0001.json",
-          "record_count": 149,
-          "updated_at": "2026-12-12T02:32:19-06:00",
-          "bytes": 340348,
+          "record_count": 151,
+          "updated_at": "2026-12-13T04:35:53-06:00",
+          "bytes": 343187,
           "first_seen_min": "2026-12-09",
-          "last_seen_max": "2026-12-12"
+          "last_seen_max": "2026-12-13"
         }
       ],
       "last_seen_file": "data/records/dallas_county_tx/last_seen.json",
-      "last_seen_max": "2026-12-12"
+      "last_seen_max": "2026-12-13"
     },
     "hancock_county_oh": {
-      "record_count": 105,
+      "record_count": 108,
       "shards": [
         {
           "path": "data/records/hancock_county_oh/hancock_county_oh_0001.json",
-          "record_count": 105,
-          "updated_at": "2026-12-12T02:32:19-06:00",
-          "bytes": 134451,
+          "record_count": 108,
+          "updated_at": "2026-12-13T04:35:53-06:00",
+          "bytes": 139120,
           "first_seen_min": "2026-12-09",
-          "last_seen_max": "2026-12-12"
+          "last_seen_max": "2026-12-13"
         }
       ],
       "last_seen_file": "data/records/hancock_county_oh/last_seen.json",
-      "last_seen_max": "2026-12-12"
+      "last_seen_max": "2026-12-13"
     },
     "jefferson_county_al": {
-      "record_count": 1570,
+      "record_count": 1593,
       "shards": [
         {
           "path": "data/records/jefferson_county_al/jefferson_county_al_0001.json",
-          "record_count": 1570,
-          "updated_at": "2026-12-12T02:32:19-06:00",
-          "bytes": 2147352,
+          "record_count": 1593,
+          "updated_at": "2026-12-13T04:35:53-06:00",
+          "bytes": 2180049,
           "first_seen_min": "2026-12-09",
-          "last_seen_max": "2026-12-12"
+          "last_seen_max": "2026-12-13"
         }
       ],
       "last_seen_file": "data/records/jefferson_county_al/last_seen.json",
-      "last_seen_max": "2026-12-12"
+      "last_seen_max": "2026-12-13"
     },
     "lorain_county_oh": {
-      "record_count": 389,
+      "record_count": 403,
       "shards": [
         {
           "path": "data/records/lorain_county_oh/lorain_county_oh_0001.json",
-          "record_count": 389,
-          "updated_at": "2026-12-12T02:32:19-06:00",
-          "bytes": 1308641,
+          "record_count": 403,
+          "updated_at": "2026-12-13T04:35:53-06:00",
+          "bytes": 1346366,
           "first_seen_min": "2026-12-09",
-          "last_seen_max": "2026-12-12"
+          "last_seen_max": "2026-12-13"
         }
       ],
       "last_seen_file": "data/records/lorain_county_oh/last_seen.json",
-      "last_seen_max": "2026-12-12"
+      "last_seen_max": "2026-12-13"
     },
     "madison_county_in_regional": {
-      "record_count": 380,
+      "record_count": 394,
       "shards": [
         {
           "path": "data/records/madison_county_in_regional/madison_county_in_regional_0001.json",
-          "record_count": 380,
-          "updated_at": "2026-12-12T02:32:19-06:00",
-          "bytes": 566944,
+          "record_count": 394,
+          "updated_at": "2026-12-13T04:35:53-06:00",
+          "bytes": 588988,
           "first_seen_min": "2026-12-09",
-          "last_seen_max": "2026-12-12"
+          "last_seen_max": "2026-12-13"
         }
       ],
       "last_seen_file": "data/records/madison_county_in_regional/last_seen.json",
-      "last_seen_max": "2026-12-12"
+      "last_seen_max": "2026-12-13"
     },
     "mecklenburg_county_nc": {
-      "record_count": 397,
+      "record_count": 471,
       "shards": [
         {
           "path": "data/records/mecklenburg_county_nc/mecklenburg_county_nc_0001.json",
-          "record_count": 397,
-          "updated_at": "2026-12-12T02:32:19-06:00",
-          "bytes": 734358,
+          "record_count": 471,
+          "updated_at": "2026-12-13T04:35:53-06:00",
+          "bytes": 884843,
           "first_seen_min": "2026-12-09",
-          "last_seen_max": "2026-12-12"
+          "last_seen_max": "2026-12-13"
         }
       ],
       "last_seen_file": "data/records/mecklenburg_county_nc/last_seen.json",
-      "last_seen_max": "2026-12-12"
+      "last_seen_max": "2026-12-13"
     },
     "muskingum_county_oh": {
-      "record_count": 201,
+      "record_count": 203,
       "shards": [
         {
           "path": "data/records/muskingum_county_oh/muskingum_county_oh_0001.json",
-          "record_count": 201,
-          "updated_at": "2026-12-12T02:32:19-06:00",
-          "bytes": 323549,
+          "record_count": 203,
+          "updated_at": "2026-12-13T04:35:53-06:00",
+          "bytes": 326006,
           "first_seen_min": "2026-12-09",
-          "last_seen_max": "2026-12-12"
+          "last_seen_max": "2026-12-13"
         }
       ],
       "last_seen_file": "data/records/muskingum_county_oh/last_seen.json",
-      "last_seen_max": "2026-12-12"
+      "last_seen_max": "2026-12-13"
     },
     "orange_county_fl": {
-      "record_count": 2596,
+      "record_count": 2805,
       "shards": [
         {
           "path": "data/records/orange_county_fl/orange_county_fl_0001.json",
-          "record_count": 2596,
-          "updated_at": "2026-12-12T02:32:19-06:00",
-          "bytes": 5941602,
+          "record_count": 2805,
+          "updated_at": "2026-12-13T04:35:53-06:00",
+          "bytes": 6493188,
           "first_seen_min": "2026-12-09",
-          "last_seen_max": "2026-12-12"
+          "last_seen_max": "2026-12-13"
         }
       ],
       "last_seen_file": "data/records/orange_county_fl/last_seen.json",
-      "last_seen_max": "2026-12-12"
+      "last_seen_max": "2026-12-13"
     },
     "tarrant_county_tx": {
-      "record_count": 1138,
+      "record_count": 1372,
       "shards": [
         {
           "path": "data/records/tarrant_county_tx/tarrant_county_tx_0001.json",
-          "record_count": 1138,
-          "updated_at": "2026-12-12T02:32:19-06:00",
-          "bytes": 2539631,
+          "record_count": 1372,
+          "updated_at": "2026-12-13T04:35:53-06:00",
+          "bytes": 3042042,
           "first_seen_min": "2026-12-09",
-          "last_seen_max": "2026-12-12"
+          "last_seen_max": "2026-12-13"
         }
       ],
       "last_seen_file": "data/records/tarrant_county_tx/last_seen.json",
-      "last_seen_max": "2026-12-12"
+      "last_seen_max": "2026-12-13"
     }
   },
   "runs": [
@@ -286,10 +286,19 @@
       "records_collected_this_run": 1564,
       "new_records": 140,
       "total_unique_in_master": 8049
+    },
+    {
+      "date": "2026-12-13",
+      "summary_csv": "data/2026-12-13/summary.csv",
+      "report_md": "data/2026-12-13/report.md",
+      "run_counts": "data/2026-12-13/run_counts.json",
+      "records_collected_this_run": 2370,
+      "new_records": 338,
+      "total_unique_in_master": 8644
     }
   ],
   "stored_photos_by_jurisdiction": {
-    "orange_county_fl": 2596,
-    "tarrant_county_tx": 1138
+    "orange_county_fl": 2805,
+    "tarrant_county_tx": 1372
   }
 }

@@ -1,13 +1,13 @@
-# Roster Ledger run report - 2026-12-12
+# Roster Ledger run report - 2026-12-13
 
-Generated 2026-12-12T02:32:19-06:00 (America/Chicago). Only official agency pages were used. Every record kept shows both a booking photo and a race value on the official page itself; race is copied exactly as shown and never inferred.
+Generated 2026-12-13T04:35:55-06:00 (America/Chicago). Only official agency pages were used. Every record kept shows both a booking photo and a race value on the official page itself; race is copied exactly as shown and never inferred.
 
-- Records collected this run: **1564** (new to the master store: **140**)
-- Total unique records in master store: **8049**
-- Dropped as under 18 as of the run date: **1** (never written to disk, counted only)
-- Dropped because the page marks the record juvenile/expunged/sealed: **0**
-- Kept with no age or DOB shown: **105** this run, 115 in the master store
-- Kept only because of the as-of-run-date rule (under 18 when booked, 18+ now): **2** this run, 31 in the master store
+- Records collected this run: **2370** (new to the master store: **338**)
+- Total unique records in master store: **8644**
+- Dropped as under 18 as of the run date: **6** (never written to disk, counted only)
+- Dropped because the page marks the record juvenile/expunged/sealed: **6**
+- Kept with no age or DOB shown: **107** this run, 118 in the master store
+- Kept only because of the as-of-run-date rule (under 18 when booked, 18+ now): **2** this run, 32 in the master store
 
 Age rule: age is judged as of the run date, using DOB when shown; if only an age is shown it is treated as the current age at fetch. Under-18s are dropped and re-checked on every run, so someone held out is added on the first run where they are 18+ and still listed.
 
@@ -15,15 +15,17 @@ Age rule: age is judged as of the run date, using DOB when shown; if only an age
 
 | Jurisdiction | Collected | New | Master total | Minors dropped | Juvenile/expunged dropped | No age | Method |
 |---|---|---|---|---|---|---|---|
-| allen_county_oh | 174 | 10 | 194 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| birmingham_al | 154 | 9 | 183 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| crawford_county_ks | 105 | 2 | 115 | 0 | 0 | 105 | 1: full public roster (plain HTTP) |
-| dallas_county_tx | 13 | 13 | 149 | 1 | 0 | 0 | 2: targeted surname search (plain HTTP), incomplete by design |
-| hancock_county_oh | 91 | 5 | 105 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| lorain_county_oh | 337 | 20 | 389 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| madison_county_in_regional | 347 | 11 | 380 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| mecklenburg_county_nc | 157 | 67 | 397 | 0 | 0 | 0 | 1: official recent-arrests list by arrest date (plain HTTP) |
-| muskingum_county_oh | 186 | 3 | 201 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| allen_county_oh | 176 | 6 | 200 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| birmingham_al | 151 | 4 | 187 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| chesapeake_va | 589 | 7 | 639 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| crawford_county_ks | 107 | 3 | 118 | 0 | 0 | 107 | 1: full public roster (plain HTTP) |
+| dallas_county_tx | 2 | 2 | 151 | 0 | 0 | 0 | 2: targeted surname search (plain HTTP), incomplete by design |
+| hancock_county_oh | 93 | 3 | 108 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| lorain_county_oh | 346 | 14 | 403 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| madison_county_in_regional | 359 | 14 | 394 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| mecklenburg_county_nc | 150 | 74 | 471 | 0 | 0 | 0 | 1: official recent-arrests list by arrest date (plain HTTP) |
+| muskingum_county_oh | 188 | 2 | 203 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| orange_county_fl | 209 | 209 | 2805 | 6 | 6 | 0 | 1: full in-custody list via A-Z prefix search (plain HTTP) |
 
 Name-search sites (Dallas, Tarrant) are **incomplete by design**: each run queries a rotating slice of the Census 2010 top-200 surnames (about 40 queries per site), so coverage grows run over run.
 
