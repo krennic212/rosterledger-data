@@ -5,35 +5,35 @@
     "source_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200?InCustody=True",
     "method": "full public in-custody roster + official detail pages (plain HTTP)",
     "robots_note": "no robots.txt (404) at https://birminghamal-wii.publicsafety.tylerapp.com; path allowed for *",
-    "roster_people_listed": 183,
+    "roster_people_listed": 188,
     "photo_url_sample_checks": {
-      "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Photo/11O2AJ2O?type=Full": "ok image/jpeg 34368 bytes",
-      "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Photo/11O2HVPZ?type=Full": "ok image/jpeg 29031 bytes",
-      "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Photo/11O4I24B?type=Full": "ok image/jpeg 25514 bytes"
+      "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Photo/11O16PUL?type=Full": "ok image/jpeg 40969 bytes",
+      "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Photo/11O4JST0?type=Full": "ok image/jpeg 30949 bytes",
+      "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Photo/11O4JP4V?type=Full": "ok image/jpeg 30859 bytes"
     },
     "stop_reason": "",
-    "run_date": "2026-12-13",
-    "record_count": 151,
+    "run_date": "2026-12-14",
+    "record_count": 156,
     "dropped_missing_photo_or_race": 32,
     "minor_filter": {
-      "input": 151,
-      "kept": 151,
+      "input": 156,
+      "kept": 156,
       "dropped_minor_as_of_run_date": 0,
       "dropped_marked_juvenile_or_expunged": 0,
       "kept_no_age_or_dob": 0,
       "kept_only_because_of_as_of_rule": 0
     },
     "dropped_placeholder_photo": 0,
-    "generated_at": "2026-12-13T02:25:06-06:00",
-    "records_in_this_run": 151,
-    "master_record_count": 187,
+    "generated_at": "2026-12-14T02:23:09-06:00",
+    "records_in_this_run": 156,
+    "master_record_count": 197,
     "master_shards": [
       "data/records/birmingham_al/birmingham_al_0001.json"
     ],
     "note": "Pointer copy: the records collected in the newest run (no photo copies). The full accumulated set is in master_shards.",
     "part": 1,
     "parts": 1,
-    "part_record_count": 151
+    "part_record_count": 156
   },
   "records": [
     {
@@ -73,7 +73,7 @@
       "classification": "",
       "age_status": "36 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Barton, April Roselia",
@@ -98,7 +98,7 @@
       "classification": "",
       "age_status": "50 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "BLAKE, KEENAN ALEXANDER",
@@ -127,7 +127,7 @@
       "classification": "",
       "age_status": "29 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "BLUE, DEMARCUS MARTEZ",
@@ -152,7 +152,7 @@
       "classification": "",
       "age_status": "28 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "BOLDEN, JAYLNN DEON",
@@ -181,7 +181,7 @@
       "classification": "",
       "age_status": "31 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Bond, Alyssa",
@@ -210,7 +210,7 @@
       "classification": "",
       "age_status": "32 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "BONNER, BRANDON GEREL",
@@ -258,7 +258,7 @@
       "classification": "",
       "age_status": "40 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "BONNER, KEARRA MARKAYA",
@@ -307,7 +307,7 @@
       "classification": "",
       "age_status": "32 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "BRACKIN, ALMITIA",
@@ -334,36 +334,7 @@
       "classification": "",
       "age_status": "67 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
-    },
-    {
-      "full_name": "BROWN, HENRY DEAUBREY JAMES",
-      "booking_number": "2026-00009014",
-      "race": "Black/African American",
-      "sex": "Male",
-      "age_or_dob": "DOB 05/30/1996; Age 30",
-      "charges": [
-        "FTA - Traffic Failure To Appear",
-        "FTA - Traffic Failure To Appear",
-        "FTA - Traffic Failure To Appear"
-      ],
-      "booking_datetime": "12/13/2026 1:11 AM",
-      "facility_housing": "",
-      "photo_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Photo/11O41PG4?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Detail/-722959",
-      "source_agency": "City of Birmingham (AL) Jail - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-13T02:17:46-06:00",
-      "fetched_at": "2026-12-13T02:17:46-06:00",
-      "subject_number": "",
-      "photo_date": "4/27/2025 1:30 PM",
-      "arresting_or_origin_agency": "Birmingham Police Department",
-      "total_bond": "$0.00",
-      "prisoner_type": "Misdemeanor Arrest",
-      "classification": "",
-      "age_status": "30 as of 2026-12-13 (from DOB)",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "BROWN, JAVION M",
@@ -390,7 +361,7 @@
       "classification": "",
       "age_status": "37 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Brown, Jermiah RASHAAD",
@@ -424,7 +395,7 @@
       "classification": "",
       "age_status": "29 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "CALHOUN, TYLIEJAH",
@@ -454,7 +425,7 @@
       "classification": "",
       "age_status": "20 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Camp, Natalie Marie",
@@ -482,7 +453,7 @@
       "classification": "",
       "age_status": "24 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Carter, Malcolm",
@@ -513,7 +484,34 @@
       "classification": "",
       "age_status": "33 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
+    },
+    {
+      "full_name": "COLIN, MICKEY",
+      "booking_number": "2026-00009033",
+      "race": "Black/African American",
+      "sex": "Male",
+      "age_or_dob": "DOB 10/01/1974; Age 52",
+      "charges": [
+        "Drug Trafficking"
+      ],
+      "booking_datetime": "12/13/2026 9:56 PM",
+      "facility_housing": "",
+      "photo_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Photo/11O4K10E?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Detail/-1681258",
+      "source_agency": "City of Birmingham (AL) Jail - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-14T02:16:04-06:00",
+      "fetched_at": "2026-12-14T02:16:04-06:00",
+      "subject_number": "",
+      "photo_date": "12/13/2026 11:38 PM",
+      "arresting_or_origin_agency": "Birmingham Police Department",
+      "total_bond": "$0.00",
+      "prisoner_type": "Felony Hold",
+      "classification": "",
+      "age_status": "52 as of 2026-12-14 (from DOB)",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Cooper, Victor",
@@ -542,7 +540,7 @@
       "classification": "",
       "age_status": "36 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "CROSBY, LINDA JOYCE",
@@ -581,7 +579,7 @@
       "classification": "",
       "age_status": "60 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "DANIELS, FAULON T",
@@ -608,7 +606,7 @@
       "classification": "",
       "age_status": "38 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "DAVENPORT, MELISSA",
@@ -636,7 +634,35 @@
       "classification": "",
       "age_status": "49 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
+    },
+    {
+      "full_name": "DAVIS, FREDERICK",
+      "booking_number": "2026-00009022",
+      "race": "Black/African American",
+      "sex": "Male",
+      "age_or_dob": "DOB 01/12/1993; Age 33",
+      "charges": [
+        "Bail/Bond Fee",
+        "Bench Warrant (Misdemeanor)"
+      ],
+      "booking_datetime": "12/13/2026 9:34 AM",
+      "facility_housing": "",
+      "photo_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Photo/11O3R71R?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Detail/-1372721",
+      "source_agency": "City of Birmingham (AL) Jail - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-14T02:16:22-06:00",
+      "fetched_at": "2026-12-14T02:16:22-06:00",
+      "subject_number": "",
+      "photo_date": "12/11/2023 7:31 AM",
+      "arresting_or_origin_agency": "Birmingham Police Department",
+      "total_bond": "$1,000.00",
+      "prisoner_type": "Misdemeanor Arrest",
+      "classification": "",
+      "age_status": "33 as of 2026-12-14 (from DOB)",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "DAVIS, KIMBERLY LANEY",
@@ -665,7 +691,7 @@
       "classification": "",
       "age_status": "57 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "DAVIS, ODAUJEO DEONTREZ",
@@ -692,7 +718,7 @@
       "classification": "",
       "age_status": "34 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "DESHAZO, KEANDRA MONIQUE",
@@ -720,7 +746,7 @@
       "classification": "",
       "age_status": "34 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "DINKINS, DEMETRIA  Junior",
@@ -751,7 +777,7 @@
       "classification": "",
       "age_status": "33 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "DOBY, BRANDON LADARRIUS",
@@ -779,7 +805,7 @@
       "classification": "",
       "age_status": "29 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "DONNER, RASHAD CORTEZ",
@@ -809,7 +835,7 @@
       "classification": "",
       "age_status": "31 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "DOSS, LONNIE DERAY",
@@ -838,36 +864,7 @@
       "classification": "",
       "age_status": "41 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
-    },
-    {
-      "full_name": "Dothard, Prentice lee",
-      "booking_number": "2026-00007988",
-      "race": "Black/African American",
-      "sex": "Male",
-      "age_or_dob": "DOB 02/17/1958; Age 68",
-      "charges": [
-        "FTA - Failure to Appear (Misdemeanor)",
-        "Bail/Bond Fee",
-        "Public Intoxication"
-      ],
-      "booking_datetime": "10/30/2026 7:00 PM",
-      "facility_housing": "",
-      "photo_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Photo/11O3VDOO?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Detail/-10142",
-      "source_agency": "City of Birmingham (AL) Jail - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:20:04-06:00",
-      "fetched_at": "2026-12-09T12:20:04-06:00",
-      "subject_number": "",
-      "photo_date": "9/30/2024 4:14 PM",
-      "arresting_or_origin_agency": "Birmingham Police Department",
-      "total_bond": "$250.00",
-      "prisoner_type": "Misdemeanor Arrest",
-      "classification": "",
-      "age_status": "68 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "DOUGLAS, GARY MARTEZ",
@@ -913,7 +910,7 @@
       "classification": "",
       "age_status": "32 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "EATON, DEMARCUS Andre",
@@ -941,7 +938,7 @@
       "classification": "",
       "age_status": "28 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Eaton, Ira DEXTER Junior",
@@ -969,7 +966,7 @@
       "classification": "",
       "age_status": "35 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "ECHOLS, KEUNDRA SHEVUNTE",
@@ -1000,7 +997,7 @@
       "classification": "",
       "age_status": "33 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "ECHOLS, VARNADO LERNON ECHOLS",
@@ -1030,7 +1027,7 @@
       "classification": "",
       "age_status": "56 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Epting, Brittney Lashae",
@@ -1059,7 +1056,7 @@
       "classification": "",
       "age_status": "36 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "EVANS, WILLIAM",
@@ -1068,6 +1065,16 @@
       "sex": "Male",
       "age_or_dob": "DOB 10/14/1986; Age 40",
       "charges": [
+        "Bail/Bond Fee",
+        "FTA - Failure to Appear (Misdemeanor)",
+        "FTA - Traffic Failure To Appear",
+        "FTA - Traffic Failure To Appear",
+        "FTA - Traffic Failure To Appear",
+        "FTA - Traffic Failure To Appear",
+        "FTA - Traffic Failure To Appear",
+        "FTA - Traffic Failure To Appear",
+        "FTA - Traffic Failure To Appear",
+        "FTA - Traffic Failure To Appear",
         "FTA - Traffic Failure To Appear"
       ],
       "booking_datetime": "12/13/2026 1:44 AM",
@@ -1076,17 +1083,17 @@
       "prior_bookings": [],
       "record_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Detail/-1665535",
       "source_agency": "City of Birmingham (AL) Jail - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-13T02:19:04-06:00",
-      "fetched_at": "2026-12-13T02:19:04-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-14T02:16:57-06:00",
+      "fetched_at": "2026-12-14T02:16:57-06:00",
       "subject_number": "",
       "photo_date": "7/24/2026 3:46 AM",
-      "arresting_or_origin_agency": "",
-      "total_bond": "$0.00",
+      "arresting_or_origin_agency": "Birmingham Police Department",
+      "total_bond": "$1,000.00",
       "prisoner_type": "Misdemeanor Arrest",
       "classification": "",
-      "age_status": "40 as of 2026-12-13 (from DOB)",
+      "age_status": "40 as of 2026-12-14 (from DOB)",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "FARMER, JOHN TRUETT",
@@ -1117,7 +1124,7 @@
       "classification": "",
       "age_status": "37 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "FEASTER, CORDEL JEMAR",
@@ -1145,7 +1152,7 @@
       "classification": "",
       "age_status": "39 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "FELLS, CEDRIC B",
@@ -1175,7 +1182,7 @@
       "classification": "",
       "age_status": "65 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Fields, Carl",
@@ -1203,7 +1210,7 @@
       "classification": "",
       "age_status": "53 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Flute, Ivanna Calyousha",
@@ -1231,7 +1238,7 @@
       "classification": "",
       "age_status": "26 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "FORREST, WILLIE H Third",
@@ -1262,7 +1269,7 @@
       "classification": "",
       "age_status": "50 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "GAINES, LANCE",
@@ -1291,7 +1298,7 @@
       "classification": "",
       "age_status": "36 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Gardner, Iris Antonyio",
@@ -1324,7 +1331,7 @@
       "classification": "",
       "age_status": "34 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Glenn, Breanna Jeannette",
@@ -1352,7 +1359,64 @@
       "classification": "",
       "age_status": "33 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
+    },
+    {
+      "full_name": "GORDON, CYRUS E",
+      "booking_number": "2026-00009027",
+      "race": "Black/African American",
+      "sex": "Male",
+      "age_or_dob": "DOB 06/09/1984; Age 42",
+      "charges": [
+        "Criminal Mischief 3rd",
+        "Disch Firearm into Occupied Bldg/Veh",
+        "Attempt to Commit Murder"
+      ],
+      "booking_datetime": "12/13/2026 1:50 PM",
+      "facility_housing": "",
+      "photo_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Photo/11O4K0VY?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Detail/-44457",
+      "source_agency": "City of Birmingham (AL) Jail - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-14T02:17:22-06:00",
+      "fetched_at": "2026-12-14T02:17:22-06:00",
+      "subject_number": "",
+      "photo_date": "12/13/2026 8:17 PM",
+      "arresting_or_origin_agency": "Birmingham Police Department",
+      "total_bond": "$0.00",
+      "prisoner_type": "Felony Hold",
+      "classification": "",
+      "age_status": "42 as of 2026-12-14 (from DOB)",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "full_name": "GREEN, DWIGHT CORTEZ",
+      "booking_number": "2026-00009016",
+      "race": "Black/African American",
+      "sex": "Male",
+      "age_or_dob": "DOB 11/02/1986; Age 40",
+      "charges": [
+        "Bail/Bond Fee",
+        "Criminal Trespass 3rd"
+      ],
+      "booking_datetime": "12/13/2026 2:55 AM",
+      "facility_housing": "",
+      "photo_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Photo/11O48HRZ?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Detail/-1503082",
+      "source_agency": "City of Birmingham (AL) Jail - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-14T02:17:27-06:00",
+      "fetched_at": "2026-12-14T02:17:27-06:00",
+      "subject_number": "",
+      "photo_date": "12/11/2025 9:00 PM",
+      "arresting_or_origin_agency": "Birmingham Police Department",
+      "total_bond": "$0.00",
+      "prisoner_type": "Misdemeanor Arrest",
+      "classification": "",
+      "age_status": "40 as of 2026-12-14 (from DOB)",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "GRIFFIN, PORCHE",
@@ -1380,7 +1444,7 @@
       "classification": "",
       "age_status": "34 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "HAMPTON, TAYLOR Lashawn",
@@ -1405,37 +1469,7 @@
       "classification": "",
       "age_status": "37 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
-    },
-    {
-      "full_name": "HARRIS, PAUL JONATHAN",
-      "booking_number": "2026-00008984",
-      "race": "Black/African American",
-      "sex": "Male",
-      "age_or_dob": "DOB 07/07/1981; Age 45",
-      "charges": [
-        "FTA - Traffic Failure To Appear",
-        "FTA - Traffic Failure To Appear",
-        "UPOM 2 -Possession of Marijuana-2nd Degree",
-        "Dangerous Drugs - Possession Of Dangerous Drugs"
-      ],
-      "booking_datetime": "12/11/2026 6:16 PM",
-      "facility_housing": "",
-      "photo_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Photo/11O4JYS3?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Detail/-1719412",
-      "source_agency": "City of Birmingham (AL) Jail - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-13T02:19:44-06:00",
-      "fetched_at": "2026-12-13T02:19:44-06:00",
-      "subject_number": "",
-      "photo_date": "12/11/2026 6:46 PM",
-      "arresting_or_origin_agency": "Birmingham Police Department",
-      "total_bond": "$0.00",
-      "prisoner_type": "Felony Hold",
-      "classification": "",
-      "age_status": "45 as of 2026-12-13 (from DOB)",
-      "first_seen": "2026-12-12",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "HARRIS, VONTA ANTAWYN",
@@ -1470,7 +1504,7 @@
       "classification": "",
       "age_status": "42 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "HARRISON, JONATHAN EDWARD",
@@ -1495,7 +1529,7 @@
       "classification": "",
       "age_status": "51 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "HAYES, JAMES KEITH",
@@ -1520,7 +1554,7 @@
       "classification": "",
       "age_status": "70 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "HAYWOOD, CHARLIE EARL",
@@ -1549,7 +1583,34 @@
       "classification": "",
       "age_status": "46 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
+    },
+    {
+      "full_name": "HAYWOOD, JERRY L",
+      "booking_number": "2026-00009032",
+      "race": "Black/African American",
+      "sex": "Male",
+      "age_or_dob": "DOB 10/11/1988; Age 38",
+      "charges": [
+        "Dangerous Drugs - Marijuana Possesion"
+      ],
+      "booking_datetime": "12/13/2026 7:12 PM",
+      "facility_housing": "",
+      "photo_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Photo/11O4K0VQ?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Detail/-1125054",
+      "source_agency": "City of Birmingham (AL) Jail - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-14T02:17:52-06:00",
+      "fetched_at": "2026-12-14T02:17:52-06:00",
+      "subject_number": "",
+      "photo_date": "12/13/2026 8:10 PM",
+      "arresting_or_origin_agency": "Birmingham Police Department",
+      "total_bond": "$0.00",
+      "prisoner_type": "Felony Hold",
+      "classification": "",
+      "age_status": "38 as of 2026-12-14 (from DOB)",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "HOOKS, CHARLIE E Junior",
@@ -1577,7 +1638,7 @@
       "classification": "",
       "age_status": "49 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "HOUGH, MONSHAY RENA",
@@ -1604,7 +1665,7 @@
       "classification": "",
       "age_status": "41 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Hubbard, Issac MARCUS",
@@ -1635,7 +1696,7 @@
       "classification": "",
       "age_status": "41 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "HUDSON, JEREME MARSHALL",
@@ -1665,7 +1726,7 @@
       "classification": "",
       "age_status": "40 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "HUDSON, ROBERT ROMAREZ Junior",
@@ -1690,7 +1751,7 @@
       "classification": "",
       "age_status": "37 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "JACKSON, JAMES EARL Junior",
@@ -1721,7 +1782,7 @@
       "classification": "",
       "age_status": "33 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "JACKSON, TYRONE",
@@ -1749,7 +1810,7 @@
       "classification": "",
       "age_status": "57 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "JAMES, ANTHONY TWAIN Third",
@@ -1777,7 +1838,7 @@
       "classification": "",
       "age_status": "29 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "JEFFERSON, BILLY JOE Junior",
@@ -1806,7 +1867,7 @@
       "classification": "",
       "age_status": "56 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "JEFFERY, RODNEY EARL",
@@ -1849,7 +1910,7 @@
       "classification": "",
       "age_status": "57 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "JENKINS, MICHAEL",
@@ -1880,7 +1941,52 @@
       "classification": "",
       "age_status": "58 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
+    },
+    {
+      "full_name": "Jimenez, Martha MEME",
+      "booking_number": "2026-00009019",
+      "race": "White - Caucasian",
+      "sex": "Female",
+      "age_or_dob": "DOB 05/03/1986; Age 40",
+      "charges": [
+        "Obstructing Governmental Operations",
+        "Aggravated Assault Family-Strong Arm-2nd Degree",
+        "Aggravated Assault Family-Strong Arm-2nd Degree",
+        "Aggravated Assault Family-Strong Arm-2nd Degree",
+        "Aggravated Assault Family-Strong Arm-2nd Degree",
+        "Aggravated Assault Family-Strong Arm-2nd Degree",
+        "FTA - Traffic Failure To Appear",
+        "FTA - Traffic Failure To Appear",
+        "Bail/Bond Fee",
+        "FTA - Failure to Appear (Misdemeanor)",
+        "Bail/Bond Fee",
+        "FTA - Failure to Appear (Misdemeanor)",
+        "FTA - Failure to Appear (Misdemeanor)",
+        "Bail/Bond Fee",
+        "FTA - Failure to Appear (Misdemeanor)",
+        "Bail/Bond Fee",
+        "FTA - Failure to Appear (Misdemeanor)",
+        "Bail/Bond Fee",
+        "Public Intoxication"
+      ],
+      "booking_datetime": "12/13/2026 5:10 AM",
+      "facility_housing": "",
+      "photo_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Photo/11O4D2I7?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Detail/-1125992",
+      "source_agency": "City of Birmingham (AL) Jail - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-14T02:18:24-06:00",
+      "fetched_at": "2026-12-14T02:18:24-06:00",
+      "subject_number": "",
+      "photo_date": "5/9/2026 5:38 AM",
+      "arresting_or_origin_agency": "Birmingham Police Department",
+      "total_bond": "$3,500.00",
+      "prisoner_type": "Misdemeanor Arrest",
+      "classification": "",
+      "age_status": "40 as of 2026-12-14 (from DOB)",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "JONES, KARLOS",
@@ -1911,7 +2017,7 @@
       "classification": "",
       "age_status": "47 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "JONES, TATIANA LEKETA",
@@ -1940,7 +2046,7 @@
       "classification": "",
       "age_status": "36 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "JORDAN, JESSE",
@@ -1967,7 +2073,7 @@
       "classification": "",
       "age_status": "29 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "KOCH, ISAAC DOYLE",
@@ -1997,7 +2103,7 @@
       "classification": "",
       "age_status": "41 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Ladd, Jordan",
@@ -2027,7 +2133,7 @@
       "classification": "",
       "age_status": "26 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Lee, Nicholas R",
@@ -2057,7 +2163,7 @@
       "classification": "",
       "age_status": "32 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "LEE, TREVON WARREN",
@@ -2087,7 +2193,7 @@
       "classification": "",
       "age_status": "29 as of 2026-12-13 (from DOB)",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "LEWIS, HERBERT LEE",
@@ -2115,7 +2221,35 @@
       "classification": "",
       "age_status": "46 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
+    },
+    {
+      "full_name": "LEWIS, KEITH EMANUEL",
+      "booking_number": "2026-00009029",
+      "race": "Black/African American",
+      "sex": "Male",
+      "age_or_dob": "DOB 02/11/1968; Age 58",
+      "charges": [
+        "UPOM 2 -Possession of Marijuana-2nd Degree",
+        "Dangerous Drugs - Possession Of Dangerous Drugs"
+      ],
+      "booking_datetime": "12/13/2026 2:16 PM",
+      "facility_housing": "",
+      "photo_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Photo/11O4K0VV?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Detail/-16551",
+      "source_agency": "City of Birmingham (AL) Jail - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-14T02:18:52-06:00",
+      "fetched_at": "2026-12-14T02:18:52-06:00",
+      "subject_number": "",
+      "photo_date": "12/13/2026 8:14 PM",
+      "arresting_or_origin_agency": "Birmingham Police Department",
+      "total_bond": "$0.00",
+      "prisoner_type": "Felony Hold",
+      "classification": "",
+      "age_status": "58 as of 2026-12-14 (from DOB)",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "LEWIS, TATIANA ANGELICA",
@@ -2140,7 +2274,7 @@
       "classification": "",
       "age_status": "30 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "LOWE, SHUNNASTY",
@@ -2165,7 +2299,7 @@
       "classification": "",
       "age_status": "37 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "LYLES, ALBERT GARY Third",
@@ -2195,7 +2329,42 @@
       "classification": "",
       "age_status": "43 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
+    },
+    {
+      "full_name": "Mack, James Edward",
+      "booking_number": "2026-00009036",
+      "race": "Black/African American",
+      "sex": "Male",
+      "age_or_dob": "DOB 11/01/1984; Age 42",
+      "charges": [
+        "FTA - Traffic Failure To Appear",
+        "FTA - Traffic Failure To Appear",
+        "FTA - Traffic Failure To Appear",
+        "FTA - Traffic Failure To Appear",
+        "FTA - Traffic Failure To Appear",
+        "FTA - Traffic Failure To Appear",
+        "FTA - Traffic Failure To Appear",
+        "FTA - Traffic Failure To Appear",
+        "FTA - Traffic Failure To Appear"
+      ],
+      "booking_datetime": "12/14/2026 12:26 AM",
+      "facility_housing": "",
+      "photo_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Photo/11O4K12S?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Detail/-194624",
+      "source_agency": "City of Birmingham (AL) Jail - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-14T02:19:02-06:00",
+      "fetched_at": "2026-12-14T02:19:02-06:00",
+      "subject_number": "",
+      "photo_date": "12/14/2026 12:52 AM",
+      "arresting_or_origin_agency": "Birmingham Police Department",
+      "total_bond": "$400.00",
+      "prisoner_type": "Misdemeanor Arrest",
+      "classification": "",
+      "age_status": "42 as of 2026-12-14 (from DOB)",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "MADISON, LACRYSTAL D",
@@ -2222,7 +2391,7 @@
       "classification": "",
       "age_status": "27 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Marbury, Michael D Third",
@@ -2251,7 +2420,7 @@
       "classification": "",
       "age_status": "35 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "MCCLUSKEY, TAMMY C",
@@ -2283,7 +2452,7 @@
       "classification": "",
       "age_status": "50 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "MCCOY, LAQUINTA",
@@ -2308,7 +2477,7 @@
       "classification": "",
       "age_status": "20 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "MCCRAY, DANIELLE LILLIAN",
@@ -2335,7 +2504,7 @@
       "classification": "",
       "age_status": "29 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "MCCURDY, MIKEL TRAMEL",
@@ -2363,7 +2532,7 @@
       "classification": "",
       "age_status": "23 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "McDowell, Shalandra Katress",
@@ -2395,7 +2564,7 @@
       "classification": "",
       "age_status": "45 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "MCSWAIN, BOYD",
@@ -2423,7 +2592,7 @@
       "classification": "",
       "age_status": "46 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "MITCHELL, GREGORY D",
@@ -2453,7 +2622,7 @@
       "classification": "",
       "age_status": "39 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "MITCHELL, TERRANCE",
@@ -2480,7 +2649,7 @@
       "classification": "",
       "age_status": "30 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "MITCHELL, ZEBEDEE",
@@ -2514,7 +2683,7 @@
       "classification": "",
       "age_status": "44 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "MONROE, RODERICUZ ERIC",
@@ -2542,7 +2711,7 @@
       "classification": "",
       "age_status": "30 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "MOORE, CEDRIC WAYNE",
@@ -2570,7 +2739,7 @@
       "classification": "",
       "age_status": "63 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "MOORE, IYONNA LANAY",
@@ -2597,7 +2766,7 @@
       "classification": "",
       "age_status": "18 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "MOORE, STEVEN MONTEZ",
@@ -2636,7 +2805,7 @@
       "classification": "",
       "age_status": "35 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "MORGAN, AMIAH JANAE",
@@ -2664,7 +2833,7 @@
       "classification": "",
       "age_status": "26 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "MORGAN, LAKORIA BRESHUN",
@@ -2689,7 +2858,7 @@
       "classification": "",
       "age_status": "27 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "MORROW, RICHARD Immaneul",
@@ -2724,7 +2893,7 @@
       "classification": "",
       "age_status": "40 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "MORTON, RONALD ANTHONY Second",
@@ -2752,7 +2921,7 @@
       "classification": "",
       "age_status": "42 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "MOSELY, SPARKLE JAVONNE",
@@ -2779,7 +2948,7 @@
       "classification": "",
       "age_status": "39 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "MUHAMMAD, DANARIAN J",
@@ -2815,7 +2984,7 @@
       "classification": "",
       "age_status": "33 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Murray, Breona NICOLE",
@@ -2833,21 +3002,21 @@
       ],
       "booking_datetime": "12/3/2026 6:54 PM",
       "facility_housing": "",
-      "photo_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Photo/11O38C18?type=Full",
+      "photo_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Photo/11O4K0R6?type=Full",
       "prior_bookings": [],
       "record_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Detail/-983668",
       "source_agency": "City of Birmingham (AL) Jail - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:22:47-06:00",
-      "fetched_at": "2026-12-09T12:22:47-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-14T02:20:02-06:00",
+      "fetched_at": "2026-12-14T02:20:02-06:00",
       "subject_number": "",
-      "photo_date": "3/10/2022 2:45 PM",
+      "photo_date": "12/13/2026 5:37 PM",
       "arresting_or_origin_agency": "Birmingham Police Department",
       "total_bond": "$1,000.00",
       "prisoner_type": "Misdemeanor Arrest",
       "classification": "",
-      "age_status": "26 as of 2026-12-09 (from DOB)",
+      "age_status": "26 as of 2026-12-14 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "NICKSON, CLANCE MARTEZ",
@@ -2887,7 +3056,7 @@
       "classification": "",
       "age_status": "41 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "NJENGA, SIMON K",
@@ -2921,7 +3090,7 @@
       "classification": "",
       "age_status": "44 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Njenga, Simon Kagiri",
@@ -2956,7 +3125,7 @@
       "classification": "",
       "age_status": "44 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "PARNELL, EARL SEAN",
@@ -2989,7 +3158,7 @@
       "classification": "",
       "age_status": "53 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "PATTERSON, KEVIN WESLEY",
@@ -3017,7 +3186,7 @@
       "classification": "",
       "age_status": "34 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Phillips, Derrick Dewayne",
@@ -3045,7 +3214,7 @@
       "classification": "",
       "age_status": "46 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "PICKETT, JAMIRON LESTWON",
@@ -3074,7 +3243,7 @@
       "classification": "",
       "age_status": "29 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Powell, Damon",
@@ -3113,7 +3282,7 @@
       "classification": "",
       "age_status": "39 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "RANKINS, JORDHAN DEHAVILLAND",
@@ -3145,7 +3314,7 @@
       "classification": "",
       "age_status": "37 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "RAPLEY, SEDERA LASHEA",
@@ -3190,7 +3359,34 @@
       "classification": "",
       "age_status": "47 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
+    },
+    {
+      "full_name": "RICE, DERRICK DEWAYNE Junior",
+      "booking_number": "2026-00009026",
+      "race": "Black/African American",
+      "sex": "Male",
+      "age_or_dob": "DOB 08/29/1998; Age 28",
+      "charges": [
+        "Identity Theft"
+      ],
+      "booking_datetime": "12/13/2026 12:39 PM",
+      "facility_housing": "",
+      "photo_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Photo/11O4K0W4?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Detail/-467463",
+      "source_agency": "City of Birmingham (AL) Jail - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-14T02:20:42-06:00",
+      "fetched_at": "2026-12-14T02:20:42-06:00",
+      "subject_number": "",
+      "photo_date": "12/13/2026 8:20 PM",
+      "arresting_or_origin_agency": "Birmingham Police Department",
+      "total_bond": "$0.00",
+      "prisoner_type": "Felony Hold",
+      "classification": "",
+      "age_status": "28 as of 2026-12-14 (from DOB)",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Richardson, Donald",
@@ -3218,7 +3414,7 @@
       "classification": "",
       "age_status": "39 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "RINTRONA, DOMINICK",
@@ -3247,7 +3443,7 @@
       "classification": "",
       "age_status": "43 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "ROBERTSON, PETER CHRISTOPHER",
@@ -3275,7 +3471,7 @@
       "classification": "",
       "age_status": "71 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "ROCKETTE, MEUNTEZ DATERRUS",
@@ -3303,7 +3499,7 @@
       "classification": "",
       "age_status": "31 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "RUSSELL, ANDREW C Junior",
@@ -3330,7 +3526,7 @@
       "classification": "",
       "age_status": "61 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Rutledge-Davis, Jamarcus",
@@ -3360,7 +3556,7 @@
       "classification": "",
       "age_status": "25 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "SAVAGE, ADARIUS",
@@ -3388,7 +3584,7 @@
       "classification": "",
       "age_status": "33 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "SCARBROUGH, DOBBY",
@@ -3419,7 +3615,7 @@
       "classification": "",
       "age_status": "49 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Shelton, Criston I",
@@ -3446,7 +3642,7 @@
       "classification": "",
       "age_status": "23 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "SHUFFORD, AMANDA QUAMIKA",
@@ -3475,36 +3671,7 @@
       "classification": "",
       "age_status": "34 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
-    },
-    {
-      "full_name": "SHUFFORD, ANTHONY WAYNE",
-      "booking_number": "2026-00009009",
-      "race": "Black/African American",
-      "sex": "Male",
-      "age_or_dob": "DOB 01/27/1979; Age 47",
-      "charges": [
-        "Possession of Burglars Tools",
-        "UBEV No Theft",
-        "Burglary-Non-Residence-No Force-3rd Degree"
-      ],
-      "booking_datetime": "12/12/2026 6:39 PM",
-      "facility_housing": "",
-      "photo_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Photo/11O49VF9?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Detail/-800213",
-      "source_agency": "City of Birmingham (AL) Jail - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-13T02:23:01-06:00",
-      "fetched_at": "2026-12-13T02:23:01-06:00",
-      "subject_number": "",
-      "photo_date": "1/21/2026 10:13 PM",
-      "arresting_or_origin_agency": "Birmingham Police Department",
-      "total_bond": "$0.00",
-      "prisoner_type": "Felony Hold",
-      "classification": "",
-      "age_status": "47 as of 2026-12-13 (from DOB)",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "SIMS, SIGOURNEY ANN",
@@ -3532,7 +3699,7 @@
       "classification": "",
       "age_status": "35 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "SMITH, DONTE MONTEZ",
@@ -3561,7 +3728,7 @@
       "classification": "",
       "age_status": "46 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "SMITH, JOSH LEONARD",
@@ -3588,7 +3755,7 @@
       "classification": "",
       "age_status": "24 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "SMITH, KAREN ALLISON",
@@ -3616,7 +3783,7 @@
       "classification": "",
       "age_status": "49 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "SMITH, KENNETH RAYVON",
@@ -3643,7 +3810,7 @@
       "classification": "",
       "age_status": "61 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "SMITH, MIKEL LENARD",
@@ -3674,7 +3841,7 @@
       "classification": "",
       "age_status": "23 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Smith, Vance Courtland Junior",
@@ -3702,7 +3869,7 @@
       "classification": "",
       "age_status": "58 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Southall, Dalvin Devante",
@@ -3737,7 +3904,7 @@
       "classification": "",
       "age_status": "34 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "STEVENS, RICKY BRUCE Junior",
@@ -3765,7 +3932,7 @@
       "classification": "",
       "age_status": "44 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "TAIT, LOSHERA DARNELL",
@@ -3800,7 +3967,7 @@
       "classification": "",
       "age_status": "38 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "TATE, LAMONTAY R",
@@ -3831,7 +3998,7 @@
       "classification": "",
       "age_status": "32 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "TAYLOR, JOHN HENRY",
@@ -3856,7 +4023,7 @@
       "classification": "",
       "age_status": "60 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "terry, stefron dion",
@@ -3881,7 +4048,7 @@
       "classification": "",
       "age_status": "49 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "THOMAS, DESMOND ANTIONIO",
@@ -3909,7 +4076,7 @@
       "classification": "",
       "age_status": "42 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "THOMAS, RICKEY LEE Junior",
@@ -3985,7 +4152,7 @@
       "classification": "",
       "age_status": "40 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "TONEY, ANDREA DAMARIS",
@@ -4012,7 +4179,7 @@
       "classification": "",
       "age_status": "44 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "TRAINER, ALLEN JEROME Junior",
@@ -4086,7 +4253,7 @@
       "classification": "",
       "age_status": "38 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "TURNER, ALVIN LARICO",
@@ -4118,7 +4285,7 @@
       "classification": "",
       "age_status": "37 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "WADE, ARREDONDO",
@@ -4143,7 +4310,7 @@
       "classification": "",
       "age_status": "35 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "WADE, JOHN",
@@ -4168,7 +4335,7 @@
       "classification": "",
       "age_status": "73 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "WALKER, LAVOSIERA M",
@@ -4210,7 +4377,35 @@
       "classification": "",
       "age_status": "34 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
+    },
+    {
+      "full_name": "WASHINGTON, JEROME",
+      "booking_number": "2026-00009035",
+      "race": "Black/African American",
+      "sex": "Male",
+      "age_or_dob": "DOB 07/31/1978; Age 48",
+      "charges": [
+        "Bail/Bond Fee",
+        "UPOM 2 -Possession of Marijuana-2nd Degree"
+      ],
+      "booking_datetime": "12/14/2026 12:03 AM",
+      "facility_housing": "",
+      "photo_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Photo/11O4K12O?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Detail/-11613",
+      "source_agency": "City of Birmingham (AL) Jail - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-14T02:22:19-06:00",
+      "fetched_at": "2026-12-14T02:22:19-06:00",
+      "subject_number": "",
+      "photo_date": "12/14/2026 12:50 AM",
+      "arresting_or_origin_agency": "Birmingham Police Department",
+      "total_bond": "$0.00",
+      "prisoner_type": "Misdemeanor Arrest",
+      "classification": "",
+      "age_status": "48 as of 2026-12-14 (from DOB)",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "WEAVER, RONALD LEE",
@@ -4238,7 +4433,7 @@
       "classification": "",
       "age_status": "54 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "WELLS, TADARIUS DEON",
@@ -4271,7 +4466,7 @@
       "classification": "",
       "age_status": "34 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Wheelock, Jared",
@@ -4299,7 +4494,7 @@
       "classification": "",
       "age_status": "31 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "WHITE, KELVIN LAMAR",
@@ -4328,7 +4523,7 @@
       "classification": "",
       "age_status": "27 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "WHITTAKER, JULIAN LANDARRELL",
@@ -4361,7 +4556,7 @@
       "classification": "",
       "age_status": "50 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "WILLIAMS, DAVID LEE",
@@ -4389,7 +4584,7 @@
       "classification": "",
       "age_status": "66 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Williams, Marcellus Oneal",
@@ -4419,7 +4614,7 @@
       "classification": "",
       "age_status": "32 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Wilson, Deon L",
@@ -4444,7 +4639,7 @@
       "classification": "",
       "age_status": "40 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Wilson, Patril LAVETT",
@@ -4473,7 +4668,7 @@
       "classification": "",
       "age_status": "48 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "WINDHAM, JOHN",
@@ -4500,7 +4695,7 @@
       "classification": "",
       "age_status": "24 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "WORSHAM, ARRION DEMAR",
@@ -4531,7 +4726,7 @@
       "classification": "",
       "age_status": "42 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Yelverton, Tiffany LaBlessin",
@@ -4565,44 +4760,7 @@
       "classification": "",
       "age_status": "33 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
-    },
-    {
-      "full_name": "YOUNG, RAYMOND DOUGLAS Junior",
-      "booking_number": "2026-00009002",
-      "race": "Black/African American",
-      "sex": "Male",
-      "age_or_dob": "DOB 04/08/1992; Age 34",
-      "charges": [
-        "Bail/Bond Fee",
-        "FTA - Failure to Appear (Misdemeanor)",
-        "FTA - Failure to Appear (Misdemeanor)",
-        "FTA - Failure to Appear (Misdemeanor)",
-        "Bail/Bond Fee",
-        "FTA - Failure to Appear (Misdemeanor)",
-        "FTA - Failure to Appear (Misdemeanor)",
-        "Bail/Bond Fee",
-        "FTA - Failure to Appear (Misdemeanor)",
-        "FTA - Failure to Appear (Misdemeanor)",
-        "Burglary-Residence-No Force-3rd Degree"
-      ],
-      "booking_datetime": "12/12/2026 2:53 PM",
-      "facility_housing": "",
-      "photo_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Photo/11O47UDJ?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://birminghamal-wii.publicsafety.tylerapp.com/AL0010200/Inmate/Detail/-1277076",
-      "source_agency": "City of Birmingham (AL) Jail - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-13T02:24:53-06:00",
-      "fetched_at": "2026-12-13T02:24:53-06:00",
-      "subject_number": "",
-      "photo_date": "11/20/2025 8:57 PM",
-      "arresting_or_origin_agency": "Birmingham Police Department",
-      "total_bond": "$500.00",
-      "prisoner_type": "Felony Hold",
-      "classification": "",
-      "age_status": "34 as of 2026-12-13 (from DOB)",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "YOUNG, SHAWANA RENEE",
@@ -4630,7 +4788,7 @@
       "classification": "",
       "age_status": "56 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "full_name": "Yow, Lapreston  Third",
@@ -4666,7 +4824,7 @@
       "classification": "",
       "age_status": "37 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     }
   ]
 }

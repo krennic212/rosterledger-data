@@ -2,8 +2,8 @@
   "meta": {
     "jurisdiction": "dallas_county_tx",
     "shard": 1,
-    "record_count": 151,
-    "updated_at": "2026-12-13T04:35:53-06:00"
+    "record_count": 152,
+    "updated_at": "2026-12-14T05:54:19-06:00"
   },
   "records": [
     {
@@ -9839,6 +9839,45 @@
       "total_bond_amount": 1500.0,
       "age_status": "25 as of 2026-12-13 (from DOB)",
       "first_seen": "2026-12-13"
+    },
+    {
+      "full_name": "EDWARDS, JONDARIUS",
+      "booking_number": "26057121",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1999-10-26",
+      "charges": [
+        "ROBBERY"
+      ],
+      "booking_datetime": "2026-12-11",
+      "facility_housing": "North Tower / 2W02",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/890050aa-aeb3-b62a-8aa6-c330b84fa933",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26057121",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-14T08:28:22Z (UTC, as stated); fetched 2026-12-14T02:28:22-06:00",
+      "fetched_at": "2026-12-14T02:28:22-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2677462",
+          "charge": "ROBBERY",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2677462",
+          "bondAmount": 10000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [],
+      "total_bond_amount": 10000.0,
+      "age_status": "27 as of 2026-12-14 (from DOB)",
+      "first_seen": "2026-12-14"
     }
   ]
 }
