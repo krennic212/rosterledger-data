@@ -5,27 +5,27 @@
     "source_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford?InCustody=True",
     "method": "full public in-custody roster + official detail pages (plain HTTP)",
     "robots_note": "no robots.txt (404) at https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com; path allowed for *",
-    "roster_people_listed": 107,
+    "roster_people_listed": 104,
     "photo_url_sample_checks": {
-      "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0RFCR?type=Full": "ok image/jpeg 19962 bytes",
-      "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0R95A?type=Full": "ok image/jpeg 20824 bytes",
-      "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0RCJH?type=Full": "ok image/jpeg 17237 bytes"
+      "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0RCYX?type=Full": "ok image/jpeg 18990 bytes",
+      "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0RGGU?type=Full": "ok image/jpeg 11826 bytes",
+      "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0S27S?type=Full": "ok image/jpeg 15568 bytes"
     },
     "stop_reason": "",
-    "run_date": "2026-12-14",
-    "record_count": 106,
+    "run_date": "2026-12-15",
+    "record_count": 103,
     "dropped_missing_photo_or_race": 1,
     "minor_filter": {
-      "input": 106,
-      "kept": 106,
+      "input": 103,
+      "kept": 103,
       "dropped_minor_as_of_run_date": 0,
       "dropped_marked_juvenile_or_expunged": 0,
-      "kept_no_age_or_dob": 106,
+      "kept_no_age_or_dob": 103,
       "kept_only_because_of_as_of_rule": 0
     },
     "dropped_placeholder_photo": 0,
-    "generated_at": "2026-12-14T02:19:45-06:00",
-    "records_in_this_run": 106,
+    "generated_at": "2026-12-15T02:13:46-06:00",
+    "records_in_this_run": 103,
     "master_record_count": 119,
     "master_shards": [
       "data/records/crawford_county_ks/crawford_county_ks_0001.json"
@@ -33,7 +33,7 @@
     "note": "Pointer copy: the records collected in the newest run (no photo copies). The full accumulated set is in master_shards.",
     "part": 1,
     "parts": 1,
-    "part_record_count": 106
+    "part_record_count": 103
   },
   "records": [
     {
@@ -206,7 +206,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "ASHBACHER, ZANE ALEXANDER",
@@ -253,7 +253,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "BEARD, AARON MICHEAL",
@@ -262,6 +262,7 @@
       "sex": "Male",
       "age_or_dob": "",
       "charges": [
+        "Escape from custody; While being held for a misdemeanor",
         "Failure to appear"
       ],
       "booking_datetime": "4/3/2026 8:44 AM",
@@ -357,8 +358,8 @@
       ],
       "record_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Detail/-18368",
       "source_agency": "Crawford County Sheriff's Office / Pittsburg (KS) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:18:47-06:00",
-      "fetched_at": "2026-12-09T12:18:47-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:09:26-06:00",
+      "fetched_at": "2026-12-15T02:09:26-06:00",
       "subject_number": "3779",
       "photo_date": "4/3/2026 9:03 AM",
       "arresting_or_origin_agency": "",
@@ -367,7 +368,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "BERGER, ERIC CORNELL",
@@ -436,7 +437,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "BLICK-DAVIS, TALIA BREE",
@@ -500,7 +501,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "BRISBIN, WADE ALLEN",
@@ -564,7 +565,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "BROOKS, CHRISTOPHER LEE",
@@ -600,7 +601,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "BROWN, JUSTIN DAVID",
@@ -722,7 +723,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "BURGESS, WESLEY SHAKIL",
@@ -779,7 +780,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "BURNS, RICKEY NMI Senior",
@@ -808,7 +809,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "CARRIER, BENJAMIN CHARLES",
@@ -837,7 +838,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "CARRILLO, NICHOLAS ADAM",
@@ -876,7 +877,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "CARROLL, SCOTT DALE",
@@ -923,7 +924,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "CASSETT, LUCUS RAY",
@@ -1009,7 +1010,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "CLINTON, DEREK ARTHUR",
@@ -1095,7 +1096,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "COBARRUBIO, ALEXIS DOMANIQUE",
@@ -1184,7 +1185,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "COLEMAN, KENLI JEANE",
@@ -1239,7 +1240,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "COLLINS, JUSTIN JADE",
@@ -1300,7 +1301,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "CONNESS, RICHARD DUANE Junior",
@@ -1452,7 +1453,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "CORBITT, TONY VICKERS",
@@ -1593,7 +1594,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "CORRELL, JOHN DAVID",
@@ -1638,7 +1639,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "CUBIE, WILLIE LEE Junior",
@@ -1690,7 +1691,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "DAVIS, NIKKI KAKEIA",
@@ -1775,7 +1776,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "DENTON, JACOB LEE",
@@ -1829,7 +1830,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "DERRY, NATHAN EMANUEL",
@@ -1859,7 +1860,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "DEVORE, JEFFREY DWAYNE",
@@ -2008,7 +2009,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "DEWEES, RICHARD LEE",
@@ -2056,7 +2057,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "DOHLE, BARBARA JO",
@@ -2144,7 +2145,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "DOUGLAS, LISA MARIE",
@@ -2260,7 +2261,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "DURDEN, DEMITRA ANN",
@@ -2316,7 +2317,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "FAIRBANKS, STEVEN CHASE",
@@ -2363,7 +2364,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "FOLLOWILL, CHET WAYNE",
@@ -2415,7 +2416,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "FONDREN, CAYDEN LARENZ",
@@ -2444,7 +2445,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "FORKNER, CHRISTOPHER DALE",
@@ -2510,7 +2511,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "FOUNTAIN, JAMES DEWAYNE Junior",
@@ -2646,7 +2647,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "FRYE, JESSE DEAN",
@@ -2721,7 +2722,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "FUQUA, WILLIAM ALLEN LEE",
@@ -2853,7 +2854,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "GALLOWAY, JOHN FREDRICK-LOUIS",
@@ -2937,7 +2938,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "GARCIA-SALAS, EDGAR MANUEL",
@@ -3121,7 +3122,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "GIDEON, TAMMIE IRENE",
@@ -3157,7 +3158,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "GONZALEZ, SOPHEA HELEN",
@@ -3186,7 +3187,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "GREEN, JOSHUA MAX",
@@ -3231,7 +3232,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "GREGG, ATRAILE LEE",
@@ -3292,7 +3293,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "GREGG, DOUGLAS EDWARD",
@@ -3329,7 +3330,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "HELTON, JOSHUA DANIEL",
@@ -3365,34 +3366,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
-    },
-    {
-      "full_name": "HENRY, BRUCE LEE",
-      "booking_number": "2026-00001802",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "",
-      "charges": [
-        "Parole Violation, Corrections"
-      ],
-      "booking_datetime": "12/2/2026 9:30 AM",
-      "facility_housing": "",
-      "photo_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0SBL0?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Detail/-117120",
-      "source_agency": "Crawford County Sheriff's Office / Pittsburg (KS) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:20:22-06:00",
-      "fetched_at": "2026-12-09T12:20:22-06:00",
-      "subject_number": "38254",
-      "photo_date": "12/2/2026 10:08 AM",
-      "arresting_or_origin_agency": "",
-      "total_bond": "$0.00",
-      "prisoner_type": "Newly Charged",
-      "classification": "",
-      "age_status": "no age or DOB shown on page",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "HERNANDEZ-AGUILAR, WHITNEY DYAN",
@@ -3432,7 +3406,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "HILL, NICTORIA MICHELLE",
@@ -3522,7 +3496,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "HOLLINGSWORTH, LUCAS EUGENE BLAINE",
@@ -3592,7 +3566,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "HOUDASHELT, THOMAS PAUL Junior",
@@ -3633,7 +3607,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "HUNTER, WILLIAM RAY",
@@ -3716,7 +3690,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "JOHNSON, MERTERRIOUS LENONARD",
@@ -3914,7 +3888,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "JOHNSON, MICHELLE DAWN",
@@ -3996,7 +3970,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "JONES, JAMES PAUL",
@@ -4031,7 +4005,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "LALIMO, WALTER",
@@ -4097,7 +4071,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "LAMBERT, ROBERT ANTHONY",
@@ -4294,7 +4268,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "LAWYER, EGAN LEO",
@@ -4335,7 +4309,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "LEE, CHRISTOPHER EDWARD",
@@ -4391,7 +4365,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "LEE, DEDARIUS DECODIYA",
@@ -4429,7 +4403,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "LEGITT, AUSTEEN ELAINE",
@@ -4504,7 +4478,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "LEIGH, CHRISTOPHER TYLER",
@@ -4758,7 +4732,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "LEON, BRETT LOUIS",
@@ -4897,7 +4871,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "LEVY, MONTAE TIRAEL",
@@ -4928,7 +4902,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "LEWIS, JERAMIE DANIEL",
@@ -5111,7 +5085,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "LOPEZ LOPEZ, JUAN DE JESUS",
@@ -5143,7 +5117,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "LOPEZ-CRISTOBAL, FREDY NMI",
@@ -5176,7 +5150,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "LOVELAND, KAYCE MARIE",
@@ -5270,7 +5244,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "MASHEK, DANIEL JAMES",
@@ -5379,7 +5353,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "MASLEN, HUNTER ALLEN",
@@ -5407,7 +5381,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "MESSER, LATRISTA DAWN",
@@ -5538,7 +5512,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "MULLOY, DESTRY WAYNE",
@@ -5577,7 +5551,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "NIMS, KENNEDI STAFFORD",
@@ -5739,7 +5713,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "PARIS, ANTONIO ALONZIA E",
@@ -5806,7 +5780,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "PELICAN, JOHN LEE",
@@ -5855,7 +5829,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "PEPPER, TERRELL LEE",
@@ -5991,7 +5965,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "PHILLIPS, KENNETH RAY Junior",
@@ -6031,7 +6005,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "POWELL, CARL THOMAS Second",
@@ -6137,7 +6111,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "REED, KEATON XAVIER",
@@ -6172,7 +6146,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "ROBERTSON, JOHN DOUGLAS Junior",
@@ -6340,7 +6314,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "ROBERTSON, WESLEY ALLEN",
@@ -6534,7 +6508,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "RUCKMAN, ALLEN JOSEPH",
@@ -6606,105 +6580,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
-    },
-    {
-      "full_name": "SEELEY, CRYSTAL DAWN",
-      "booking_number": "2026-00001838",
-      "race": "White",
-      "sex": "Female",
-      "age_or_dob": "",
-      "charges": [
-        "Failure to appear"
-      ],
-      "booking_datetime": "12/13/2026 5:08 PM",
-      "facility_housing": "",
-      "photo_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0SEK5?type=Full",
-      "prior_bookings": [
-        {
-          "booking_number": "2026-00001670",
-          "booking_datetime": "10/29/2026 3:59 PM",
-          "release_date": "10/30/2026 9:12 AM",
-          "charges": [
-            "Parole Violation, Corrections"
-          ]
-        },
-        {
-          "booking_number": "2026-00000636",
-          "booking_datetime": "4/25/2026 10:16 PM",
-          "release_date": "4/26/2026 1:45 AM",
-          "charges": [
-            "No Proof Of Insurance",
-            "Operate a motor vehicle without a valid license",
-            "Failure to appear"
-          ]
-        },
-        {
-          "booking_number": "2024-00001048",
-          "booking_datetime": "7/6/2024 2:36 PM",
-          "release_date": "7/6/2024 4:36 PM",
-          "charges": [
-            "Failure to appear"
-          ]
-        },
-        {
-          "booking_number": "2023-00000510",
-          "booking_datetime": "4/4/2023 3:40 PM",
-          "release_date": "4/4/2023 4:16 PM",
-          "charges": [
-            "Failure to appear",
-            "Failure to appear"
-          ]
-        },
-        {
-          "booking_number": "2021-00001403",
-          "booking_datetime": "9/29/2021 9:07 AM",
-          "release_date": "3/3/2022 6:34 AM",
-          "charges": [
-            "Failure to appear",
-            "Failure to appear",
-            "Failure to appear",
-            "Failure to appear",
-            "Failure to appear",
-            "Failure to appear",
-            "Failure to appear"
-          ]
-        },
-        {
-          "booking_number": "2021-00000746",
-          "booking_datetime": "6/8/2021 7:53 PM",
-          "release_date": "6/9/2021 12:32 PM",
-          "charges": [
-            "Failure to appear",
-            "Failure to appear"
-          ]
-        },
-        {
-          "booking_number": "2019-00002027",
-          "booking_datetime": "10/11/2019 11:41 AM",
-          "release_date": "1/8/2020 7:08 AM",
-          "charges": [
-            "Traffic contraband in corr/care facility; Intro item on grounds",
-            "Hold for Court",
-            "Parole Violation, Corrections",
-            "Probation Violation",
-            "Probation Violation"
-          ]
-        }
-      ],
-      "record_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Detail/-14902",
-      "source_agency": "Crawford County Sheriff's Office / Pittsburg (KS) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-14T02:18:37-06:00",
-      "fetched_at": "2026-12-14T02:18:37-06:00",
-      "subject_number": "2718",
-      "photo_date": "12/13/2026 5:32 PM",
-      "arresting_or_origin_agency": "",
-      "total_bond": "$1,000.00",
-      "prisoner_type": "Newly Charged",
-      "classification": "",
-      "age_status": "no age or DOB shown on page",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "SHORT, IAN JOSEPH",
@@ -6832,7 +6708,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "SIGLIN, TIMOTHY FRANCIS",
@@ -6897,7 +6773,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "SIMPSON, MICHAEL CORTEZ",
@@ -6925,34 +6801,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
-    },
-    {
-      "full_name": "SPENCER, CHEROKEE SIOUX",
-      "booking_number": "2026-00001835",
-      "race": "White",
-      "sex": "Female",
-      "age_or_dob": "",
-      "charges": [
-        "SERVING TIME"
-      ],
-      "booking_datetime": "12/12/2026 5:47 AM",
-      "facility_housing": "",
-      "photo_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0SEBZ?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Detail/-116298",
-      "source_agency": "Crawford County Sheriff's Office / Pittsburg (KS) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-13T02:20:56-06:00",
-      "fetched_at": "2026-12-13T02:20:56-06:00",
-      "subject_number": "37992",
-      "photo_date": "12/12/2026 6:06 AM",
-      "arresting_or_origin_agency": "",
-      "total_bond": "$0.00",
-      "prisoner_type": "Newly Charged",
-      "classification": "",
-      "age_status": "no age or DOB shown on page",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "SPURLING, JESSIE RAY",
@@ -6984,7 +6833,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "STAMM, DMITRI ALEXANDER",
@@ -7052,7 +6901,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "STEFFEY, CHRISTOPHER LEE",
@@ -7228,7 +7077,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "STOCKWELL, MARK ANTHONY Junior",
@@ -7334,7 +7183,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "SWAN, DEREK LEE",
@@ -7386,7 +7235,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "TAYLOR, CRYSTYL JEAN",
@@ -7413,7 +7262,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "TAYLOR, MICHAEL DUSTY JOE",
@@ -7527,7 +7376,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "THOMAS, MITCHELL LAVELL",
@@ -7554,7 +7403,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "TOMASI, GARY DEAN Junior",
@@ -7696,7 +7545,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "TRAMMELL, DAVID WAYNE",
@@ -7775,7 +7624,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "TUTWILER, TYREEK JARKEE",
@@ -7813,7 +7662,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "ULMER, SIDNEY WILLIAM Junior",
@@ -7925,7 +7774,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "VANDORN, CHANCE DOUGLAS",
@@ -8038,7 +7887,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "VILLATORO VILLATORO, WESLIN YOVELIS",
@@ -8084,7 +7933,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "WEAVER, TIMOTHY WEBSTER",
@@ -8111,7 +7960,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "WILLARD, SAHAUN TIMOGEN",
@@ -8244,7 +8093,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "WRIGHT, JERRY MICHAEL",
@@ -8285,7 +8134,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "YATES, STEVEN JAMES",
@@ -8360,7 +8209,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "YOUNG, KERRY DEAN",
@@ -8388,7 +8237,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "YUILLE-OAKMAN, AUSTIN EUGENE",
@@ -8434,7 +8283,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     }
   ]
 }

@@ -7,11 +7,11 @@
     "queries_made": 200,
     "robots_note": "robots.txt 200 at https://www.dallascounty.org/robots.txt; path allowed for *",
     "photo_url_sample_checks": {
-      "https://www.dallascounty.org/jaillookup/api/image/890050aa-aeb3-b62a-8aa6-c330b84fa933": "ok image/jpeg 640775 bytes"
+      "https://www.dallascounty.org/jaillookup/api/image/c600ec95-019b-c3ab-a40c-86568c4abee9": "ok image/jpeg 642031 bytes"
     },
     "stop_reason": "",
     "note": "Pointer copy: the records collected in the newest run (no photo copies). The full accumulated set is in master_shards.",
-    "run_date": "2026-12-14",
+    "run_date": "2026-12-15",
     "record_count": 1,
     "dropped_missing_photo_or_race": 0,
     "minor_filter": {
@@ -23,11 +23,11 @@
       "kept_only_because_of_as_of_rule": 0
     },
     "dropped_placeholder_photo": 0,
-    "generated_at": "2026-12-14T02:28:26-06:00",
+    "generated_at": "2026-12-15T02:22:35-06:00",
     "dropped_photo_not_loading": 0,
-    "all_photos_verified_at": "2026-12-14T05:54:19-06:00",
+    "all_photos_verified_at": "2026-12-15T02:43:05-06:00",
     "records_in_this_run": 1,
-    "master_record_count": 152,
+    "master_record_count": 153,
     "master_shards": [
       "data/records/dallas_county_tx/dallas_county_tx_0001.json"
     ],
@@ -37,31 +37,46 @@
   },
   "records": [
     {
-      "full_name": "EDWARDS, JONDARIUS",
-      "booking_number": "26057121",
+      "full_name": "BELL, JEREMY",
+      "booking_number": "26057208",
       "race": "Black",
       "sex": "Male",
-      "age_or_dob": "DOB 1999-10-26",
+      "age_or_dob": "DOB 1984-09-13",
       "charges": [
-        "ROBBERY"
+        "ASSAULT FAMILY/HOUSEHOLD MEMBER PREV CONV IAT",
+        "SEX ABUSE OF CHILD CONTINUOUS: VICTIM UNDER 14"
       ],
-      "booking_datetime": "2026-12-11",
-      "facility_housing": "North Tower / 2W02",
-      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/890050aa-aeb3-b62a-8aa6-c330b84fa933",
+      "booking_datetime": "2026-12-12",
+      "facility_housing": "Gill-Hernandez / G-01",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/c600ec95-019b-c3ab-a40c-86568c4abee9",
       "prior_bookings": [],
-      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26057121",
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26057208",
       "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
-      "source_last_updated": "bond valid as of 2026-12-14T08:28:22Z (UTC, as stated); fetched 2026-12-14T02:28:22-06:00",
-      "fetched_at": "2026-12-14T02:28:22-06:00",
+      "source_last_updated": "bond valid as of 2026-12-15T08:22:31Z (UTC, as stated); fetched 2026-12-15T02:22:31-06:00",
+      "fetched_at": "2026-12-15T02:22:31-06:00",
       "ethnicity": "Non Hispanic",
       "charge_details": [
         {
-          "chargeNumber": "F2677462",
-          "charge": "ROBBERY",
+          "chargeNumber": "F2662276",
+          "charge": "ASSAULT FAMILY/HOUSEHOLD MEMBER PREV CONV IAT",
           "type": "",
           "court": "?(court)",
-          "warrantNumber": "F2677462",
-          "bondAmount": 10000.0,
+          "warrantNumber": "F2662276",
+          "bondAmount": 0.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2677340",
+          "charge": "SEX ABUSE OF CHILD CONTINUOUS: VICTIM UNDER 14",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2677340",
+          "bondAmount": 100000.0,
           "bondHeld": "",
           "bondForfeiture": "False",
           "magistrate": "",
@@ -71,10 +86,10 @@
         }
       ],
       "holds": [],
-      "total_bond_amount": 10000.0,
-      "age_status": "27 as of 2026-12-14 (from DOB)",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14"
+      "total_bond_amount": 100000.0,
+      "age_status": "42 as of 2026-12-15 (from DOB)",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
     }
   ]
 }

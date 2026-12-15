@@ -2,8 +2,8 @@
   "meta": {
     "jurisdiction": "dallas_county_tx",
     "shard": 1,
-    "record_count": 152,
-    "updated_at": "2026-12-14T05:54:19-06:00"
+    "record_count": 153,
+    "updated_at": "2026-12-15T02:43:05-06:00"
   },
   "records": [
     {
@@ -9878,6 +9878,60 @@
       "total_bond_amount": 10000.0,
       "age_status": "27 as of 2026-12-14 (from DOB)",
       "first_seen": "2026-12-14"
+    },
+    {
+      "full_name": "BELL, JEREMY",
+      "booking_number": "26057208",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1984-09-13",
+      "charges": [
+        "ASSAULT FAMILY/HOUSEHOLD MEMBER PREV CONV IAT",
+        "SEX ABUSE OF CHILD CONTINUOUS: VICTIM UNDER 14"
+      ],
+      "booking_datetime": "2026-12-12",
+      "facility_housing": "Gill-Hernandez / G-01",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/c600ec95-019b-c3ab-a40c-86568c4abee9",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26057208",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-15T08:22:31Z (UTC, as stated); fetched 2026-12-15T02:22:31-06:00",
+      "fetched_at": "2026-12-15T02:22:31-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2662276",
+          "charge": "ASSAULT FAMILY/HOUSEHOLD MEMBER PREV CONV IAT",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2662276",
+          "bondAmount": 0.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2677340",
+          "charge": "SEX ABUSE OF CHILD CONTINUOUS: VICTIM UNDER 14",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2677340",
+          "bondAmount": 100000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [],
+      "total_bond_amount": 100000.0,
+      "age_status": "42 as of 2026-12-15 (from DOB)",
+      "first_seen": "2026-12-15"
     }
   ]
 }

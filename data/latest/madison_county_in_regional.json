@@ -5,35 +5,35 @@
     "source_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail?InCustody=True",
     "method": "full public in-custody roster + official detail pages (plain HTTP)",
     "robots_note": "no robots.txt (404) at https://webportal.mcits.site; path allowed for *",
-    "roster_people_listed": 364,
+    "roster_people_listed": 360,
     "photo_url_sample_checks": {
-      "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X238HL?type=Full": "ok image/jpeg 35293 bytes",
-      "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X234JO?type=Full": "ok image/jpeg 35293 bytes",
-      "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X228XI?type=Full": "ok image/jpeg 31445 bytes"
+      "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X22DA7?type=Full": "ok image/jpeg 33019 bytes",
+      "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X1ZNQC?type=Full": "ok image/jpeg 37440 bytes",
+      "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X22JXJ?type=Full": "ok image/jpeg 27230 bytes"
     },
     "stop_reason": "",
-    "run_date": "2026-12-14",
-    "record_count": 362,
-    "dropped_missing_photo_or_race": 2,
+    "run_date": "2026-12-15",
+    "record_count": 360,
+    "dropped_missing_photo_or_race": 0,
     "minor_filter": {
-      "input": 362,
-      "kept": 362,
+      "input": 360,
+      "kept": 360,
       "dropped_minor_as_of_run_date": 0,
       "dropped_marked_juvenile_or_expunged": 0,
       "kept_no_age_or_dob": 0,
       "kept_only_because_of_as_of_rule": 2
     },
     "dropped_placeholder_photo": 0,
-    "generated_at": "2026-12-14T02:30:29-06:00",
-    "records_in_this_run": 362,
-    "master_record_count": 399,
+    "generated_at": "2026-12-15T02:24:28-06:00",
+    "records_in_this_run": 360,
+    "master_record_count": 410,
     "master_shards": [
       "data/records/madison_county_in_regional/madison_county_in_regional_0001.json"
     ],
     "note": "Pointer copy: the records collected in the newest run (no photo copies). The full accumulated set is in master_shards.",
     "part": 1,
     "parts": 1,
-    "part_record_count": 362
+    "part_record_count": 360
   },
   "records": [
     {
@@ -63,7 +63,7 @@
       "classification": "Medium",
       "age_status": "54 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Abbott, James Patrick",
@@ -100,7 +100,7 @@
       "classification": "Medium",
       "age_status": "33 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Abrams, Joseph Kelly",
@@ -132,7 +132,7 @@
       "classification": "Medium",
       "age_status": "41 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Adams, Aubrey Mekeanna",
@@ -159,7 +159,7 @@
       "classification": "Minimum",
       "age_status": "18 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Ailstock, James Robert",
@@ -199,7 +199,7 @@
       "classification": "Medium",
       "age_status": "50 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Ake, Rex Allen",
@@ -226,7 +226,7 @@
       "classification": "Minimum",
       "age_status": "34 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Akin, Mark Anthony",
@@ -255,7 +255,7 @@
       "classification": "Medium",
       "age_status": "47 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Alexander, Bradley Kent Junior",
@@ -296,7 +296,7 @@
       "classification": "Medium",
       "age_status": "43 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Alexander, Jeremy Matthew",
@@ -325,7 +325,7 @@
       "classification": "Minimum",
       "age_status": "38 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Allen, Spelmon Sean",
@@ -352,7 +352,7 @@
       "classification": "Medium",
       "age_status": "27 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Allgood, Madonna Renee",
@@ -379,7 +379,7 @@
       "classification": "Minimum",
       "age_status": "57 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Allison, James Robert",
@@ -408,7 +408,7 @@
       "classification": "Minimum",
       "age_status": "43 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Anderson, Emanuel Lee",
@@ -437,35 +437,7 @@
       "classification": "Medium",
       "age_status": "44 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-14"
-    },
-    {
-      "full_name": "Armstrong, Jai Tyveise",
-      "booking_number": "2026-00004283",
-      "race": "Black",
-      "sex": "Male",
-      "age_or_dob": "DOB 12/02/2001; Age 25",
-      "charges": [
-        "Hold for Other Jurisdiction - Jail Booking",
-        "Nonsupport of dependent (Bond Posted)"
-      ],
-      "booking_datetime": "11/24/2026 11:27 PM",
-      "facility_housing": "",
-      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X2359Y?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1122476",
-      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:19:17-06:00",
-      "fetched_at": "2026-12-09T12:19:17-06:00",
-      "subject_number": "401601",
-      "photo_date": "11/25/2026 12:23 AM",
-      "arresting_or_origin_agency": "",
-      "total_bond": "$0.00",
-      "prisoner_type": "Pre-Trial",
-      "classification": "Minimum",
-      "age_status": "25 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Badgley, Tyler Allen",
@@ -474,7 +446,7 @@
       "sex": "Male",
       "age_or_dob": "DOB 05/13/1999; Age 27",
       "charges": [
-        "Domestic Battery - Moderate Bodily Injury"
+        "Domestic battery (A/M)  Simple"
       ],
       "booking_datetime": "12/12/2026 6:37 AM",
       "facility_housing": "",
@@ -482,17 +454,17 @@
       "prior_bookings": [],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1333986",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-13T02:17:59-06:00",
-      "fetched_at": "2026-12-13T02:17:59-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:09:56-06:00",
+      "fetched_at": "2026-12-15T02:09:56-06:00",
       "subject_number": "434484",
       "photo_date": "12/12/2026 2:39 PM",
       "arresting_or_origin_agency": "Chesterfield Police",
       "total_bond": "$0.00",
       "prisoner_type": "Pre-Trial",
       "classification": "Minimum",
-      "age_status": "27 as of 2026-12-13 (from DOB)",
+      "age_status": "27 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Baez, Juan Miguel",
@@ -522,7 +494,7 @@
       "classification": "Minimum",
       "age_status": "30 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Barbee, Joshua Lee",
@@ -549,7 +521,7 @@
       "classification": "Minimum",
       "age_status": "37 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Bates, Cordell Randolph",
@@ -576,7 +548,7 @@
       "classification": "Medium",
       "age_status": "38 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Bautista, Efrain Santiago",
@@ -605,7 +577,7 @@
       "classification": "Medium",
       "age_status": "30 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Baxter, Destiny",
@@ -639,7 +611,7 @@
       "classification": "Medium",
       "age_status": "21 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Beeman, Ray A",
@@ -667,7 +639,7 @@
       "classification": "Minimum",
       "age_status": "38 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Bell, Kyle Trent",
@@ -703,7 +675,7 @@
       "classification": "Medium",
       "age_status": "40 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Bell, Malaika Anika",
@@ -730,7 +702,7 @@
       "classification": "Minimum",
       "age_status": "52 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Bernitt, Ryan Douglas",
@@ -758,17 +730,17 @@
       ],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1218081",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-14T02:16:14-06:00",
-      "fetched_at": "2026-12-14T02:16:14-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:10:18-06:00",
+      "fetched_at": "2026-12-15T02:10:18-06:00",
       "subject_number": "417505",
       "photo_date": "12/13/2026 11:46 AM",
       "arresting_or_origin_agency": "Madison County Sheriff",
       "total_bond": "$0.00",
       "prisoner_type": "Pre-Trial",
-      "classification": "",
-      "age_status": "39 as of 2026-12-14 (from DOB)",
+      "classification": "Minimum",
+      "age_status": "39 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Berry, Brian Allen",
@@ -799,7 +771,7 @@
       "classification": "Medium",
       "age_status": "39 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Berry, Mark Allen",
@@ -828,7 +800,7 @@
       "classification": "Medium",
       "age_status": "47 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Berryman, Joseph Andrew",
@@ -858,7 +830,7 @@
       "classification": "Medium",
       "age_status": "50 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Beverly, Martaes Lewaun Senior",
@@ -894,14 +866,14 @@
       "classification": "Medium",
       "age_status": "33 as of 2026-12-13 (from DOB)",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Blakley, Sandra Sue",
       "booking_number": "2026-00003791",
       "race": "White",
       "sex": "Female",
-      "age_or_dob": "DOB 12/15/1957; Age 68",
+      "age_or_dob": "DOB 12/15/1957; Age 69",
       "charges": [
         "Possession paraphernalia",
         "Possession methamphetamine",
@@ -914,17 +886,17 @@
       "prior_bookings": [],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1215654",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:19:49-06:00",
-      "fetched_at": "2026-12-09T12:19:49-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:10:31-06:00",
+      "fetched_at": "2026-12-15T02:10:31-06:00",
       "subject_number": "417129",
       "photo_date": "10/19/2026 4:06 AM",
       "arresting_or_origin_agency": "Madison County Sheriff",
       "total_bond": "$3,000.00",
       "prisoner_type": "Pre-Trial",
       "classification": "Minimum",
-      "age_status": "68 as of 2026-12-09 (from DOB)",
+      "age_status": "69 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Bond, Tarey Leemont",
@@ -955,7 +927,7 @@
       "classification": "Medium",
       "age_status": "37 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Bonge, Gary Patrick",
@@ -982,7 +954,7 @@
       "classification": "",
       "age_status": "46 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Bonner, Dre'Shawn Thomas",
@@ -1020,7 +992,7 @@
       "classification": "Medium",
       "age_status": "20 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Bott, Joseph Edward",
@@ -1065,7 +1037,7 @@
       "classification": "Medium",
       "age_status": "64 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Bowers, Derrick Leroy",
@@ -1104,7 +1076,7 @@
       "classification": "Medium",
       "age_status": "43 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Bowman, Jay Paul",
@@ -1133,7 +1105,7 @@
       "classification": "Medium",
       "age_status": "60 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Boylen, David Lee",
@@ -1185,7 +1157,7 @@
       "classification": "Medium",
       "age_status": "42 as of 2026-12-13 (from DOB)",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Bradley, Casey Dale",
@@ -1213,7 +1185,7 @@
       "classification": "Minimum",
       "age_status": "41 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Bramer, Shaun Paul",
@@ -1250,7 +1222,34 @@
       "classification": "Medium",
       "age_status": "47 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
+    },
+    {
+      "full_name": "Brantlinger, Toni Ann",
+      "booking_number": "2026-00004501",
+      "race": "White",
+      "sex": "Female",
+      "age_or_dob": "DOB 08/27/1975; Age 51",
+      "charges": [
+        "Violation of Probation - Jail Booking"
+      ],
+      "booking_datetime": "12/14/2026 11:25 AM",
+      "facility_housing": "",
+      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X23FBI?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-30791",
+      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:10:56-06:00",
+      "fetched_at": "2026-12-15T02:10:56-06:00",
+      "subject_number": "352989",
+      "photo_date": "12/14/2026 4:10 PM",
+      "arresting_or_origin_agency": "Anderson Police",
+      "total_bond": "$0.00",
+      "prisoner_type": "Pre-Trial",
+      "classification": "Medium",
+      "age_status": "51 as of 2026-12-15 (from DOB)",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Braxton, Diante Eushaun",
@@ -1281,7 +1280,7 @@
       "classification": "Medium",
       "age_status": "52 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Braxton, Edward Tyrone Junior",
@@ -1308,7 +1307,7 @@
       "classification": "Minimum",
       "age_status": "31 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Brock, Derrick Lynn Junior",
@@ -1346,7 +1345,7 @@
       "classification": "Minimum",
       "age_status": "37 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Brough, Logan Levi",
@@ -1373,7 +1372,7 @@
       "classification": "",
       "age_status": "30 as of 2026-12-14 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Brown, Isadore Lonniel",
@@ -1418,7 +1417,7 @@
       "classification": "",
       "age_status": "37 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Brown, Jacob Lee",
@@ -1439,17 +1438,17 @@
       "prior_bookings": [],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-927706",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:20:24-06:00",
-      "fetched_at": "2026-12-09T12:20:24-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:11:11-06:00",
+      "fetched_at": "2026-12-15T02:11:11-06:00",
       "subject_number": "363378",
       "photo_date": "5/23/2026 8:05 PM",
       "arresting_or_origin_agency": "",
-      "total_bond": "$55,500.00",
-      "prisoner_type": "Pre-Trial",
+      "total_bond": "$0.00",
+      "prisoner_type": "Sentenced",
       "classification": "Medium",
-      "age_status": "32 as of 2026-12-09 (from DOB)",
+      "age_status": "32 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Brown, Jovon M",
@@ -1478,7 +1477,7 @@
       "classification": "Medium",
       "age_status": "45 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Brown, Michael Allen",
@@ -1509,7 +1508,7 @@
       "classification": "Medium",
       "age_status": "33 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Bryant, Malkia Adonia",
@@ -1537,7 +1536,7 @@
       "classification": "Minimum",
       "age_status": "27 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Buis, Joshua Thomas",
@@ -1565,46 +1564,7 @@
       "classification": "Medium",
       "age_status": "40 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
-    },
-    {
-      "full_name": "Bunnell, Matthew David",
-      "booking_number": "2026-00003540",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 08/30/1984; Age 42",
-      "charges": [
-        "Violation of Probation - Jail Booking (Sentenced to DOC)",
-        "Battery - Bodily Injury (A/M) (Court Order Release)"
-      ],
-      "booking_datetime": "9/27/2026 1:51 AM",
-      "facility_housing": "",
-      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X229AG?type=Full",
-      "prior_bookings": [
-        {
-          "booking_number": "2026-00001488",
-          "booking_datetime": "4/25/2026 12:13 PM",
-          "release_date": "7/2/2026 3:18 PM",
-          "charges": [
-            "Theft- all other larceny - value of property at least $750 and less than $50,000 - nibrs (Court Order Release)",
-            "Hold for Other Jurisdiction - Jail Booking (Court Order Release)",
-            "Theft- all other larceny - value of property at least $750 and less than $50,000 - nibrs (Court Order Release)"
-          ]
-        }
-      ],
-      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1225287",
-      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:20:37-06:00",
-      "fetched_at": "2026-12-09T12:20:37-06:00",
-      "subject_number": "418631",
-      "photo_date": "9/27/2026 2:09 AM",
-      "arresting_or_origin_agency": "Anderson Police",
-      "total_bond": "$500.00",
-      "prisoner_type": "Sentenced",
-      "classification": "Minimum",
-      "age_status": "42 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Burgan, Randall Emory",
@@ -1632,7 +1592,7 @@
       "classification": "Medium",
       "age_status": "36 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Burkholder, Jason Tavis",
@@ -1659,7 +1619,7 @@
       "classification": "Minimum",
       "age_status": "57 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Burton, Nathaniel",
@@ -1687,7 +1647,7 @@
       "classification": "Minimum",
       "age_status": "24 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Byrd, Timothy Shawn",
@@ -1718,7 +1678,7 @@
       "classification": "Medium",
       "age_status": "49 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Campbell, Autumn Cheyenne",
@@ -1746,7 +1706,7 @@
       "classification": "Minimum",
       "age_status": "37 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Campbell, Jonathan Eugene",
@@ -1784,7 +1744,7 @@
       "classification": "Medium",
       "age_status": "46 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Captain, Owen Isaiah",
@@ -1815,7 +1775,7 @@
       "classification": "Medium",
       "age_status": "21 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Carlin, Shelley Ray",
@@ -1860,7 +1820,34 @@
       "classification": "Minimum",
       "age_status": "55 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
+    },
+    {
+      "full_name": "Carmichael, Timothy W",
+      "booking_number": "2026-00004507",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 04/07/1962; Age 64",
+      "charges": [
+        "Violation of Probation - Jail Booking"
+      ],
+      "booking_datetime": "12/14/2026 12:34 PM",
+      "facility_housing": "",
+      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X23FCD?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-440780",
+      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:11:43-06:00",
+      "fetched_at": "2026-12-15T02:11:43-06:00",
+      "subject_number": "11842",
+      "photo_date": "12/14/2026 4:42 PM",
+      "arresting_or_origin_agency": "Anderson Police",
+      "total_bond": "$200.00",
+      "prisoner_type": "Pre-Trial",
+      "classification": "Minimum",
+      "age_status": "64 as of 2026-12-15 (from DOB)",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Carr, Randall David",
@@ -1889,7 +1876,7 @@
       "classification": "Medium",
       "age_status": "58 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Carson, Tony Lynn Senior",
@@ -1923,7 +1910,7 @@
       "classification": "Medium",
       "age_status": "60 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Carter, Jeremiah Rashod",
@@ -1961,7 +1948,7 @@
       "classification": "Minimum",
       "age_status": "27 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Cartmel, Jennifer Kathleen",
@@ -1970,7 +1957,7 @@
       "sex": "Female",
       "age_or_dob": "DOB 03/08/1984; Age 42",
       "charges": [
-        "Possession paraphernalia",
+        "Possession cocaine or narcotic drug",
         "Possession methamphetamine",
         "Failure To Appear - Jail Booking"
       ],
@@ -1990,17 +1977,17 @@
       ],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1288847",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-13T02:19:54-06:00",
-      "fetched_at": "2026-12-13T02:19:54-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:11:53-06:00",
+      "fetched_at": "2026-12-15T02:11:53-06:00",
       "subject_number": "427522",
       "photo_date": "12/12/2026 1:39 AM",
       "arresting_or_origin_agency": "Anderson Police",
-      "total_bond": "$0.00",
+      "total_bond": "$500.00",
       "prisoner_type": "Pre-Trial",
       "classification": "Minimum",
-      "age_status": "42 as of 2026-12-13 (from DOB)",
+      "age_status": "42 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Cervantes, James",
@@ -2030,7 +2017,7 @@
       "classification": "Minimum",
       "age_status": "33 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Cheatham, Michael G",
@@ -2060,7 +2047,7 @@
       "classification": "Medium",
       "age_status": "44 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Clark, James Orvel",
@@ -2097,7 +2084,7 @@
       "classification": "Medium",
       "age_status": "56 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Claus, Noah Ryan",
@@ -2130,7 +2117,7 @@
       "classification": "Minimum",
       "age_status": "21 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Clay, Willie C",
@@ -2167,7 +2154,7 @@
       "classification": "Medium",
       "age_status": "62 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Cleary, Matthew John",
@@ -2198,7 +2185,7 @@
       "classification": "Medium",
       "age_status": "43 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Cleveland, Justin Michael",
@@ -2225,34 +2212,7 @@
       "classification": "Minimum",
       "age_status": "24 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
-    },
-    {
-      "full_name": "Close, Zachary Michael",
-      "booking_number": "2026-00004479",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 08/10/1989; Age 37",
-      "charges": [
-        "Possession methamphetamine"
-      ],
-      "booking_datetime": "12/12/2026 3:23 PM",
-      "facility_housing": "",
-      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X23EAJ?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-549557",
-      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-13T02:20:14-06:00",
-      "fetched_at": "2026-12-13T02:20:14-06:00",
-      "subject_number": "323990",
-      "photo_date": "12/12/2026 5:09 PM",
-      "arresting_or_origin_agency": "Anderson Police",
-      "total_bond": "$500.00",
-      "prisoner_type": "Pre-Trial",
-      "classification": "",
-      "age_status": "37 as of 2026-12-13 (from DOB)",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Coffman, Carter Matthew",
@@ -2288,7 +2248,7 @@
       "classification": "Medium",
       "age_status": "22 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Cole, Kerwin Jaowan",
@@ -2316,7 +2276,7 @@
       "classification": "",
       "age_status": "45 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Coles, Trayon Edward",
@@ -2346,7 +2306,7 @@
       "classification": "Medium",
       "age_status": "26 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Collins, Thomas Michael Junior",
@@ -2375,7 +2335,7 @@
       "classification": "Minimum",
       "age_status": "33 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Conner, Nicholas Andrew",
@@ -2407,7 +2367,7 @@
       "classification": "Medium",
       "age_status": "43 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Copeland, Michelle Lynn",
@@ -2438,34 +2398,7 @@
       "classification": "Medium",
       "age_status": "44 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-14"
-    },
-    {
-      "full_name": "Cox, Dusty Ray",
-      "booking_number": "2026-00003155",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 07/26/1999; Age 27",
-      "charges": [
-        "Violation Community Corrections"
-      ],
-      "booking_datetime": "8/26/2026 6:14 PM",
-      "facility_housing": "",
-      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X21RNZ?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1222673",
-      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:21:34-06:00",
-      "fetched_at": "2026-12-09T12:21:34-06:00",
-      "subject_number": "418224",
-      "photo_date": "8/26/2026 7:04 PM",
-      "arresting_or_origin_agency": "Anderson Police",
-      "total_bond": "$0.00",
-      "prisoner_type": "Sentenced",
-      "classification": "Medium",
-      "age_status": "27 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Crouch, Garrod Wade",
@@ -2518,7 +2451,7 @@
       "classification": "Medium",
       "age_status": "38 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Curry, Hunter Lee",
@@ -2545,7 +2478,7 @@
       "classification": "Minimum",
       "age_status": "22 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Dailey, Shannan Kathleen",
@@ -2562,17 +2495,17 @@
       "prior_bookings": [],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-176021",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-14T02:18:32-06:00",
-      "fetched_at": "2026-12-14T02:18:32-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:12:33-06:00",
+      "fetched_at": "2026-12-15T02:12:33-06:00",
       "subject_number": "322689",
       "photo_date": "12/13/2026 4:25 AM",
       "arresting_or_origin_agency": "",
       "total_bond": "$0.00",
       "prisoner_type": "Pre-Trial",
-      "classification": "",
-      "age_status": "40 as of 2026-12-14 (from DOB)",
+      "classification": "Medium",
+      "age_status": "40 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Daniel, Krystal Marie",
@@ -2601,7 +2534,7 @@
       "classification": "Minimum",
       "age_status": "42 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Daughtery, John Hardy",
@@ -2629,7 +2562,7 @@
       "classification": "Maximum",
       "age_status": "49 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Davenport, Ronald Jeffrey",
@@ -2656,7 +2589,7 @@
       "classification": "Minimum",
       "age_status": "54 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Davis, David Lynn",
@@ -2695,7 +2628,7 @@
       "classification": "Medium",
       "age_status": "48 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Davis, Kyle Lee",
@@ -2727,7 +2660,7 @@
       "classification": "Medium",
       "age_status": "35 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Davis, Matthew Harold Thomas",
@@ -2758,7 +2691,7 @@
       "classification": "Medium",
       "age_status": "36 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Degraffenreid, Christopher Allen",
@@ -2786,7 +2719,7 @@
       "classification": "Medium",
       "age_status": "51 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Delawter, Curtis Lee",
@@ -2815,7 +2748,7 @@
       "classification": "Minimum",
       "age_status": "39 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Dillon, Darryl  Junior",
@@ -2846,10 +2779,67 @@
       "classification": "Medium",
       "age_status": "28 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
-      "full_name": "Duncan, Joseph",
+      "full_name": "Drake, Blake Braden",
+      "booking_number": "2026-00004512",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 12/18/2003; Age 22",
+      "charges": [
+        "Theft- pocket-picking - value of property at least $750 and less than $50,000 - nibrs"
+      ],
+      "booking_datetime": "12/15/2026 1:30 AM",
+      "facility_housing": "",
+      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X23FGX?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1202756",
+      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:12:58-06:00",
+      "fetched_at": "2026-12-15T02:12:58-06:00",
+      "subject_number": "414730",
+      "photo_date": "12/15/2026 1:50 AM",
+      "arresting_or_origin_agency": "Anderson Police",
+      "total_bond": "$0.00",
+      "prisoner_type": "Pre-Trial",
+      "classification": "",
+      "age_status": "22 as of 2026-12-15 (from DOB)",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "full_name": "Dull, Tiffany Monique",
+      "booking_number": "2026-00004506",
+      "race": "White",
+      "sex": "Female",
+      "age_or_dob": "DOB 03/27/1991; Age 35",
+      "charges": [
+        "Hold for Other Jurisdiction - Jail Booking",
+        "Return to County Jail Per Court Order - Jail Bookings",
+        "Return to County Jail Per Court Order - Jail Bookings",
+        "Return to County Jail Per Court Order - Jail Bookings"
+      ],
+      "booking_datetime": "12/14/2026 12:13 PM",
+      "facility_housing": "",
+      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X23FB9?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1196706",
+      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:13:01-06:00",
+      "fetched_at": "2026-12-15T02:13:01-06:00",
+      "subject_number": "413629",
+      "photo_date": "12/14/2026 3:55 PM",
+      "arresting_or_origin_agency": "Madison County Sheriff",
+      "total_bond": "$0.00",
+      "prisoner_type": "Pre-Trial",
+      "classification": "Minimum",
+      "age_status": "35 as of 2026-12-15 (from DOB)",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "full_name": "DUNCAN, JOSEPH NMN",
       "booking_number": "2026-00004314",
       "race": "White",
       "sex": "Male",
@@ -2864,17 +2854,17 @@
       "prior_bookings": [],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1333039",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-11T02:16:50-06:00",
-      "fetched_at": "2026-12-11T02:16:50-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:13:03-06:00",
+      "fetched_at": "2026-12-15T02:13:03-06:00",
       "subject_number": "434304",
       "photo_date": "11/28/2026 2:14 PM",
       "arresting_or_origin_agency": "Madison County Sheriff",
       "total_bond": "$500.00",
       "prisoner_type": "Pre-Trial",
       "classification": "Minimum",
-      "age_status": "78 as of 2026-12-11 (from DOB)",
+      "age_status": "78 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Duncan, Neill Stuart",
@@ -2929,7 +2919,7 @@
       "classification": "Minimum",
       "age_status": "69 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Durham, Dairon Tyrece",
@@ -2957,7 +2947,7 @@
       "classification": "Minimum",
       "age_status": "30 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Earls, Jackie Deleana Angeline",
@@ -2996,7 +2986,7 @@
       "classification": "Medium",
       "age_status": "45 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Earlywine, Brandon Scott",
@@ -3024,7 +3014,43 @@
       "classification": "Medium",
       "age_status": "33 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
+    },
+    {
+      "full_name": "Edwards, Brandais Chanel",
+      "booking_number": "2026-00004505",
+      "race": "Black",
+      "sex": "Female",
+      "age_or_dob": "DOB 10/06/1996; Age 30",
+      "charges": [
+        "Court Commitment"
+      ],
+      "booking_datetime": "12/14/2026 12:02 PM",
+      "facility_housing": "",
+      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X23FC0?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00004442",
+          "booking_datetime": "12/9/2026 2:48 PM",
+          "release_date": "12/9/2026 4:55 PM",
+          "charges": [
+            "Criminal Vandalism (B/M) (Own Recognizance)"
+          ]
+        }
+      ],
+      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-998418",
+      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:13:16-06:00",
+      "fetched_at": "2026-12-15T02:13:16-06:00",
+      "subject_number": "378274",
+      "photo_date": "12/14/2026 4:32 PM",
+      "arresting_or_origin_agency": "Anderson Police",
+      "total_bond": "$0.00",
+      "prisoner_type": "Pre-Trial",
+      "classification": "Minimum",
+      "age_status": "30 as of 2026-12-15 (from DOB)",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Edwards, Erik Joseph",
@@ -3041,17 +3067,17 @@
       "prior_bookings": [],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1333951",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-12T02:15:43-06:00",
-      "fetched_at": "2026-12-12T02:15:43-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:13:18-06:00",
+      "fetched_at": "2026-12-15T02:13:18-06:00",
       "subject_number": "434483",
       "photo_date": "12/11/2026 4:43 PM",
       "arresting_or_origin_agency": "Madison County Sheriff",
       "total_bond": "$0.00",
       "prisoner_type": "Pre-Trial",
-      "classification": "",
-      "age_status": "41 as of 2026-12-12 (from DOB)",
+      "classification": "Medium",
+      "age_status": "41 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Ellet, Mariah Brittaney",
@@ -3079,7 +3105,7 @@
       "classification": "Medium",
       "age_status": "28 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Elliot, Antoine Kenneth-William",
@@ -3123,7 +3149,7 @@
       "classification": "Medium",
       "age_status": "35 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Elliott, Jerry Mitchell",
@@ -3161,7 +3187,7 @@
       "classification": "Medium",
       "age_status": "34 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Ellis, Jeffrey Scott",
@@ -3198,7 +3224,7 @@
       "classification": "Minimum",
       "age_status": "32 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Erwin, Joshua Martin",
@@ -3225,7 +3251,7 @@
       "classification": "Medium",
       "age_status": "31 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Evans, Canasius William",
@@ -3266,7 +3292,7 @@
       "classification": "Medium",
       "age_status": "37 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Everman, Christopher George Junior",
@@ -3297,7 +3323,7 @@
       "classification": "Medium",
       "age_status": "28 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Farley, Joel Darrin",
@@ -3325,7 +3351,7 @@
       "classification": "Minimum",
       "age_status": "28 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Faulk, Austin",
@@ -3352,7 +3378,7 @@
       "classification": "Medium",
       "age_status": "27 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Ferrell, Cody Lee",
@@ -3379,7 +3405,7 @@
       "classification": "Medium",
       "age_status": "36 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Figueroa, Roberto Garcia",
@@ -3421,7 +3447,7 @@
       "classification": "Medium",
       "age_status": "48 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Finley, Daniel Richard",
@@ -3460,7 +3486,7 @@
       "classification": "Medium",
       "age_status": "50 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Fleener, Matthew Alan",
@@ -3512,7 +3538,7 @@
       "classification": "Medium",
       "age_status": "39 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Ford, Sean Antwyne",
@@ -3562,7 +3588,7 @@
       "classification": "Medium",
       "age_status": "44 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Frazee, Lee",
@@ -3589,7 +3615,7 @@
       "classification": "Medium",
       "age_status": "58 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Fredrick, Danielle Mariah",
@@ -3607,17 +3633,17 @@
       "prior_bookings": [],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-936593",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-14T02:19:49-06:00",
-      "fetched_at": "2026-12-14T02:19:49-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:13:58-06:00",
+      "fetched_at": "2026-12-15T02:13:58-06:00",
       "subject_number": "365066",
       "photo_date": "12/13/2026 5:25 AM",
       "arresting_or_origin_agency": "Anderson Police",
-      "total_bond": "$0.00",
+      "total_bond": "$10,000.00",
       "prisoner_type": "Pre-Trial",
-      "classification": "",
-      "age_status": "32 as of 2026-12-14 (from DOB)",
+      "classification": "Medium",
+      "age_status": "32 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Fuller, Julieon Eugene",
@@ -3647,7 +3673,7 @@
       "classification": "Medium",
       "age_status": "22 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Gall, Karen Colburn",
@@ -3683,10 +3709,10 @@
       "classification": "Minimum",
       "age_status": "58 as of 2026-12-13 (from DOB)",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
-      "full_name": "Gautheir, John",
+      "full_name": "Gauthier, John",
       "booking_number": "2026-00004438",
       "race": "White",
       "sex": "Male",
@@ -3700,17 +3726,17 @@
       "prior_bookings": [],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1333790",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-10T02:13:10-06:00",
-      "fetched_at": "2026-12-10T02:13:10-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:14:06-06:00",
+      "fetched_at": "2026-12-15T02:14:06-06:00",
       "subject_number": "434453",
       "photo_date": "12/9/2026 2:03 PM",
       "arresting_or_origin_agency": "Anderson Police",
       "total_bond": "$0.00",
       "prisoner_type": "Hold for Other Agency",
       "classification": "Minimum",
-      "age_status": "48 as of 2026-12-10 (from DOB)",
+      "age_status": "48 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Givens, Christopher E",
@@ -3747,7 +3773,7 @@
       "classification": "Medium",
       "age_status": "46 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Goble, Brady Wayne",
@@ -3779,7 +3805,7 @@
       "classification": "Medium",
       "age_status": "31 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Goble, Damien Bradley",
@@ -3842,7 +3868,7 @@
       "classification": "Medium",
       "age_status": "19 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Goins, Dewey Victor",
@@ -3871,7 +3897,7 @@
       "classification": "Minimum",
       "age_status": "53 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Gomez Esquivel, Hugo Manuel",
@@ -3900,7 +3926,7 @@
       "classification": "Minimum",
       "age_status": "24 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Goode, Jordan Jay",
@@ -3927,7 +3953,7 @@
       "classification": "Medium",
       "age_status": "34 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Gooding, Michael Alfonzo",
@@ -3956,17 +3982,17 @@
       ],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1326289",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-13T02:22:19-06:00",
-      "fetched_at": "2026-12-13T02:22:19-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:14:23-06:00",
+      "fetched_at": "2026-12-15T02:14:23-06:00",
       "subject_number": "433014",
       "photo_date": "12/11/2026 11:21 PM",
       "arresting_or_origin_agency": "Madison County Sheriff",
-      "total_bond": "$0.00",
+      "total_bond": "$500.00",
       "prisoner_type": "Pre-Trial",
       "classification": "Minimum",
-      "age_status": "47 as of 2026-12-13 (from DOB)",
+      "age_status": "47 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Goodwin, Richard Lee Junior",
@@ -3993,7 +4019,7 @@
       "classification": "Minimum",
       "age_status": "39 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Graham, Devon Robert",
@@ -4040,7 +4066,7 @@
       "classification": "Minimum",
       "age_status": "33 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Gray, Steven Thomas",
@@ -4087,7 +4113,7 @@
       "classification": "Medium",
       "age_status": "39 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Green, Philip Donnell",
@@ -4116,7 +4142,7 @@
       "classification": "Medium",
       "age_status": "56 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Greer, Christopher Paul",
@@ -4153,7 +4179,7 @@
       "classification": "Minimum",
       "age_status": "18 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Grimes, Hunter Thomas",
@@ -4200,7 +4226,7 @@
       "classification": "Minimum",
       "age_status": "27 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Grinston-Huddleston, Terrenzo Lamont",
@@ -4209,8 +4235,8 @@
       "sex": "Male",
       "age_or_dob": "DOB 02/16/1992; Age 34",
       "charges": [
-        "Possession paraphernalia",
-        "Possession marijuana/hash oil/hashish/salvia",
+        "Possession paraphernalia (Charge Not Filed)",
+        "Possession marijuana/hash oil/hashish/salvia (Charge Not Filed)",
         "Possession methamphetamine",
         "Possession cocaine or narcotic drug",
         "Failure To Appear - Jail Booking"
@@ -4232,17 +4258,17 @@
       ],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-37331",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-13T02:22:36-06:00",
-      "fetched_at": "2026-12-13T02:22:36-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:14:41-06:00",
+      "fetched_at": "2026-12-15T02:14:41-06:00",
       "subject_number": "355504",
       "photo_date": "12/12/2026 1:02 AM",
       "arresting_or_origin_agency": "Madison County Sheriff",
-      "total_bond": "$0.00",
+      "total_bond": "$500.00",
       "prisoner_type": "Pre-Trial",
       "classification": "Minimum",
-      "age_status": "34 as of 2026-12-13 (from DOB)",
+      "age_status": "34 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Groce, Jamie Nichole",
@@ -4291,7 +4317,7 @@
       "classification": "Medium",
       "age_status": "48 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Hafner, Michael Gabriel",
@@ -4300,7 +4326,7 @@
       "sex": "Male",
       "age_or_dob": "DOB 02/06/1981; Age 45",
       "charges": [
-        "Violation Continuum Sanctions"
+        "Violation Continuum Sanctions (Sentenced to DOC)"
       ],
       "booking_datetime": "11/3/2026 12:20 PM",
       "facility_housing": "",
@@ -4308,17 +4334,17 @@
       "prior_bookings": [],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1259301",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:23:22-06:00",
-      "fetched_at": "2026-12-09T12:23:22-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:14:46-06:00",
+      "fetched_at": "2026-12-15T02:14:46-06:00",
       "subject_number": "423134",
       "photo_date": "11/3/2026 9:36 PM",
       "arresting_or_origin_agency": "Madison County Sheriff",
       "total_bond": "$0.00",
       "prisoner_type": "Sentenced",
       "classification": "Medium",
-      "age_status": "45 as of 2026-12-09 (from DOB)",
+      "age_status": "45 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Hager-Marcure, Joshua Shenan",
@@ -4331,7 +4357,7 @@
         "Possession methamphetamine (Court Order Release)",
         "Criminal trespass (Court Order Release)"
       ],
-      "booking_datetime": "9/30/2026 8:15 PM",
+      "booking_datetime": "12/14/2026 1:07 PM",
       "facility_housing": "",
       "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X22CE9?type=Full",
       "prior_bookings": [
@@ -4346,17 +4372,17 @@
       ],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-33446",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-12T02:17:08-06:00",
-      "fetched_at": "2026-12-12T02:17:08-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:14:48-06:00",
+      "fetched_at": "2026-12-15T02:14:48-06:00",
       "subject_number": "354034",
       "photo_date": "10/1/2026 7:41 PM",
       "arresting_or_origin_agency": "Anderson Police",
-      "total_bond": "$5,000.00",
+      "total_bond": "$0.00",
       "prisoner_type": "Pre-Trial",
-      "classification": "Medium",
-      "age_status": "34 as of 2026-12-12 (from DOB)",
+      "classification": "Minimum",
+      "age_status": "34 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Hall, Arthur Douglas",
@@ -4384,7 +4410,7 @@
       "classification": "Medium",
       "age_status": "40 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Hallam, Matthew Roy",
@@ -4412,7 +4438,7 @@
       "classification": "Medium",
       "age_status": "42 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Harper, Andrew Michael",
@@ -4458,7 +4484,7 @@
       "classification": "Medium",
       "age_status": "38 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Harris, James Allan",
@@ -4498,7 +4524,7 @@
       "classification": "Medium",
       "age_status": "56 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Hayward, Travis Marshall",
@@ -4525,7 +4551,7 @@
       "classification": "Medium",
       "age_status": "58 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Hendricks, Jaden Montas",
@@ -4554,7 +4580,7 @@
       "classification": "Medium",
       "age_status": "21 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Hess, Jeremy James",
@@ -4582,7 +4608,7 @@
       "classification": "Minimum",
       "age_status": "48 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Hill, William Anthoney",
@@ -4618,7 +4644,7 @@
       "classification": "Minimum",
       "age_status": "39 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Hindenlang, Alan Jerome",
@@ -4658,7 +4684,7 @@
       "classification": "Minimum",
       "age_status": "40 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Hite, Thomas Noel Third",
@@ -4685,7 +4711,7 @@
       "classification": "Medium",
       "age_status": "38 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Hobbs, Robert Lee",
@@ -4727,7 +4753,7 @@
       "classification": "Medium",
       "age_status": "53 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Holliday, Jamorri Lemarr",
@@ -4755,7 +4781,7 @@
       "classification": "Medium",
       "age_status": "19 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Hood, Jason Eugene",
@@ -4795,7 +4821,7 @@
       "classification": "Minimum",
       "age_status": "43 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Hopson, J'von Tobias",
@@ -4826,7 +4852,7 @@
       "classification": "Medium",
       "age_status": "19 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Howe, Tousha Monique",
@@ -4862,7 +4888,7 @@
       "classification": "Minimum",
       "age_status": "55 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Hudson, Kevin M",
@@ -4891,7 +4917,7 @@
       "classification": "Minimum",
       "age_status": "51 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Humphrey, Zane D",
@@ -4919,7 +4945,7 @@
       "classification": "Medium",
       "age_status": "29 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Hunt, Akili Mandel",
@@ -4973,7 +4999,7 @@
       "classification": "Medium",
       "age_status": "27 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Hunter, Amber Jo",
@@ -5001,7 +5027,7 @@
       "classification": "Minimum",
       "age_status": "42 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Hussain, Bareen",
@@ -5047,17 +5073,17 @@
       ],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1308364",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:24:17-06:00",
-      "fetched_at": "2026-12-09T12:24:17-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:15:38-06:00",
+      "fetched_at": "2026-12-15T02:15:38-06:00",
       "subject_number": "430475",
       "photo_date": "6/13/2026 3:43 PM",
       "arresting_or_origin_agency": "Madison County Sheriff",
       "total_bond": "$0.00",
       "prisoner_type": "Sentenced",
-      "classification": "Minimum",
-      "age_status": "37 as of 2026-12-09 (from DOB)",
+      "classification": "Medium",
+      "age_status": "37 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Idlewine, Cynthia Francis",
@@ -5093,7 +5119,7 @@
       "classification": "Minimum",
       "age_status": "67 as of 2026-12-13 (from DOB)",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Irwin, Harry Arthur Fourth",
@@ -5122,7 +5148,7 @@
       "classification": "Medium",
       "age_status": "38 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Ison, Bridgytt Jean",
@@ -5150,7 +5176,7 @@
       "classification": "Medium",
       "age_status": "46 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Jackson, Coty Alan",
@@ -5190,7 +5216,7 @@
       "classification": "Medium",
       "age_status": "37 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Jackson, Nolan Charles",
@@ -5217,7 +5243,7 @@
       "classification": "Minimum",
       "age_status": "56 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Jackson, Robert Lloyd",
@@ -5244,7 +5270,7 @@
       "classification": "Minimum",
       "age_status": "35 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Jackson, Samuel Lynn",
@@ -5272,7 +5298,7 @@
       "classification": "Medium",
       "age_status": "53 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Jackson, Stephan M. J",
@@ -5301,7 +5327,7 @@
       "classification": "Medium",
       "age_status": "29 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Jamison, Dominic Scott",
@@ -5345,7 +5371,7 @@
       "classification": "Medium",
       "age_status": "35 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Jennings, Levi Robert",
@@ -5387,7 +5413,7 @@
       "classification": "Medium",
       "age_status": "39 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Johns, William Garold",
@@ -5418,7 +5444,7 @@
       "classification": "Minimum",
       "age_status": "27 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Johnson, Curtis Devie",
@@ -5445,7 +5471,7 @@
       "classification": "Minimum",
       "age_status": "28 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Johnson, Darnell",
@@ -5472,7 +5498,7 @@
       "classification": "Medium",
       "age_status": "37 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Johnson, Darnell Levon",
@@ -5514,7 +5540,7 @@
       "classification": "Medium",
       "age_status": "46 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Johnson, Gary Lee Junior",
@@ -5544,7 +5570,7 @@
       "classification": "Minimum",
       "age_status": "42 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Johnson, Kenneth R",
@@ -5582,7 +5608,7 @@
       "classification": "Medium",
       "age_status": "57 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Jones, Juan Christian",
@@ -5615,17 +5641,17 @@
       ],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1234105",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:24:59-06:00",
-      "fetched_at": "2026-12-09T12:24:59-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:16:21-06:00",
+      "fetched_at": "2026-12-15T02:16:21-06:00",
       "subject_number": "419923",
       "photo_date": "7/24/2026 7:32 PM",
       "arresting_or_origin_agency": "Elwood Police Department",
-      "total_bond": "$10,000.00",
-      "prisoner_type": "Pre-Trial",
+      "total_bond": "$0.00",
+      "prisoner_type": "Sentenced",
       "classification": "Minimum",
-      "age_status": "22 as of 2026-12-09 (from DOB)",
+      "age_status": "22 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Jordan, Jonathan Demetrius",
@@ -5671,7 +5697,7 @@
       "classification": "",
       "age_status": "56 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Juday, Jay Edward",
@@ -5698,7 +5724,7 @@
       "classification": "Medium",
       "age_status": "57 as of 2026-12-13 (from DOB)",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Justice, Nikki Lea",
@@ -5727,7 +5753,7 @@
       "classification": "Minimum",
       "age_status": "48 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Kelley, Tirone Roberto",
@@ -5755,7 +5781,7 @@
       "classification": "Minimum",
       "age_status": "34 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Kimmerling, Anthony Bryant",
@@ -5783,7 +5809,7 @@
       "classification": "Minimum",
       "age_status": "36 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "King, Anthony Jerome Junior",
@@ -5830,7 +5856,7 @@
       "classification": "Medium",
       "age_status": "33 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "King, Jason Brian",
@@ -5867,7 +5893,7 @@
       "classification": "Medium",
       "age_status": "50 as of 2026-12-13 (from DOB)",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Kirk, Levi Harley",
@@ -5898,7 +5924,7 @@
       "classification": "Medium",
       "age_status": "30 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Kiser, Brandon Scott",
@@ -5930,7 +5956,7 @@
       "classification": "Medium",
       "age_status": "41 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Kitzmiller, Shawn Rendell",
@@ -5967,7 +5993,7 @@
       "classification": "Minimum",
       "age_status": "57 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Klassen, Benjamin Douglas",
@@ -5994,7 +6020,7 @@
       "classification": "Medium",
       "age_status": "25 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Koster, John Lawrence",
@@ -6025,7 +6051,7 @@
       "classification": "Minimum",
       "age_status": "60 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Larry, Jo'vonte Day-Jahn",
@@ -6054,7 +6080,7 @@
       "age_status": "18 as of 2026-12-09 (from DOB)",
       "under_18_at_booking_but_adult_now": true,
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Lasley, Andrew Darnell",
@@ -6086,7 +6112,7 @@
       "classification": "Medium",
       "age_status": "60 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Lee, Markco Martez",
@@ -6119,7 +6145,7 @@
       "classification": "Medium",
       "age_status": "27 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Li, Yuling",
@@ -6150,7 +6176,7 @@
       "classification": "Minimum",
       "age_status": "50 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Lifford, Briar Austin",
@@ -6202,17 +6228,17 @@
       ],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1156278",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-13T02:24:59-06:00",
-      "fetched_at": "2026-12-13T02:24:59-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:17:03-06:00",
+      "fetched_at": "2026-12-15T02:17:03-06:00",
       "subject_number": "407098",
       "photo_date": "12/12/2026 9:40 PM",
       "arresting_or_origin_agency": "",
       "total_bond": "$0.00",
       "prisoner_type": "Pre-Trial",
-      "classification": "",
-      "age_status": "26 as of 2026-12-13 (from DOB)",
+      "classification": "Medium",
+      "age_status": "26 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Lingle, Tammie Marie",
@@ -6260,7 +6286,7 @@
       "classification": "Minimum",
       "age_status": "42 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Lokey, Austin Lee",
@@ -6290,7 +6316,7 @@
       "classification": "Medium",
       "age_status": "26 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "London, Christina Nicole",
@@ -6329,7 +6355,7 @@
       "classification": "Minimum",
       "age_status": "26 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Long, Frank Allen",
@@ -6367,7 +6393,7 @@
       "classification": "Minimum",
       "age_status": "51 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Long, Michael T",
@@ -6403,7 +6429,7 @@
       "classification": "Minimum",
       "age_status": "61 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Lowe, Alexander Christopher",
@@ -6432,7 +6458,7 @@
       "classification": "Medium",
       "age_status": "19 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Maddox, Ronald Milton Junior",
@@ -6451,17 +6477,17 @@
       "prior_bookings": [],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-32346",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:25:59-06:00",
-      "fetched_at": "2026-12-09T12:25:59-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:17:21-06:00",
+      "fetched_at": "2026-12-15T02:17:21-06:00",
       "subject_number": "353592",
       "photo_date": "7/31/2026 5:46 PM",
       "arresting_or_origin_agency": "Elwood Police Department",
-      "total_bond": "$10,000.00",
-      "prisoner_type": "Pre-Trial",
+      "total_bond": "$0.00",
+      "prisoner_type": "Sentenced",
       "classification": "Medium",
-      "age_status": "35 as of 2026-12-09 (from DOB)",
+      "age_status": "35 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Malone, Joni Leann",
@@ -6499,7 +6525,7 @@
       "classification": "Medium",
       "age_status": "52 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Manzanares, Eduar J",
@@ -6528,7 +6554,7 @@
       "classification": "Minimum",
       "age_status": "42 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Marcum, Timothy Scott",
@@ -6556,7 +6582,7 @@
       "classification": "Medium",
       "age_status": "39 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Martin, Contrevion Dallas",
@@ -6596,7 +6622,7 @@
       "classification": "Medium",
       "age_status": "20 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Mason, Steven Craig",
@@ -6638,7 +6664,7 @@
       "classification": "Medium",
       "age_status": "49 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Maudlin, David John",
@@ -6692,7 +6718,7 @@
       "classification": "Medium",
       "age_status": "25 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "McCarty-Jackson, Noah Xavier",
@@ -6725,7 +6751,7 @@
       "classification": "Minimum",
       "age_status": "28 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "McCormick, Kenneth Nathaniel",
@@ -6768,7 +6794,7 @@
       "classification": "Medium",
       "age_status": "34 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "McCune, Kelly Margaret",
@@ -6809,7 +6835,7 @@
       "classification": "Medium",
       "age_status": "51 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "McDaniel, Robert Reece",
@@ -6837,44 +6863,7 @@
       "classification": "Minimum",
       "age_status": "74 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
-    },
-    {
-      "full_name": "Mcfadden, Carl Winfred",
-      "booking_number": "2026-00004466",
-      "race": "Black",
-      "sex": "Male",
-      "age_or_dob": "DOB 08/11/1978; Age 48",
-      "charges": [
-        "Court Commitment"
-      ],
-      "booking_datetime": "12/11/2026 3:35 PM",
-      "facility_housing": "",
-      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X23DWH?type=Full",
-      "prior_bookings": [
-        {
-          "booking_number": "2026-00001370",
-          "booking_datetime": "4/17/2026 2:20 AM",
-          "release_date": "4/17/2026 9:02 AM",
-          "charges": [
-            "Operating a vehicle with BAC .08 to .15 (Own Recognizance)",
-            "Operating a vehicle while intoxicated- endangerment (Own Recognizance)"
-          ]
-        }
-      ],
-      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1315998",
-      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-13T02:25:44-06:00",
-      "fetched_at": "2026-12-13T02:25:44-06:00",
-      "subject_number": "431564",
-      "photo_date": "12/11/2026 4:07 PM",
-      "arresting_or_origin_agency": "",
-      "total_bond": "$0.00",
-      "prisoner_type": "Pre-Trial",
-      "classification": "Minimum",
-      "age_status": "48 as of 2026-12-13 (from DOB)",
-      "first_seen": "2026-12-12",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "McGrady, Richard Tyler",
@@ -6887,7 +6876,7 @@
         "Hold for 10 day Probation Violation - Jail Booking",
         "Interfere in the reporting of a crime",
         "Intimidation",
-        "Domestic battery (A/M)  Simple",
+        "Domestic Battery - Moderate Bodily Injury",
         "Strangulation- W/Injury or Unconscious Victim L6"
       ],
       "booking_datetime": "12/13/2026 11:53 AM",
@@ -6896,17 +6885,17 @@
       "prior_bookings": [],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-29569",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-14T02:23:42-06:00",
-      "fetched_at": "2026-12-14T02:23:42-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:17:48-06:00",
+      "fetched_at": "2026-12-15T02:17:48-06:00",
       "subject_number": "352463",
       "photo_date": "12/13/2026 3:37 PM",
       "arresting_or_origin_agency": "Anderson Police",
-      "total_bond": "$0.00",
+      "total_bond": "$500.00",
       "prisoner_type": "Pre-Trial",
-      "classification": "",
-      "age_status": "32 as of 2026-12-14 (from DOB)",
+      "classification": "Medium",
+      "age_status": "32 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "McGuire, Anthony Stuart",
@@ -6933,7 +6922,7 @@
       "classification": "Medium",
       "age_status": "29 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "McGuire, William Andrew",
@@ -6963,7 +6952,7 @@
       "classification": "Medium",
       "age_status": "43 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "McKenzie, Antonio Devon",
@@ -6996,7 +6985,7 @@
       "classification": "Minimum",
       "age_status": "25 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "McPhearson, Damion Micheal",
@@ -7025,7 +7014,7 @@
       "classification": "Medium",
       "age_status": "32 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "McQueen, Paul Burgess",
@@ -7054,7 +7043,7 @@
       "classification": "Medium",
       "age_status": "41 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Mechem, Nicholas A",
@@ -7081,7 +7070,7 @@
       "classification": "Minimum",
       "age_status": "39 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Melton, Christopher Shane",
@@ -7131,7 +7120,7 @@
       "classification": "Medium",
       "age_status": "50 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Mendoza-Duarte, Orlando",
@@ -7161,7 +7150,7 @@
       "classification": "Minimum",
       "age_status": "21 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Mercer, Caleb Blair",
@@ -7192,7 +7181,7 @@
       "classification": "Minimum",
       "age_status": "25 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Mezick, Lloyd Warner",
@@ -7229,7 +7218,7 @@
       "classification": "Minimum",
       "age_status": "61 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Mezick, William Howard",
@@ -7277,7 +7266,7 @@
       "classification": "Medium",
       "age_status": "53 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Miller, Jeremy Allen",
@@ -7307,7 +7296,7 @@
       "classification": "Medium",
       "age_status": "46 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Miller, Kayce Nicole",
@@ -7335,7 +7324,7 @@
       "classification": "Medium",
       "age_status": "23 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Miller, Theresa",
@@ -7362,7 +7351,7 @@
       "classification": "Medium",
       "age_status": "35 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Minnix-Spiker, Calvin Mitchell",
@@ -7402,7 +7391,7 @@
       "classification": "Medium",
       "age_status": "34 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Mitchell, James Scott",
@@ -7411,8 +7400,8 @@
       "sex": "Male",
       "age_or_dob": "DOB 11/24/1970; Age 56",
       "charges": [
-        "Possession paraphernalia",
-        "False Identity Statement",
+        "Possession paraphernalia (Charge Not Filed)",
+        "False Identity Statement (Charge Not Filed)",
         "RLE - Causes Bodily Injury",
         "Possession methamphetamine",
         "Habitual traffic violator- lifetime",
@@ -7461,17 +7450,17 @@
       ],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-35226",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-13T02:26:24-06:00",
-      "fetched_at": "2026-12-13T02:26:24-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:18:28-06:00",
+      "fetched_at": "2026-12-15T02:18:28-06:00",
       "subject_number": "354730",
       "photo_date": "12/12/2026 5:16 PM",
       "arresting_or_origin_agency": "Anderson Police",
-      "total_bond": "$1,830.00",
+      "total_bond": "$2,330.00",
       "prisoner_type": "Pre-Trial",
-      "classification": "",
-      "age_status": "56 as of 2026-12-13 (from DOB)",
+      "classification": "Minimum",
+      "age_status": "56 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Mitchell, Loretta Yvonne",
@@ -7500,7 +7489,7 @@
       "classification": "Medium",
       "age_status": "57 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Mitchum, Christopher Alonzo Junior",
@@ -7555,34 +7544,7 @@
       "classification": "Minimum",
       "age_status": "31 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
-    },
-    {
-      "full_name": "Moles, Aria'na Taylor",
-      "booking_number": "2026-00004471",
-      "race": "White",
-      "sex": "Female",
-      "age_or_dob": "DOB 09/19/2003; Age 23",
-      "charges": [
-        "Domestic battery (A/M)  Simple"
-      ],
-      "booking_datetime": "12/11/2026 11:34 PM",
-      "facility_housing": "",
-      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X23E2L?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1320924",
-      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-13T02:26:31-06:00",
-      "fetched_at": "2026-12-13T02:26:31-06:00",
-      "subject_number": "432244",
-      "photo_date": "12/12/2026 12:09 AM",
-      "arresting_or_origin_agency": "Anderson Police",
-      "total_bond": "$0.00",
-      "prisoner_type": "Pre-Trial",
-      "classification": "Minimum",
-      "age_status": "23 as of 2026-12-13 (from DOB)",
-      "first_seen": "2026-12-12",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Moles, Christopher Michael",
@@ -7623,7 +7585,7 @@
       "classification": "Medium",
       "age_status": "48 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Monday, Michael G",
@@ -7652,7 +7614,7 @@
       "classification": "Medium",
       "age_status": "64 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Monroe, Davion James",
@@ -7693,7 +7655,7 @@
       "classification": "Minimum",
       "age_status": "30 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Moody, Shannon Elisabeth",
@@ -7722,7 +7684,7 @@
       "classification": "Medium",
       "age_status": "43 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Morgan, Christian Bradley",
@@ -7752,7 +7714,56 @@
       "classification": "Medium",
       "age_status": "30 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
+    },
+    {
+      "full_name": "Morgan, Ryan Jeremiah",
+      "booking_number": "2026-00004499",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 02/01/1992; Age 34",
+      "charges": [
+        "Hold for 10 day Probation Violation - Jail Booking",
+        "Criminal trespass"
+      ],
+      "booking_datetime": "12/14/2026 10:56 AM",
+      "facility_housing": "",
+      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X23FBS?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00003281",
+          "booking_datetime": "9/5/2026 10:19 PM",
+          "release_date": "10/22/2026 5:55 PM",
+          "charges": [
+            "Hold for 10 day Probation Violation - Jail Booking (Court Order Release)",
+            "Criminal trespass (Court Order Release)"
+          ]
+        },
+        {
+          "booking_number": "2025-00003977",
+          "booking_datetime": "9/27/2025 9:38 PM",
+          "release_date": "8/3/2026 10:46 AM",
+          "charges": [
+            "Court Commitment (Time Served)",
+            "Hold for Parole Violation - Jail Booking (Lift & Void)",
+            "Battery to a Pregnant Person (L5) (Time Served)",
+            "Battery-committed with a deadly weapon-felony (Time Served)"
+          ]
+        }
+      ],
+      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1193392",
+      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:18:48-06:00",
+      "fetched_at": "2026-12-15T02:18:48-06:00",
+      "subject_number": "413032",
+      "photo_date": "12/14/2026 4:23 PM",
+      "arresting_or_origin_agency": "Anderson Police",
+      "total_bond": "$0.00",
+      "prisoner_type": "Pre-Trial",
+      "classification": "Medium",
+      "age_status": "34 as of 2026-12-15 (from DOB)",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Morgan, Wesley Isaiah",
@@ -7790,7 +7801,7 @@
       "classification": "Medium",
       "age_status": "31 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Mosbaugh, Zachery Ryan",
@@ -7828,7 +7839,7 @@
       "classification": "Minimum",
       "age_status": "34 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Mudgett, Dominic",
@@ -7857,7 +7868,7 @@
       "classification": "Medium",
       "age_status": "23 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Murphy, Morton Leroy Third",
@@ -7887,7 +7898,7 @@
       "classification": "Medium",
       "age_status": "45 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Newton, Shannon Randall",
@@ -7916,7 +7927,7 @@
       "classification": "Medium",
       "age_status": "53 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Nobure, Daeyon Lshaun",
@@ -7943,7 +7954,7 @@
       "classification": "Minimum",
       "age_status": "20 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Norris, Garry Lynn",
@@ -7960,17 +7971,17 @@
       "prior_bookings": [],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-157627",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-14T02:24:59-06:00",
-      "fetched_at": "2026-12-14T02:24:59-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:19:06-06:00",
+      "fetched_at": "2026-12-15T02:19:06-06:00",
       "subject_number": "284227",
       "photo_date": "12/13/2026 4:41 PM",
       "arresting_or_origin_agency": "Anderson Police",
-      "total_bond": "$0.00",
+      "total_bond": "$500.00",
       "prisoner_type": "Pre-Trial",
-      "classification": "",
-      "age_status": "58 as of 2026-12-14 (from DOB)",
+      "classification": "Minimum",
+      "age_status": "58 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Novotny, Troy Lee",
@@ -7999,36 +8010,7 @@
       "classification": "Minimum",
       "age_status": "18 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
-    },
-    {
-      "full_name": "Oliver, Genetta Lynn",
-      "booking_number": "2026-00004360",
-      "race": "White",
-      "sex": "Female",
-      "age_or_dob": "DOB 11/16/1971; Age 55",
-      "charges": [
-        "Hold for Other Jurisdiction - Jail Booking",
-        "Hold for Other Jurisdiction - Jail Booking",
-        "Violation of Probation - Jail Booking (Bond Posted)"
-      ],
-      "booking_datetime": "12/3/2026 1:43 PM",
-      "facility_housing": "",
-      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X239RZ?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1265048",
-      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-12T02:21:21-06:00",
-      "fetched_at": "2026-12-12T02:21:21-06:00",
-      "subject_number": "424079",
-      "photo_date": "12/3/2026 10:46 PM",
-      "arresting_or_origin_agency": "",
-      "total_bond": "$0.00",
-      "prisoner_type": "Pre-Trial",
-      "classification": "Minimum",
-      "age_status": "55 as of 2026-12-12 (from DOB)",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Ousley, Myekel Antonio",
@@ -8056,7 +8038,7 @@
       "classification": "Medium",
       "age_status": "48 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Patterson, Jody George",
@@ -8084,7 +8066,7 @@
       "classification": "Medium",
       "age_status": "61 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Pavan, Kyle Nolan",
@@ -8113,7 +8095,7 @@
       "classification": "Medium",
       "age_status": "43 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Perry, Freddie Darnell Junior",
@@ -8152,7 +8134,7 @@
       "classification": "Medium",
       "age_status": "36 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Peters, Cory Thomas",
@@ -8180,7 +8162,7 @@
       "classification": "",
       "age_status": "37 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Philpot, Angela Marie",
@@ -8212,7 +8194,7 @@
       "classification": "Medium",
       "age_status": "41 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Phoenix, Dakota Xavyer",
@@ -8242,7 +8224,7 @@
       "classification": "Medium",
       "age_status": "26 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Pierce, Gary Keith Second",
@@ -8283,7 +8265,7 @@
       "classification": "Medium",
       "age_status": "34 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Pierce, Tina Marie",
@@ -8314,7 +8296,7 @@
       "classification": "Medium",
       "age_status": "46 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Pinkham, Gerald Lee Junior",
@@ -8344,7 +8326,7 @@
       "classification": "Medium",
       "age_status": "28 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Ploughman, Curtis Thomas",
@@ -8383,7 +8365,7 @@
       "classification": "Minimum",
       "age_status": "49 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Ponce, Carlos Antonio",
@@ -8412,17 +8394,17 @@
       ],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1318320",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:28:22-06:00",
-      "fetched_at": "2026-12-09T12:28:22-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:19:38-06:00",
+      "fetched_at": "2026-12-15T02:19:38-06:00",
       "subject_number": "431904",
       "photo_date": "6/23/2026 4:58 AM",
       "arresting_or_origin_agency": "Anderson Police",
-      "total_bond": "$50,000.00",
-      "prisoner_type": "Pre-Trial",
+      "total_bond": "$0.00",
+      "prisoner_type": "Sentenced",
       "classification": "Minimum",
-      "age_status": "45 as of 2026-12-09 (from DOB)",
+      "age_status": "45 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Poole, Paityn Whitney Michelle",
@@ -8452,7 +8434,7 @@
       "classification": "Medium",
       "age_status": "27 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Powers, Maverick Weston",
@@ -8497,7 +8479,7 @@
       "classification": "Medium",
       "age_status": "20 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Proffitt, Mark Allen",
@@ -8525,7 +8507,7 @@
       "classification": "Medium",
       "age_status": "65 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Purdy, Scott Michael",
@@ -8553,7 +8535,7 @@
       "classification": "Medium",
       "age_status": "49 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Purkey, Timothy Ryan",
@@ -8581,7 +8563,35 @@
       "classification": "Medium",
       "age_status": "52 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
+    },
+    {
+      "full_name": "Qualls, Douglas Wayne",
+      "booking_number": "2026-00004504",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 06/18/1980; Age 46",
+      "charges": [
+        "Hold for Parole Violation - Jail Booking",
+        "Sex offender fail to possess Indiana drivers license or identification"
+      ],
+      "booking_datetime": "12/14/2026 11:48 AM",
+      "facility_housing": "",
+      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X23FB7?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-126672",
+      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:19:53-06:00",
+      "fetched_at": "2026-12-15T02:19:53-06:00",
+      "subject_number": "110523",
+      "photo_date": "12/14/2026 3:49 PM",
+      "arresting_or_origin_agency": "Madison County Sheriff",
+      "total_bond": "$0.00",
+      "prisoner_type": "Pre-Trial",
+      "classification": "Medium",
+      "age_status": "46 as of 2026-12-15 (from DOB)",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Ragsdale, Terrance Joseph",
@@ -8608,7 +8618,7 @@
       "classification": "Medium",
       "age_status": "45 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Raikes, Ashley Nicole",
@@ -8636,7 +8646,7 @@
       "classification": "Medium",
       "age_status": "30 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Ramsey, Ian",
@@ -8674,7 +8684,7 @@
       "classification": "Minimum",
       "age_status": "50 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Randle, Michael De-mone",
@@ -8704,7 +8714,7 @@
       "classification": "Medium",
       "age_status": "36 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Rayford, Robin Darnell",
@@ -8732,7 +8742,34 @@
       "classification": "Minimum",
       "age_status": "50 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
+    },
+    {
+      "full_name": "Ream, Blake Zen",
+      "booking_number": "2026-00004497",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 07/02/2002; Age 24",
+      "charges": [
+        "Operating a vehicle while intoxicated- endangerment"
+      ],
+      "booking_datetime": "12/14/2026 2:57 AM",
+      "facility_housing": "",
+      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X23EQ1?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1334034",
+      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:20:08-06:00",
+      "fetched_at": "2026-12-15T02:20:08-06:00",
+      "subject_number": "434503",
+      "photo_date": "12/14/2026 3:51 AM",
+      "arresting_or_origin_agency": "Madison County Sheriff",
+      "total_bond": "$500.00",
+      "prisoner_type": "Pre-Trial",
+      "classification": "Minimum",
+      "age_status": "24 as of 2026-12-15 (from DOB)",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Redding, Joel Quaylan",
@@ -8761,7 +8798,7 @@
       "classification": "Medium",
       "age_status": "23 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Reed, Jeremiah Ryan",
@@ -8790,7 +8827,7 @@
       "classification": "Minimum",
       "age_status": "41 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Reese, James Eugene",
@@ -8818,7 +8855,7 @@
       "classification": "Medium",
       "age_status": "48 as of 2026-12-14 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Reid, Charles Benjamin",
@@ -8845,7 +8882,7 @@
       "classification": "Medium",
       "age_status": "41 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Rhoades, Jesse Jay",
@@ -8872,34 +8909,7 @@
       "classification": "Medium",
       "age_status": "41 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
-    },
-    {
-      "full_name": "Rhoton, Angela Jo",
-      "booking_number": "2026-00004477",
-      "race": "White",
-      "sex": "Female",
-      "age_or_dob": "DOB 06/01/1990; Age 36",
-      "charges": [
-        "Failure To Appear - Jail Booking"
-      ],
-      "booking_datetime": "12/12/2026 12:32 PM",
-      "facility_housing": "",
-      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X23E87?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1257056",
-      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-13T02:28:14-06:00",
-      "fetched_at": "2026-12-13T02:28:14-06:00",
-      "subject_number": "422772",
-      "photo_date": "12/12/2026 1:09 PM",
-      "arresting_or_origin_agency": "Anderson Police",
-      "total_bond": "$0.00",
-      "prisoner_type": "Pre-Trial",
-      "classification": "",
-      "age_status": "36 as of 2026-12-13 (from DOB)",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Ridge, Joseph Nathaniel",
@@ -8907,24 +8917,26 @@
       "race": "White",
       "sex": "Male",
       "age_or_dob": "DOB 02/14/1984; Age 42",
-      "charges": [],
+      "charges": [
+        "Violation of Probation - Jail Booking"
+      ],
       "booking_datetime": "12/13/2026 4:59 PM",
       "facility_housing": "",
-      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X1PGZV?type=Full",
+      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X23EWJ?type=Full",
       "prior_bookings": [],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1071515",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-14T02:26:17-06:00",
-      "fetched_at": "2026-12-14T02:26:17-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:20:23-06:00",
+      "fetched_at": "2026-12-15T02:20:23-06:00",
       "subject_number": "391948",
-      "photo_date": "8/6/2024 5:24 AM",
+      "photo_date": "12/14/2026 9:29 AM",
       "arresting_or_origin_agency": "Anderson Police",
-      "total_bond": "",
+      "total_bond": "$0.00",
       "prisoner_type": "Pre-Trial",
-      "classification": "",
-      "age_status": "42 as of 2026-12-14 (from DOB)",
+      "classification": "Medium",
+      "age_status": "42 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Rigney, Steven Owen",
@@ -8952,7 +8964,7 @@
       "classification": "Medium",
       "age_status": "48 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Roberts, James Devon",
@@ -8982,34 +8994,7 @@
       "classification": "Medium",
       "age_status": "28 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
-    },
-    {
-      "full_name": "Roberts, Kelly Lee",
-      "booking_number": "2026-00004469",
-      "race": "White",
-      "sex": "Female",
-      "age_or_dob": "DOB 06/09/1988; Age 38",
-      "charges": [
-        "Domestic battery-adult knowing presence of child less than 16 years old (see or hear)"
-      ],
-      "booking_datetime": "12/11/2026 8:22 PM",
-      "facility_housing": "",
-      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X23E8J?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-30703",
-      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-13T02:28:21-06:00",
-      "fetched_at": "2026-12-13T02:28:21-06:00",
-      "subject_number": "352914",
-      "photo_date": "12/12/2026 1:38 PM",
-      "arresting_or_origin_agency": "Anderson Police",
-      "total_bond": "$0.00",
-      "prisoner_type": "Pre-Trial",
-      "classification": "",
-      "age_status": "38 as of 2026-12-13 (from DOB)",
-      "first_seen": "2026-12-12",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Rodriguez, Henry",
@@ -9028,17 +9013,17 @@
       "prior_bookings": [],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1334032",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-14T02:26:27-06:00",
-      "fetched_at": "2026-12-14T02:26:27-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:20:31-06:00",
+      "fetched_at": "2026-12-15T02:20:31-06:00",
       "subject_number": "434501",
       "photo_date": "12/14/2026 12:17 AM",
       "arresting_or_origin_agency": "Elwood Police Department",
       "total_bond": "$0.00",
       "prisoner_type": "Pre-Trial",
-      "classification": "",
-      "age_status": "34 as of 2026-12-14 (from DOB)",
+      "classification": "Minimum",
+      "age_status": "34 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Rogers, Benjamin Michael",
@@ -9072,7 +9057,7 @@
       "classification": "Minimum",
       "age_status": "30 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Rogers, Katelyn Dawn",
@@ -9120,7 +9105,7 @@
       "classification": "Minimum",
       "age_status": "28 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Ross, Eddie Leon Anthony Third",
@@ -9149,7 +9134,7 @@
       "classification": "Medium",
       "age_status": "50 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Rothel, William R",
@@ -9181,7 +9166,7 @@
       "classification": "Medium",
       "age_status": "40 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Royce, Adrian Carl",
@@ -9208,7 +9193,7 @@
       "classification": "Medium",
       "age_status": "36 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Rude, Austin Taylor",
@@ -9248,7 +9233,7 @@
       "classification": "Medium",
       "age_status": "31 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Rudisill, Kevin L Junior",
@@ -9291,7 +9276,7 @@
       "classification": "Medium",
       "age_status": "32 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Runyan, Drake Andrew",
@@ -9319,7 +9304,7 @@
       "classification": "Minimum",
       "age_status": "25 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Rushton, Michael Ray",
@@ -9350,7 +9335,7 @@
       "classification": "Medium",
       "age_status": "38 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Ryan, Mary Elizabeth",
@@ -9381,7 +9366,7 @@
       "classification": "Medium",
       "age_status": "34 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Rye, Brittany Kathleen",
@@ -9408,7 +9393,7 @@
       "classification": "Minimum",
       "age_status": "35 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Sayre, Ashley Michelle",
@@ -9440,7 +9425,7 @@
       "classification": "Minimum",
       "age_status": "38 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Schulte, David Vernon",
@@ -9496,7 +9481,7 @@
       "classification": "Medium",
       "age_status": "41 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Scott, Joseph Vernon",
@@ -9525,7 +9510,7 @@
       "classification": "Medium",
       "age_status": "43 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Semon, Eric Dee",
@@ -9562,7 +9547,7 @@
       "classification": "Medium",
       "age_status": "33 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Shanks, Joshua Beau Dale",
@@ -9591,7 +9576,7 @@
       "classification": "Medium",
       "age_status": "34 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Shaw, Caleb Daniel",
@@ -9619,7 +9604,7 @@
       "classification": "Medium",
       "age_status": "23 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Shaw, Jason Eugene",
@@ -9658,7 +9643,7 @@
       "classification": "Medium",
       "age_status": "50 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Shaw, Jason Lee",
@@ -9688,7 +9673,7 @@
       "classification": "Medium",
       "age_status": "46 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Shear, Kristen Lindsay",
@@ -9715,7 +9700,7 @@
       "classification": "Medium",
       "age_status": "39 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Shell, Kyle Joseph",
@@ -9755,7 +9740,7 @@
       "classification": "Medium",
       "age_status": "21 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Simmons, Isaiah Tyrice",
@@ -9783,7 +9768,34 @@
       "classification": "Minimum",
       "age_status": "28 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
+    },
+    {
+      "full_name": "Simms, Brian Stephen",
+      "booking_number": "2026-00004503",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 05/12/1977; Age 49",
+      "charges": [
+        "Violation of Probation - Jail Booking"
+      ],
+      "booking_datetime": "12/14/2026 11:32 AM",
+      "facility_housing": "",
+      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X23FBM?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-738720",
+      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:21:28-06:00",
+      "fetched_at": "2026-12-15T02:21:28-06:00",
+      "subject_number": "335048",
+      "photo_date": "12/14/2026 4:17 PM",
+      "arresting_or_origin_agency": "Anderson Police",
+      "total_bond": "$440.00",
+      "prisoner_type": "Pre-Trial",
+      "classification": "Medium",
+      "age_status": "49 as of 2026-12-15 (from DOB)",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Skaggs, Christopher Rae",
@@ -9822,7 +9834,7 @@
       "classification": "Medium",
       "age_status": "33 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Small, Robert Lee",
@@ -9879,7 +9891,7 @@
       "classification": "Minimum",
       "age_status": "38 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Smith, Corey Lee",
@@ -9908,34 +9920,7 @@
       "classification": "Medium",
       "age_status": "36 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
-    },
-    {
-      "full_name": "Smith, David Carl Junior",
-      "booking_number": "2026-00003375",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 01/12/1971; Age 55",
-      "charges": [
-        "Failure To Appear - Jail Booking"
-      ],
-      "booking_datetime": "9/14/2026 11:43 AM",
-      "facility_housing": "",
-      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X22268?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1077295",
-      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:30:12-06:00",
-      "fetched_at": "2026-12-09T12:30:12-06:00",
-      "subject_number": "393034",
-      "photo_date": "9/14/2026 2:52 PM",
-      "arresting_or_origin_agency": "Madison County Sheriff",
-      "total_bond": "$0.00",
-      "prisoner_type": "Pre-Trial",
-      "classification": "Minimum",
-      "age_status": "55 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Smith, Kasey Leann",
@@ -9987,7 +9972,7 @@
       "classification": "Minimum",
       "age_status": "34 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Smith, Rejon Shamaud",
@@ -10019,7 +10004,7 @@
       "age_status": "18 as of 2026-12-09 (from DOB)",
       "under_18_at_booking_but_adult_now": true,
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Smith, Ruth Ellen",
@@ -10060,7 +10045,7 @@
       "classification": "Minimum",
       "age_status": "56 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Smith, Tiyriaun Devonne",
@@ -10088,7 +10073,7 @@
       "classification": "Minimum",
       "age_status": "28 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Smith, Tori Lynn",
@@ -10115,7 +10100,7 @@
       "classification": "Minimum",
       "age_status": "48 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Smith-Shelton, Amber Nicole",
@@ -10144,7 +10129,7 @@
       "classification": "Medium",
       "age_status": "44 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Spearman, Charles Stevenson",
@@ -10153,8 +10138,9 @@
       "sex": "Male",
       "age_or_dob": "DOB 08/28/1977; Age 49",
       "charges": [
+        "Criminal Recklessness (A/M)",
         "Hold for COS Violation - Jail Booking",
-        "Battery - B misdemeanor"
+        "Battery - Endangered Adult (F/6)"
       ],
       "booking_datetime": "12/12/2026 4:10 AM",
       "facility_housing": "",
@@ -10162,17 +10148,17 @@
       "prior_bookings": [],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-308191",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-13T02:29:44-06:00",
-      "fetched_at": "2026-12-13T02:29:44-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:21:53-06:00",
+      "fetched_at": "2026-12-15T02:21:53-06:00",
       "subject_number": "122159",
       "photo_date": "12/12/2026 2:26 PM",
       "arresting_or_origin_agency": "Anderson Police",
       "total_bond": "$0.00",
       "prisoner_type": "Pre-Trial",
       "classification": "Medium",
-      "age_status": "49 as of 2026-12-13 (from DOB)",
+      "age_status": "49 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "St. Germain, Christopher Keith",
@@ -10214,7 +10200,7 @@
       "classification": "Medium",
       "age_status": "59 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Stanley, Tylor Jay Keith",
@@ -10244,7 +10230,7 @@
       "classification": "Medium",
       "age_status": "30 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Stansberry, Darrell Christopher",
@@ -10272,7 +10258,7 @@
       "classification": "Medium",
       "age_status": "54 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Stansberry, Justin Lee",
@@ -10300,17 +10286,57 @@
       ],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-27619",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-13T02:29:54-06:00",
-      "fetched_at": "2026-12-13T02:29:54-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:22:03-06:00",
+      "fetched_at": "2026-12-15T02:22:03-06:00",
       "subject_number": "351088",
       "photo_date": "12/12/2026 9:56 PM",
       "arresting_or_origin_agency": "",
       "total_bond": "$0.00",
       "prisoner_type": "Pre-Trial",
-      "classification": "",
-      "age_status": "44 as of 2026-12-13 (from DOB)",
+      "classification": "Medium",
+      "age_status": "44 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
+    },
+    {
+      "full_name": "Staples, Tyrone  Junior",
+      "booking_number": "2026-00003517",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 06/28/1988; Age 38",
+      "charges": [
+        "Violation Community Corrections",
+        "Violation of Probation - Jail Booking",
+        "Residential entry (Burglary/Breaking Entering)"
+      ],
+      "booking_datetime": "9/24/2026 6:15 PM",
+      "facility_housing": "",
+      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X228IJ?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2025-00004798",
+          "booking_datetime": "12/3/2025 5:38 AM",
+          "release_date": "5/11/2026 12:34 PM",
+          "charges": [
+            "Theft- all other larceny - value of property at least $750 and less than $50,000 - nibrs (Court Order Release)",
+            "Invasion of privacy (A/M) (Court Order Release)",
+            "Burglary (Court Order Release)"
+          ]
+        }
+      ],
+      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-58216",
+      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
+      "source_last_updated": "not stated on page; fetched 2026-12-09T12:30:37-06:00",
+      "fetched_at": "2026-12-09T12:30:37-06:00",
+      "subject_number": "362807",
+      "photo_date": "9/25/2026 11:14 AM",
+      "arresting_or_origin_agency": "Anderson Police",
+      "total_bond": "$15,500.00",
+      "prisoner_type": "Pre-Trial",
+      "classification": "Medium",
+      "age_status": "38 as of 2026-12-09 (from DOB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Stapleton, Deangelo",
@@ -10354,7 +10380,7 @@
       "classification": "Minimum",
       "age_status": "30 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Stewart, Anthony Lee",
@@ -10383,7 +10409,7 @@
       "classification": "Medium",
       "age_status": "36 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Stokes, George Christian",
@@ -10421,7 +10447,7 @@
       "classification": "Medium",
       "age_status": "34 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Strong, Paul Wayne",
@@ -10450,7 +10476,7 @@
       "classification": "Minimum",
       "age_status": "61 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Stucker, Michael Leon",
@@ -10490,7 +10516,7 @@
       "classification": "Medium",
       "age_status": "45 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Stutzman, Tammy Marie",
@@ -10538,7 +10564,7 @@
       "classification": "Medium",
       "age_status": "32 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Sutton, Deonte Lamar",
@@ -10592,7 +10618,7 @@
       "classification": "Medium",
       "age_status": "30 as of 2026-12-13 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Swain, Dayquan Lamar",
@@ -10624,7 +10650,7 @@
       "classification": "Medium",
       "age_status": "33 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Swift, Shane Michael-Allen",
@@ -10651,7 +10677,7 @@
       "classification": "Medium",
       "age_status": "37 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Thomas, Cody Dale",
@@ -10681,7 +10707,7 @@
       "classification": "Minimum",
       "age_status": "33 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Thomas, Ja'Brawll",
@@ -10712,7 +10738,7 @@
       "classification": "Medium",
       "age_status": "20 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Thomas, Jayden C",
@@ -10762,7 +10788,7 @@
       "classification": "Minimum",
       "age_status": "19 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Thompson, Dakota Dowe",
@@ -10802,7 +10828,7 @@
       "classification": "Medium",
       "age_status": "29 as of 2026-12-13 (from DOB)",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Thompson, Michael Leroy",
@@ -10846,7 +10872,7 @@
       "classification": "Medium",
       "age_status": "55 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Thompson, Ronyai D",
@@ -10873,7 +10899,7 @@
       "classification": "Medium",
       "age_status": "41 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Tipton, Bo Michael",
@@ -10905,7 +10931,7 @@
       "classification": "Minimum",
       "age_status": "53 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Tompkins, Steven Lee",
@@ -10935,7 +10961,7 @@
       "classification": "Medium",
       "age_status": "25 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Travis, Nathan Charles",
@@ -10963,7 +10989,7 @@
       "classification": "Minimum",
       "age_status": "30 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Troutman, Corey Michael",
@@ -10992,7 +11018,7 @@
       "classification": "Medium",
       "age_status": "45 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Troutman, Willard Jordan",
@@ -11041,7 +11067,7 @@
       "classification": "Medium",
       "age_status": "31 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Troye, Chad Steven",
@@ -11072,7 +11098,7 @@
       "classification": "Medium",
       "age_status": "48 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Turner, Dorian Tyrelle",
@@ -11102,7 +11128,7 @@
       "classification": "Medium",
       "age_status": "21 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Turner, Jacob A",
@@ -11130,7 +11156,7 @@
       "classification": "Minimum",
       "age_status": "33 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Van Voorst, Dillon Andrew",
@@ -11171,7 +11197,7 @@
       "classification": "Minimum",
       "age_status": "24 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Wallace, Daniel Bailey",
@@ -11210,7 +11236,7 @@
       "classification": "Medium",
       "age_status": "30 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Ward, Rachel Elysa",
@@ -11262,7 +11288,7 @@
       "classification": "Minimum",
       "age_status": "32 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Warren, Shawn Stacy",
@@ -11293,7 +11319,7 @@
       "classification": "Medium",
       "age_status": "57 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Watson, James Anthony Junior",
@@ -11356,7 +11382,7 @@
       "classification": "Minimum",
       "age_status": "47 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Watson, Ty'Quan Raymon",
@@ -11416,7 +11442,7 @@
       "classification": "Minimum",
       "age_status": "32 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Wattenburger, Alexander Jakob",
@@ -11482,7 +11508,7 @@
       "classification": "Minimum",
       "age_status": "20 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Webb Boards, Carl Roy",
@@ -11511,34 +11537,7 @@
       "classification": "Maximum",
       "age_status": "46 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
-    },
-    {
-      "full_name": "Webb, Jason Edward",
-      "booking_number": "2026-00004488",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 08/12/1975; Age 51",
-      "charges": [
-        "Invasion of privacy (A/M)"
-      ],
-      "booking_datetime": "12/12/2026 10:36 PM",
-      "facility_housing": "",
-      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X23EDQ?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-52817",
-      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-14T02:29:22-06:00",
-      "fetched_at": "2026-12-14T02:29:22-06:00",
-      "subject_number": "360943",
-      "photo_date": "12/12/2026 11:02 PM",
-      "arresting_or_origin_agency": "Indiana State Police",
-      "total_bond": "$0.00",
-      "prisoner_type": "Pre-Trial",
-      "classification": "",
-      "age_status": "51 as of 2026-12-14 (from DOB)",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Webb, Robert Micheal",
@@ -11547,7 +11546,7 @@
       "sex": "Male",
       "age_or_dob": "DOB 01/18/1983; Age 43",
       "charges": [
-        "Court Commitment"
+        "Court Commitment (Release to Other Agency)"
       ],
       "booking_datetime": "11/13/2026 4:11 PM",
       "facility_housing": "",
@@ -11584,17 +11583,17 @@
       ],
       "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-30565",
       "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:31:57-06:00",
-      "fetched_at": "2026-12-09T12:31:57-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:23:26-06:00",
+      "fetched_at": "2026-12-15T02:23:26-06:00",
       "subject_number": "352873",
       "photo_date": "11/13/2026 4:56 PM",
       "arresting_or_origin_agency": "Madison County Sheriff",
       "total_bond": "$0.00",
       "prisoner_type": "Pre-Trial",
       "classification": "Medium",
-      "age_status": "43 as of 2026-12-09 (from DOB)",
+      "age_status": "43 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Weileman, Chad Allen",
@@ -11625,7 +11624,7 @@
       "classification": "Medium",
       "age_status": "41 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Weir, Ara Elise",
@@ -11670,7 +11669,34 @@
       "classification": "Medium",
       "age_status": "38 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
+    },
+    {
+      "full_name": "Wells, William Robert",
+      "booking_number": "2026-00004511",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 08/14/1987; Age 39",
+      "charges": [
+        "Failure To Appear - Jail Booking"
+      ],
+      "booking_datetime": "12/14/2026 7:15 PM",
+      "facility_housing": "",
+      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X23FEC?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1281993",
+      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:23:33-06:00",
+      "fetched_at": "2026-12-15T02:23:33-06:00",
+      "subject_number": "426501",
+      "photo_date": "12/14/2026 7:43 PM",
+      "arresting_or_origin_agency": "Madison County Sheriff",
+      "total_bond": "$0.00",
+      "prisoner_type": "Pre-Trial",
+      "classification": "",
+      "age_status": "39 as of 2026-12-15 (from DOB)",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Wesby, Willie Donyel",
@@ -11697,7 +11723,7 @@
       "classification": "Medium",
       "age_status": "50 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "White, Donyall Earl",
@@ -11734,7 +11760,7 @@
       "classification": "Minimum",
       "age_status": "46 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Whitley, Troy Michael",
@@ -11772,7 +11798,7 @@
       "classification": "",
       "age_status": "30 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Whitney, Nickolas Ryan",
@@ -11800,43 +11826,7 @@
       "classification": "Medium",
       "age_status": "25 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
-    },
-    {
-      "full_name": "Wilbur, Michael Eugene",
-      "booking_number": "2026-00002451",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 11/23/1982; Age 44",
-      "charges": [
-        "Violation Pre-Trial Release"
-      ],
-      "booking_datetime": "7/7/2026 2:29 PM",
-      "facility_housing": "",
-      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X20XFX?type=Full",
-      "prior_bookings": [
-        {
-          "booking_number": "2026-00001360",
-          "booking_datetime": "4/16/2026 2:20 PM",
-          "release_date": "5/13/2026 10:15 AM",
-          "charges": [
-            "Failure To Appear - Jail Booking (Court Order Release)"
-          ]
-        }
-      ],
-      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-517334",
-      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:32:15-06:00",
-      "fetched_at": "2026-12-09T12:32:15-06:00",
-      "subject_number": "259200",
-      "photo_date": "7/7/2026 3:21 PM",
-      "arresting_or_origin_agency": "Madison County Sheriff",
-      "total_bond": "$0.00",
-      "prisoner_type": "Pre-Trial",
-      "classification": "Minimum",
-      "age_status": "44 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Wilkerson, Cedric Noel",
@@ -11878,7 +11868,7 @@
       "classification": "Minimum",
       "age_status": "60 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Williams, Jason Lamont",
@@ -11910,7 +11900,7 @@
       "classification": "Medium",
       "age_status": "42 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Williams, Paul-Daniel David",
@@ -11949,7 +11939,7 @@
       "classification": "Minimum",
       "age_status": "26 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Wilson-Jones, Nayvin Isaiah",
@@ -12007,7 +11997,7 @@
       "classification": "Medium",
       "age_status": "22 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Winkel, Matthew",
@@ -12036,7 +12026,7 @@
       "classification": "Medium",
       "age_status": "25 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Winkel, Mia Kelli",
@@ -12066,34 +12056,7 @@
       "classification": "Minimum",
       "age_status": "31 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
-    },
-    {
-      "full_name": "Wisler, Darrelwyn Rodney Second",
-      "booking_number": "2026-00003418",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 10/08/1987; Age 39",
-      "charges": [
-        "Contempt of Court (Child Support) - Jail Booking (Sentenced)"
-      ],
-      "booking_datetime": "9/17/2026 12:55 PM",
-      "facility_housing": "",
-      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X224SQ?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-42817",
-      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:32:32-06:00",
-      "fetched_at": "2026-12-09T12:32:32-06:00",
-      "subject_number": "357552",
-      "photo_date": "9/18/2026 5:28 PM",
-      "arresting_or_origin_agency": "Anderson Police",
-      "total_bond": "$2,000.00",
-      "prisoner_type": "Pre-Trial",
-      "classification": "Medium",
-      "age_status": "39 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Wolfe, Mason A",
@@ -12129,7 +12092,7 @@
       "classification": "Minimum",
       "age_status": "33 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Wood, Donald Clifford",
@@ -12158,7 +12121,7 @@
       "classification": "Medium",
       "age_status": "31 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Woods, Richard M",
@@ -12209,7 +12172,7 @@
       "classification": "Medium",
       "age_status": "50 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Woolard, Michael Anthony",
@@ -12247,7 +12210,34 @@
       "classification": "Minimum",
       "age_status": "54 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
+    },
+    {
+      "full_name": "Worl, Christopher Lee",
+      "booking_number": "2026-00004510",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 10/07/1990; Age 36",
+      "charges": [
+        "Hold for Other Jurisdiction - Jail Booking"
+      ],
+      "booking_datetime": "12/14/2026 4:34 PM",
+      "facility_housing": "",
+      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X23FCJ?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-555836",
+      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
+      "source_last_updated": "not stated on page; fetched 2026-12-15T02:24:11-06:00",
+      "fetched_at": "2026-12-15T02:24:11-06:00",
+      "subject_number": "337612",
+      "photo_date": "12/14/2026 5:00 PM",
+      "arresting_or_origin_agency": "Chesterfield Police",
+      "total_bond": "$0.00",
+      "prisoner_type": "Pre-Trial",
+      "classification": "",
+      "age_status": "36 as of 2026-12-15 (from DOB)",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Wright, Damarcus D",
@@ -12281,7 +12271,7 @@
       "classification": "Medium",
       "age_status": "33 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Wright, Jon Colley",
@@ -12320,7 +12310,7 @@
       "classification": "Minimum",
       "age_status": "52 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Wright, Michael Cody",
@@ -12347,43 +12337,7 @@
       "classification": "Medium",
       "age_status": "43 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
-    },
-    {
-      "full_name": "Wyant, William Anthony",
-      "booking_number": "2026-00002781",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 10/27/1983; Age 43",
-      "charges": [
-        "Failure To Appear - Jail Booking (Sentenced to DOC)"
-      ],
-      "booking_datetime": "7/30/2026 2:00 PM",
-      "facility_housing": "",
-      "photo_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Photo/17X21BHV?type=Full",
-      "prior_bookings": [
-        {
-          "booking_number": "2026-00001577",
-          "booking_datetime": "5/3/2026 12:02 AM",
-          "release_date": "5/19/2026 10:15 PM",
-          "charges": [
-            "Theft- all other larceny - value of property at least $750 and less than $50,000 - nibrs (Bond Posted)"
-          ]
-        }
-      ],
-      "record_url": "https://webportal.mcits.site/NewWorld.InmateInquiry/MadisonCountyJail/Inmate/Detail/-1301940",
-      "source_agency": "Madison County (IN) shared Inmate Inquiry (Madison, Delaware, Hamilton, Tipton county jails) - Tyler New World",
-      "source_last_updated": "not stated on page; fetched 2026-12-14T02:30:19-06:00",
-      "fetched_at": "2026-12-14T02:30:19-06:00",
-      "subject_number": "429400",
-      "photo_date": "7/30/2026 5:06 PM",
-      "arresting_or_origin_agency": "Anderson Police",
-      "total_bond": "$0.00",
-      "prisoner_type": "Sentenced",
-      "classification": "Medium",
-      "age_status": "43 as of 2026-12-14 (from DOB)",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "full_name": "Zachary, Kenneth Gene",
@@ -12445,7 +12399,7 @@
       "classification": "Medium",
       "age_status": "54 as of 2026-12-09 (from DOB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     }
   ]
 }
