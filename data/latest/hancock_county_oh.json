@@ -5,35 +5,35 @@
     "source_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000?InCustody=True",
     "method": "full public in-custody roster + official detail pages (plain HTTP)",
     "robots_note": "no robots.txt (302) at https://inmates.findlayohio.gov; path allowed for *",
-    "roster_people_listed": 97,
+    "roster_people_listed": 94,
     "photo_url_sample_checks": {
-      "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90KTIK?type=Full": "ok image/jpeg 32325 bytes",
       "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90KQB7?type=Full": "ok image/jpeg 26207 bytes",
-      "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90JU1Z?type=Full": "ok image/jpeg 24021 bytes"
+      "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90JU1Z?type=Full": "ok image/jpeg 24021 bytes",
+      "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90KO2O?type=Full": "ok image/jpeg 20313 bytes"
     },
     "stop_reason": "",
-    "run_date": "2026-12-15",
-    "record_count": 95,
-    "dropped_missing_photo_or_race": 2,
+    "run_date": "2026-12-19",
+    "record_count": 94,
+    "dropped_missing_photo_or_race": 0,
     "minor_filter": {
-      "input": 95,
-      "kept": 95,
+      "input": 94,
+      "kept": 94,
       "dropped_minor_as_of_run_date": 0,
       "dropped_marked_juvenile_or_expunged": 0,
       "kept_no_age_or_dob": 0,
       "kept_only_because_of_as_of_rule": 0
     },
     "dropped_placeholder_photo": 0,
-    "generated_at": "2026-12-15T02:13:23-06:00",
-    "records_in_this_run": 95,
-    "master_record_count": 117,
+    "generated_at": "2026-12-19T02:17:18-06:00",
+    "records_in_this_run": 94,
+    "master_record_count": 128,
     "master_shards": [
       "data/records/hancock_county_oh/hancock_county_oh_0001.json"
     ],
     "note": "Pointer copy: the records collected in the newest run (no photo copies). The full accumulated set is in master_shards.",
     "part": 1,
     "parts": 1,
-    "part_record_count": 95
+    "part_record_count": 94
   },
   "records": [
     {
@@ -62,7 +62,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Applegate, Kyle William",
@@ -91,7 +91,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Aurand, Jessica Nichole",
@@ -119,7 +119,7 @@
       "classification": "*FAN",
       "age_status": "35 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Baker, Jake Dean",
@@ -147,7 +147,63 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
+    },
+    {
+      "full_name": "Bartchlett, Joseph Dean",
+      "booking_number": "2026-00001705",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 10/18/1977; Age 49",
+      "charges": [
+        "Possession of Drugs (Felony 5)"
+      ],
+      "booking_datetime": "12/17/2026 12:45 PM",
+      "facility_housing": "Hancock County Justice Center",
+      "photo_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90KUGI?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-139607",
+      "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-19T02:13:28-06:00",
+      "fetched_at": "2026-12-19T02:13:28-06:00",
+      "subject_number": "14727",
+      "photo_date": "12/17/2026 3:51 PM",
+      "arresting_or_origin_agency": "Hancock County Sheriff's Office",
+      "total_bond": "$0.00",
+      "prisoner_type": "Inmate",
+      "classification": "*MAN",
+      "age_status": "49 as of 2026-12-19 (from DOB)",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "full_name": "Barton, Jeffery Brent Junior",
+      "booking_number": "2026-00001706",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 11/16/1975; Age 51",
+      "charges": [
+        "DUS- FRA,Non-Compliance (Misdemeanor 1)",
+        "DUS- FRA,Non-Compliance (Misdemeanor 1)",
+        "Selling, Purchasing, Distributing, Delivering, or Possession Dangerous Drugs (Felony 5; Released by Prosecutor)"
+      ],
+      "booking_datetime": "12/17/2026 1:15 PM",
+      "facility_housing": "Hancock County Justice Center",
+      "photo_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90KUHM?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-200819",
+      "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-19T02:13:31-06:00",
+      "fetched_at": "2026-12-19T02:13:31-06:00",
+      "subject_number": "28449",
+      "photo_date": "12/17/2026 5:46 PM",
+      "arresting_or_origin_agency": "Findlay Police Department",
+      "total_bond": "$750.00",
+      "prisoner_type": "Inmate",
+      "classification": "*MAN",
+      "age_status": "51 as of 2026-12-19 (from DOB)",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Bloom, Kayla Autumn",
@@ -176,7 +232,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "FANW",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Boyd, Edward Darnell",
@@ -214,7 +270,7 @@
       "classification": "*MAN",
       "age_status": "45 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Boysel, Donald Edwin Junior",
@@ -245,7 +301,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAV",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Brown, Vontrel Ramone",
@@ -273,7 +329,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Buchanan, Jasmyne Alexa",
@@ -300,7 +356,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*FAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Businger, Sara Lynn",
@@ -327,36 +383,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*FAN",
-      "last_seen": "2026-12-15"
-    },
-    {
-      "full_name": "Caldwell, Ruth Anne",
-      "booking_number": "2026-00001682",
-      "race": "White",
-      "sex": "Female",
-      "age_or_dob": "DOB 02/24/1992; Age 34",
-      "charges": [
-        "Courtesy Hold (Unspecified)",
-        "Endangering Children (Aggravated Assault) (Misdemeanor 1; Released by Prosecutor)",
-        "Complicity (Felony 5)"
-      ],
-      "booking_datetime": "12/13/2026 1:07 PM",
-      "facility_housing": "Hancock County Justice Center",
-      "photo_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90KT1H?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-824750",
-      "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-15T02:09:41-06:00",
-      "fetched_at": "2026-12-15T02:09:41-06:00",
-      "subject_number": "65307",
-      "photo_date": "12/13/2026 3:42 PM",
-      "arresting_or_origin_agency": "Findlay Police Department",
-      "total_bond": "$5,000.00",
-      "prisoner_type": "Inmate",
-      "classification": "*FAV",
-      "age_status": "34 as of 2026-12-15 (from DOB)",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Copeland, Matthew Izaiah",
@@ -385,7 +412,44 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
+    },
+    {
+      "full_name": "Copus, Lindsay Anne",
+      "booking_number": "2026-00001714",
+      "race": "White",
+      "sex": "Female",
+      "age_or_dob": "DOB 04/30/1986; Age 40",
+      "charges": [
+        "Violate Protection Order (Misdemeanor 1)"
+      ],
+      "booking_datetime": "12/18/2026 8:00 PM",
+      "facility_housing": "Hancock County Justice Center",
+      "photo_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90KUSP?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00001612",
+          "booking_datetime": "11/29/2026 1:50 AM",
+          "release_date": "11/30/2026 6:47 PM",
+          "charges": [
+            "Domestic Violence (Aggravated Assault) (Misdemeanor 1; Released by Prosecutor)",
+            "Burglary- Trespass in an Habitation when a Person is Present (Felony 4; Warrant to Discharge)"
+          ]
+        }
+      ],
+      "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-806038",
+      "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-19T02:13:50-06:00",
+      "fetched_at": "2026-12-19T02:13:50-06:00",
+      "subject_number": "59109",
+      "photo_date": "12/18/2026 9:37 PM",
+      "arresting_or_origin_agency": "Findlay Police Department",
+      "total_bond": "$0.00",
+      "prisoner_type": "Inmate",
+      "classification": "",
+      "age_status": "40 as of 2026-12-19 (from DOB)",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Coup, Jimmie Scott",
@@ -412,7 +476,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Cramer, Jonathon Lee",
@@ -439,7 +503,7 @@
       "classification": "*MAV",
       "age_status": "39 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Cunningham, Markez Anthony Senior",
@@ -448,7 +512,7 @@
       "sex": "Male",
       "age_or_dob": "DOB 07/23/1995; Age 31",
       "charges": [
-        "Embezzlement (Felony 5)"
+        "Theft-All Other Larceny (Felony 5)"
       ],
       "booking_datetime": "12/2/2026 11:00 PM",
       "facility_housing": "Hancock County Justice Center",
@@ -456,17 +520,17 @@
       "prior_bookings": [],
       "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-823609",
       "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:19:10-06:00",
-      "fetched_at": "2026-12-09T12:19:10-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-19T02:13:58-06:00",
+      "fetched_at": "2026-12-19T02:13:58-06:00",
       "subject_number": "64936",
       "photo_date": "12/3/2026 9:35 AM",
       "arresting_or_origin_agency": "Hancock County Sheriff's Office",
       "total_bond": "$0.00",
-      "age_status": "31 as of 2026-12-09 (from DOB)",
+      "age_status": "31 as of 2026-12-19 (from DOB)",
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Dadisman, John Tyler",
@@ -495,7 +559,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Dahms, Jeffrey Brian",
@@ -527,7 +591,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Davis, Shaun Michael",
@@ -556,7 +620,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAV",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Deal, Chelsea Leeann",
@@ -586,7 +650,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*FAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Dieterle, Shelby Ann",
@@ -605,17 +669,17 @@
       "prior_bookings": [],
       "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-795659",
       "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-11T02:13:57-06:00",
-      "fetched_at": "2026-12-11T02:13:57-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-10T02:09:30-06:00",
+      "fetched_at": "2026-12-10T02:09:30-06:00",
       "subject_number": "55584",
       "photo_date": "12/9/2026 9:30 PM",
       "arresting_or_origin_agency": "Hancock County Sheriff's Office",
       "total_bond": "$0.00",
-      "age_status": "35 as of 2026-12-11 (from DOB)",
+      "age_status": "35 as of 2026-12-10 (from DOB)",
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*FAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Dillingham, Darren Lee",
@@ -643,32 +707,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAV",
-      "last_seen": "2026-12-15"
-    },
-    {
-      "full_name": "DRAKE, ROBERT RYAN",
-      "booking_number": "2026-00001693",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 04/12/1979; Age 47",
-      "charges": [],
-      "booking_datetime": "12/15/2026 2:07 AM",
-      "facility_housing": "",
-      "photo_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/HCM0E058?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-182994",
-      "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-15T02:10:08-06:00",
-      "fetched_at": "2026-12-15T02:10:08-06:00",
-      "subject_number": "21618",
-      "photo_date": "1/22/2013 9:11 PM",
-      "arresting_or_origin_agency": "",
-      "total_bond": "",
-      "prisoner_type": "Inmate",
-      "classification": "",
-      "age_status": "47 as of 2026-12-15 (from DOB)",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Eady, Sierra Lynn",
@@ -697,7 +736,43 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*FAV",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
+    },
+    {
+      "full_name": "Ervin, Jason Lee",
+      "booking_number": "2026-00001704",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 06/07/1983; Age 43",
+      "charges": [
+        "NO O.L.-2 or more priors in last 3 years (Misdemeanor 1)"
+      ],
+      "booking_datetime": "12/17/2026 11:26 AM",
+      "facility_housing": "Hancock County Justice Center",
+      "photo_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90KUG0?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00001570",
+          "booking_datetime": "11/20/2026 6:00 AM",
+          "release_date": "11/27/2026 7:20 AM",
+          "charges": [
+            "Courtesy Hold (Unspecified; Released to Another Agency)"
+          ]
+        }
+      ],
+      "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-172144",
+      "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-19T02:14:18-06:00",
+      "fetched_at": "2026-12-19T02:14:18-06:00",
+      "subject_number": "31345",
+      "photo_date": "12/17/2026 3:15 PM",
+      "arresting_or_origin_agency": "Fostoria Police Department",
+      "total_bond": "$10,000.00",
+      "prisoner_type": "Inmate",
+      "classification": "*MAN",
+      "age_status": "43 as of 2026-12-19 (from DOB)",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Flores, Abel Lee",
@@ -724,35 +799,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "MANW",
-      "last_seen": "2026-12-15"
-    },
-    {
-      "full_name": "Foster, Kevin Shabazz",
-      "booking_number": "2026-00001615",
-      "race": "Black",
-      "sex": "Male",
-      "age_or_dob": "DOB 05/24/1990; Age 36",
-      "charges": [
-        "Courtesy Hold (Unspecified)",
-        "Trafficking in Drugs (Felony 5; Warrant to Discharge)"
-      ],
-      "booking_datetime": "11/30/2026 2:20 PM",
-      "facility_housing": "Hancock County Justice Center",
-      "photo_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90KPO1?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-824311",
-      "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:19:29-06:00",
-      "fetched_at": "2026-12-09T12:19:29-06:00",
-      "subject_number": "65186",
-      "photo_date": "11/30/2026 5:20 PM",
-      "arresting_or_origin_agency": "Hancock County Sheriff's Office",
-      "total_bond": "$0.00",
-      "age_status": "36 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
-      "prisoner_type": "Inmate",
-      "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Gallegos, Esther G",
@@ -780,7 +827,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*FAV",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Gerlach, Tre Alexander Leroy",
@@ -811,7 +858,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Gray, Joshua Robert",
@@ -828,17 +875,17 @@
       "prior_bookings": [],
       "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-138071",
       "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-11T02:14:20-06:00",
-      "fetched_at": "2026-12-11T02:14:20-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-10T02:09:53-06:00",
+      "fetched_at": "2026-12-10T02:09:53-06:00",
       "subject_number": "18393",
       "photo_date": "12/3/2026 5:06 AM",
       "arresting_or_origin_agency": "Hancock County Sheriff's Office",
       "total_bond": "$0.00",
-      "age_status": "44 as of 2026-12-11 (from DOB)",
+      "age_status": "44 as of 2026-12-10 (from DOB)",
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "MANW",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Grose, Timothy Glen",
@@ -866,61 +913,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAV",
-      "last_seen": "2026-12-15"
-    },
-    {
-      "full_name": "Guinn, Keith",
-      "booking_number": "2026-00001660",
-      "race": "Black",
-      "sex": "Male",
-      "age_or_dob": "DOB 12/24/1967; Age 58",
-      "charges": [
-        "Contempt Action Fail to Pay Support (Misdemeanor 1)"
-      ],
-      "booking_datetime": "12/9/2026 3:45 PM",
-      "facility_housing": "Hancock County Justice Center",
-      "photo_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90KS73?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-6270",
-      "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-11T02:14:25-06:00",
-      "fetched_at": "2026-12-11T02:14:25-06:00",
-      "subject_number": "24993",
-      "photo_date": "12/10/2026 5:14 AM",
-      "arresting_or_origin_agency": "Hancock County Sheriff's Office",
-      "total_bond": "$5,000.00",
-      "prisoner_type": "Inmate",
-      "classification": "*MAN",
-      "age_status": "58 as of 2026-12-11 (from DOB)",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-15"
-    },
-    {
-      "full_name": "Hagerman, Jamison Scott",
-      "booking_number": "2026-00001656",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 09/22/1972; Age 54",
-      "charges": [
-        "Domestic Violence (Simple Assault) (Felony 3)"
-      ],
-      "booking_datetime": "12/9/2026 7:45 AM",
-      "facility_housing": "Hancock County Justice Center",
-      "photo_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90KS3Q?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-145764",
-      "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-11T02:14:27-06:00",
-      "fetched_at": "2026-12-11T02:14:27-06:00",
-      "subject_number": "13079",
-      "photo_date": "12/9/2026 6:38 PM",
-      "arresting_or_origin_agency": "Findlay Police Department",
-      "total_bond": "$50,000.00",
-      "age_status": "54 as of 2026-12-11 (from DOB)",
-      "first_seen": "2026-12-09",
-      "prisoner_type": "Inmate",
-      "classification": "*MAV",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Hall, Tristian Dean",
@@ -950,35 +943,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAV",
-      "last_seen": "2026-12-15"
-    },
-    {
-      "full_name": "Hassan, Thomas Lee",
-      "booking_number": "2026-00001647",
-      "race": "Black",
-      "sex": "Male",
-      "age_or_dob": "DOB 07/16/2001; Age 25",
-      "charges": [
-        "Courtesy Hold (Unspecified)",
-        "Burglary- Trespass in an Habitation when a Person is Present (Felony 4)"
-      ],
-      "booking_datetime": "12/7/2026 9:50 AM",
-      "facility_housing": "Hancock County Justice Center",
-      "photo_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90KRIU?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-768939",
-      "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:11:25-06:00",
-      "fetched_at": "2026-12-09T12:11:25-06:00",
-      "subject_number": "47654",
-      "photo_date": "12/7/2026 3:19 PM",
-      "arresting_or_origin_agency": "",
-      "total_bond": "$0.00",
-      "age_status": "25 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
-      "prisoner_type": "Inmate",
-      "classification": "*MAV",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Hastings, Liam Shoncharles",
@@ -1007,7 +972,7 @@
       "classification": "*MAV",
       "age_status": "20 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Havemann, Tylor Dillon",
@@ -1036,7 +1001,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAV",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Highfill, Jeffery Arthur",
@@ -1065,7 +1030,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "MANW",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Hill-Hernandez, Stephanie Lea",
@@ -1092,7 +1057,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*FAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Hyde, Justin Matthew",
@@ -1123,7 +1088,7 @@
       "classification": "*MAV",
       "age_status": "35 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Jackson, Quincy Quinn Third",
@@ -1151,7 +1116,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAV",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "James, Chashauna Lynne",
@@ -1181,7 +1146,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*FAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Karg, Brianna Lynne",
@@ -1208,7 +1173,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*FAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Kelley, Jacob Allen",
@@ -1235,7 +1200,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAV",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Kinder, Randolph",
@@ -1244,25 +1209,26 @@
       "sex": "Male",
       "age_or_dob": "DOB 11/11/1968; Age 58",
       "charges": [
+        "Fail To Reinstate License Suspension (Misdemeanor 1)",
         "Trafficking in Drugs (Felony 3)"
       ],
       "booking_datetime": "12/14/2026 8:33 PM",
       "facility_housing": "Hancock County Justice Center",
-      "photo_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H9004RT?type=Full",
+      "photo_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90KTN4?type=Full",
       "prior_bookings": [],
       "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-53944",
       "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-15T02:11:01-06:00",
-      "fetched_at": "2026-12-15T02:11:01-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-19T02:14:58-06:00",
+      "fetched_at": "2026-12-19T02:14:58-06:00",
       "subject_number": "33506",
-      "photo_date": "11/24/2019 10:26 AM",
+      "photo_date": "12/15/2026 6:49 AM",
       "arresting_or_origin_agency": "Hancock County Sheriff's Office",
-      "total_bond": "$15,000.00",
+      "total_bond": "$15,250.00",
       "prisoner_type": "Inmate",
-      "classification": "",
-      "age_status": "58 as of 2026-12-15 (from DOB)",
+      "classification": "*MAN",
+      "age_status": "58 as of 2026-12-19 (from DOB)",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Knoedler, Courtney Kay",
@@ -1289,7 +1255,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*FAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Labaina-Gonzalez, Diosleixy",
@@ -1317,7 +1283,34 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
+    },
+    {
+      "full_name": "Lauck, Jase Logan",
+      "booking_number": "2026-00001696",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 03/07/2001; Age 25",
+      "charges": [
+        "Strangulation - Risk of Harm to Family Member (Felony 4)"
+      ],
+      "booking_datetime": "12/15/2026 2:40 PM",
+      "facility_housing": "Hancock County Justice Center",
+      "photo_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90KTZ4?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-257618",
+      "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-19T02:15:05-06:00",
+      "fetched_at": "2026-12-19T02:15:05-06:00",
+      "subject_number": "41492",
+      "photo_date": "12/15/2026 10:41 PM",
+      "arresting_or_origin_agency": "Hancock County Adult Probation",
+      "total_bond": "$0.00",
+      "prisoner_type": "Inmate",
+      "classification": "*MAV",
+      "age_status": "25 as of 2026-12-19 (from DOB)",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Leaf, Adam Michael",
@@ -1349,7 +1342,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAV",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Lewis, Davon Farrel",
@@ -1376,7 +1369,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAV",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Lively, Shane Richard Junior",
@@ -1403,7 +1396,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Lohmann, Michael Angel Senior",
@@ -1435,7 +1428,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Lorenzo, Heriberto  Junior",
@@ -1462,7 +1455,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Lough, Chad Michael",
@@ -1471,7 +1464,7 @@
       "sex": "Male",
       "age_or_dob": "DOB 02/07/1985; Age 41",
       "charges": [
-        "Contempt Action Fail to Pay Support (Misdemeanor 1)",
+        "Contempt Action Fail to Pay Support (Misdemeanor 1; Warrant to Discharge)",
         "Possession of Drugs (Felony 5)",
         "Failure to Appear; Penalty (Felony 4)"
       ],
@@ -1481,17 +1474,17 @@
       "prior_bookings": [],
       "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-256151",
       "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-15T02:11:21-06:00",
-      "fetched_at": "2026-12-15T02:11:21-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-19T02:15:20-06:00",
+      "fetched_at": "2026-12-19T02:15:20-06:00",
       "subject_number": "41217",
       "photo_date": "12/14/2026 6:36 PM",
       "arresting_or_origin_agency": "Hancock County Sheriff's Office",
-      "total_bond": "$11,500.00",
+      "total_bond": "$5,000.00",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "age_status": "41 as of 2026-12-15 (from DOB)",
+      "age_status": "41 as of 2026-12-19 (from DOB)",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Lutts, Brian Lee",
@@ -1519,7 +1512,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Martinez, Felipe",
@@ -1548,7 +1541,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "May, Vincent Andrew",
@@ -1576,7 +1569,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "MANH",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Mccall, Bruce Thomas Junior",
@@ -1603,7 +1596,7 @@
       "classification": "*MAN",
       "age_status": "28 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "McClellan, Tory Denise",
@@ -1630,7 +1623,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "FANW",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Meihls, Jason Anthony",
@@ -1658,34 +1651,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "MANW",
-      "last_seen": "2026-12-15"
-    },
-    {
-      "full_name": "Mendez, Salvador Sierra",
-      "booking_number": "2026-00001676",
-      "race": "Hispanic",
-      "sex": "Male",
-      "age_or_dob": "DOB 10/07/1987; Age 39",
-      "charges": [
-        "Domestic Violence (Simple Assault) (Misdemeanor 1)"
-      ],
-      "booking_datetime": "12/12/2026 2:33 AM",
-      "facility_housing": "Hancock County Justice Center",
-      "photo_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90KSTS?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-58489",
-      "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-14T02:17:29-06:00",
-      "fetched_at": "2026-12-14T02:17:29-06:00",
-      "subject_number": "25839",
-      "photo_date": "12/12/2026 10:19 AM",
-      "arresting_or_origin_agency": "Hancock County Sheriff's Office",
-      "total_bond": "$1,500.00",
-      "prisoner_type": "Inmate",
-      "classification": "*MAV",
-      "age_status": "39 as of 2026-12-14 (from DOB)",
-      "first_seen": "2026-12-12",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Mielke, William Adam Junior",
@@ -1712,7 +1678,7 @@
       "classification": "*MAN",
       "age_status": "46 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Miller, Cassie Marie",
@@ -1740,7 +1706,7 @@
       "classification": "*FAN",
       "age_status": "41 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Miller, Michael Lee",
@@ -1767,7 +1733,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Minjarez, Hector",
@@ -1795,7 +1761,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAV",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Minnick, Robert Allen",
@@ -1822,7 +1788,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "MANH",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Nagy, Mitchell Clay",
@@ -1853,7 +1819,34 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
+    },
+    {
+      "full_name": "Neu, Cory Andrew",
+      "booking_number": "2026-00001713",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 06/03/1986; Age 40",
+      "charges": [
+        "Disorderly Conduct-Intoxicated,Risk Of Harm (Minor Misdemeanor)"
+      ],
+      "booking_datetime": "12/18/2026 6:43 PM",
+      "facility_housing": "Hancock County Justice Center",
+      "photo_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90KADX?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-93637",
+      "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-19T02:15:53-06:00",
+      "fetched_at": "2026-12-19T02:15:53-06:00",
+      "subject_number": "33897",
+      "photo_date": "10/4/2026 6:39 PM",
+      "arresting_or_origin_agency": "Findlay Police Department",
+      "total_bond": "$0.00",
+      "prisoner_type": "Inmate",
+      "classification": "",
+      "age_status": "40 as of 2026-12-19 (from DOB)",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Nowak, Crystal Lynn",
@@ -1889,7 +1882,7 @@
       "classification": "*FAN",
       "age_status": "42 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Omernik, Hayden Blaze",
@@ -1916,7 +1909,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Owens, Anna Rose",
@@ -1945,36 +1938,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*FAN",
-      "last_seen": "2026-12-15"
-    },
-    {
-      "full_name": "Patterson, Marshall Cody",
-      "booking_number": "2026-00001476",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 07/29/1997; Age 29",
-      "charges": [
-        "OVI (Misdemeanor 1; Warrant to Discharge)",
-        "Petty Theft (Misdemeanor 1)",
-        "Agg Vehicular Assault (Felony 3; Warrant to Discharge)"
-      ],
-      "booking_datetime": "10/31/2026 4:22 AM",
-      "facility_housing": "Hancock County Justice Center",
-      "photo_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90KHOX?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-102464",
-      "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:20:51-06:00",
-      "fetched_at": "2026-12-09T12:20:51-06:00",
-      "subject_number": "31749",
-      "photo_date": "10/31/2026 2:54 PM",
-      "arresting_or_origin_agency": "Hancock County Sheriff's Office",
-      "total_bond": "$0.00",
-      "age_status": "29 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
-      "prisoner_type": "Inmate",
-      "classification": "*MAV",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Peace, Vanessa Marie",
@@ -2008,7 +1972,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*FAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Peak, Jon Joseph",
@@ -2035,7 +1999,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Phasavat, Aenoy",
@@ -2062,7 +2026,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAV",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Phelps, Douglas Westley",
@@ -2089,63 +2053,7 @@
       "classification": "MANH",
       "age_status": "59 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    {
-      "full_name": "Ramirez, James Michael Junior",
-      "booking_number": "2026-00001186",
-      "race": "Hispanic",
-      "sex": "Male",
-      "age_or_dob": "DOB 02/24/1993; Age 33",
-      "charges": [
-        "Criminal Damaging-Harm Person (Misdemeanor 2; Bond/Bail Posted)",
-        "Burglary- Trespass in an Habitation when a Person is Present (Felony 4)",
-        "Theft - All other Larceny (Misdemeanor 1; Time Served)"
-      ],
-      "booking_datetime": "9/4/2026 3:30 AM",
-      "facility_housing": "Hancock County Justice Center",
-      "photo_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90K2HF?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-91600",
-      "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:21:01-06:00",
-      "fetched_at": "2026-12-09T12:21:01-06:00",
-      "subject_number": "28712",
-      "photo_date": "9/4/2026 7:55 PM",
-      "arresting_or_origin_agency": "Findlay Police Department",
-      "total_bond": "$0.00",
-      "age_status": "33 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
-      "prisoner_type": "Inmate",
-      "classification": "*MAV",
-      "last_seen": "2026-12-15"
-    },
-    {
-      "full_name": "Redd, Rhonda Michelle",
-      "booking_number": "2026-00001616",
-      "race": "White",
-      "sex": "Female",
-      "age_or_dob": "DOB 06/30/1976; Age 50",
-      "charges": [
-        "Aggravated Assault (Felony 4)"
-      ],
-      "booking_datetime": "11/30/2026 3:15 PM",
-      "facility_housing": "Hancock County Justice Center",
-      "photo_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90KPP1?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-822709",
-      "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-15T02:12:21-06:00",
-      "fetched_at": "2026-12-15T02:12:21-06:00",
-      "subject_number": "64599",
-      "photo_date": "11/30/2026 7:02 PM",
-      "arresting_or_origin_agency": "Hancock County Sheriff's Office",
-      "total_bond": "$0.00",
-      "age_status": "50 as of 2026-12-15 (from DOB)",
-      "first_seen": "2026-12-09",
-      "prisoner_type": "Inmate",
-      "classification": "*FAV",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Reed, Ryan James",
@@ -2172,17 +2080,17 @@
       ],
       "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-90198",
       "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-11T02:16:12-06:00",
-      "fetched_at": "2026-12-11T02:16:12-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-10T02:11:35-06:00",
+      "fetched_at": "2026-12-10T02:11:35-06:00",
       "subject_number": "17582",
       "photo_date": "11/4/2026 6:29 PM",
       "arresting_or_origin_agency": "Findlay Police Department",
       "total_bond": "$15,000.00",
-      "age_status": "45 as of 2026-12-11 (from DOB)",
+      "age_status": "45 as of 2026-12-10 (from DOB)",
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "MANW",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Rhoden, Howard Everton",
@@ -2211,35 +2119,70 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAV",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
-      "full_name": "Richard, Dawson",
-      "booking_number": "2026-00001347",
-      "race": "Black",
-      "sex": "Male",
-      "age_or_dob": "DOB 11/01/2000; Age 26",
+      "full_name": "Roberts, Kyrie Lynn",
+      "booking_number": "2026-00001703",
+      "race": "White",
+      "sex": "Female",
+      "age_or_dob": "DOB 03/12/1999; Age 27",
       "charges": [
-        "Courtesy Hold (Unspecified)",
-        "Domestic Violence (Simple Assault) (Misdemeanor 4)"
+        "Domestic Violence (Aggravated Assault) (Felony 4)"
       ],
-      "booking_datetime": "10/4/2026 6:21 PM",
+      "booking_datetime": "12/16/2026 11:20 AM",
       "facility_housing": "Hancock County Justice Center",
-      "photo_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90KAEV?type=Full",
+      "photo_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90KU7G?type=Full",
       "prior_bookings": [],
-      "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-798722",
+      "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-257613",
       "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:21:11-06:00",
-      "fetched_at": "2026-12-09T12:21:11-06:00",
-      "subject_number": "56640",
-      "photo_date": "10/4/2026 10:23 PM",
+      "source_last_updated": "not stated on page; fetched 2026-12-19T02:16:18-06:00",
+      "fetched_at": "2026-12-19T02:16:18-06:00",
+      "subject_number": "41487",
+      "photo_date": "12/16/2026 5:36 PM",
+      "arresting_or_origin_agency": "Hancock County Sheriff's Office",
+      "total_bond": "$0.00",
+      "prisoner_type": "Inmate",
+      "classification": "*FAV",
+      "age_status": "27 as of 2026-12-19 (from DOB)",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "full_name": "Rose, Zane Crai",
+      "booking_number": "2026-00001702",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 03/20/1986; Age 40",
+      "charges": [
+        "Strangulation - Risk of Harm to Family Memb & Prior or Pregnant (Felony 3)"
+      ],
+      "booking_datetime": "12/16/2026 10:13 AM",
+      "facility_housing": "Hancock County Justice Center",
+      "photo_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90KU56?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00001610",
+          "booking_datetime": "11/28/2026 2:07 PM",
+          "release_date": "12/8/2026 3:12 PM",
+          "charges": [
+            "Strangulation - Create substantial Risk of Serious Harm (Felony 3; Warrant to Discharge)"
+          ]
+        }
+      ],
+      "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-156462",
+      "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-19T02:16:20-06:00",
+      "fetched_at": "2026-12-19T02:16:20-06:00",
+      "subject_number": "31652",
+      "photo_date": "12/16/2026 1:39 PM",
       "arresting_or_origin_agency": "Findlay Police Department",
-      "total_bond": "$750.00",
-      "age_status": "26 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
+      "total_bond": "$50,000.00",
       "prisoner_type": "Inmate",
       "classification": "*MAV",
-      "last_seen": "2026-12-15"
+      "age_status": "40 as of 2026-12-19 (from DOB)",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Roton, James Edward Junior",
@@ -2266,7 +2209,37 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAV",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
+    },
+    {
+      "full_name": "Rowe, Eric Eugene",
+      "booking_number": "2026-00001712",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 02/24/1981; Age 45",
+      "charges": [
+        "Petty Theft (Misdemeanor 1)",
+        "Drug Paraphernalia (Misdemeanor 4)",
+        "Possession of Drugs (Misdemeanor 1)",
+        "Petty Theft (Misdemeanor 1)"
+      ],
+      "booking_datetime": "12/18/2026 3:51 PM",
+      "facility_housing": "Hancock County Justice Center",
+      "photo_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90KURW?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-824996",
+      "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-19T02:16:25-06:00",
+      "fetched_at": "2026-12-19T02:16:25-06:00",
+      "subject_number": "65385",
+      "photo_date": "12/18/2026 7:05 PM",
+      "arresting_or_origin_agency": "Hancock County Sheriff's Office",
+      "total_bond": "$4,000.00",
+      "prisoner_type": "Inmate",
+      "classification": "*MAN",
+      "age_status": "45 as of 2026-12-19 (from DOB)",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Smith, Chelsea Marie",
@@ -2303,7 +2276,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*FAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Smith, Thomas Lee",
@@ -2331,7 +2304,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAV",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Snyder, Cory Nicholas",
@@ -2363,7 +2336,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Stacklin, Mark Allen",
@@ -2390,7 +2363,7 @@
       "classification": "*MAN",
       "age_status": "61 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Starks, Devon Kayvon",
@@ -2417,7 +2390,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAV",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Stechschulte, Noah Lee Blackburn",
@@ -2444,7 +2417,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAV",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Stemen, Anthony Michael",
@@ -2474,35 +2447,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAV",
-      "last_seen": "2026-12-15"
-    },
-    {
-      "full_name": "Stephenson, Shade Austin",
-      "booking_number": "2026-00001524",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 01/22/1993; Age 33",
-      "charges": [
-        "Courtesy Hold (Unspecified)",
-        "Theft-All Other Larceny (Felony 5)"
-      ],
-      "booking_datetime": "11/10/2026 10:15 AM",
-      "facility_housing": "Hancock County Justice Center",
-      "photo_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90KKCF?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-813224",
-      "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:21:36-06:00",
-      "fetched_at": "2026-12-09T12:21:36-06:00",
-      "subject_number": "61533",
-      "photo_date": "11/10/2026 3:03 PM",
-      "arresting_or_origin_agency": "Hancock County Sheriff's Office",
-      "total_bond": "$20,000.00",
-      "age_status": "33 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
-      "prisoner_type": "Inmate",
-      "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Tate, Ber'nae Cassandra",
@@ -2533,7 +2478,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*FAV",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Thompson, Joshua David",
@@ -2561,7 +2506,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Walker, Kenneth Dwayne",
@@ -2588,7 +2533,7 @@
       "classification": "*MAN",
       "age_status": "64 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Walker, Monty Alan",
@@ -2615,7 +2560,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Waller, Claude Richard",
@@ -2642,7 +2587,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Werling, Timothy James",
@@ -2671,7 +2616,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Wervey, Anthony Richard",
@@ -2699,7 +2644,35 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
+    },
+    {
+      "full_name": "Wise, Kimberly Mechealla",
+      "booking_number": "2026-00001695",
+      "race": "White",
+      "sex": "Female",
+      "age_or_dob": "DOB 02/21/1990; Age 36",
+      "charges": [
+        "Possession of Drugs (Felony 5)",
+        "Trafficking in Drugs (Felony 4)"
+      ],
+      "booking_datetime": "12/15/2026 12:50 PM",
+      "facility_housing": "Hancock County Justice Center",
+      "photo_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90KTW5?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-171689",
+      "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-19T02:17:03-06:00",
+      "fetched_at": "2026-12-19T02:17:03-06:00",
+      "subject_number": "25768",
+      "photo_date": "12/15/2026 5:52 PM",
+      "arresting_or_origin_agency": "Findlay Police Department",
+      "total_bond": "$0.00",
+      "prisoner_type": "Inmate",
+      "classification": "*FAN",
+      "age_status": "36 as of 2026-12-19 (from DOB)",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Wittenmyer, Robert Jason",
@@ -2726,7 +2699,35 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
+    },
+    {
+      "full_name": "Wyley, Keyanna Rayshanda",
+      "booking_number": "2026-00001711",
+      "race": "Black",
+      "sex": "Female",
+      "age_or_dob": "DOB 01/24/1990; Age 36",
+      "charges": [
+        "OVI (under influence of alcohol, drug or both) (Misdemeanor 1)",
+        "OVI (under influence of alcohol, drug or both) (Misdemeanor 1)"
+      ],
+      "booking_datetime": "12/18/2026 3:50 PM",
+      "facility_housing": "Hancock County Justice Center",
+      "photo_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90KUR6?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-134145",
+      "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-19T02:17:08-06:00",
+      "fetched_at": "2026-12-19T02:17:08-06:00",
+      "subject_number": "33433",
+      "photo_date": "12/18/2026 5:43 PM",
+      "arresting_or_origin_agency": "Hancock County Sheriff's Office",
+      "total_bond": "$250.00",
+      "prisoner_type": "Inmate",
+      "classification": "*FAN",
+      "age_status": "36 as of 2026-12-19 (from DOB)",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
     },
     {
       "full_name": "Wyse, Darin Jay Junior",
@@ -2758,7 +2759,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*MAN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     }
   ]
 }

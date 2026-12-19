@@ -7,27 +7,28 @@
     "queries_made": 200,
     "robots_note": "robots.txt 200 at https://www.dallascounty.org/robots.txt; path allowed for *",
     "photo_url_sample_checks": {
-      "https://www.dallascounty.org/jaillookup/api/image/c600ec95-019b-c3ab-a40c-86568c4abee9": "ok image/jpeg 642031 bytes"
+      "https://www.dallascounty.org/jaillookup/api/image/1901e3b4-d8e0-13f0-7442-5d41f0499e85": "ok image/jpeg 824780 bytes",
+      "https://www.dallascounty.org/jaillookup/api/image/fc000b9b-e353-43f7-2776-7002114dbb93": "ok image/jpeg 32318 bytes"
     },
     "stop_reason": "",
     "note": "Pointer copy: the records collected in the newest run (no photo copies). The full accumulated set is in master_shards.",
-    "run_date": "2026-12-15",
+    "run_date": "2026-12-19",
     "record_count": 1,
     "dropped_missing_photo_or_race": 0,
     "minor_filter": {
-      "input": 1,
+      "input": 2,
       "kept": 1,
-      "dropped_minor_as_of_run_date": 0,
+      "dropped_minor_as_of_run_date": 1,
       "dropped_marked_juvenile_or_expunged": 0,
       "kept_no_age_or_dob": 0,
       "kept_only_because_of_as_of_rule": 0
     },
     "dropped_placeholder_photo": 0,
-    "generated_at": "2026-12-15T02:22:35-06:00",
+    "generated_at": "2026-12-19T02:26:45-06:00",
     "dropped_photo_not_loading": 0,
-    "all_photos_verified_at": "2026-12-15T02:43:05-06:00",
+    "all_photos_verified_at": "2026-12-19T06:24:42-06:00",
     "records_in_this_run": 1,
-    "master_record_count": 153,
+    "master_record_count": 154,
     "master_shards": [
       "data/records/dallas_county_tx/dallas_county_tx_0001.json"
     ],
@@ -37,59 +38,27 @@
   },
   "records": [
     {
-      "full_name": "BELL, JEREMY",
-      "booking_number": "26057208",
+      "full_name": "JOHNSON, ANTHONY",
+      "booking_number": "26058157",
       "race": "Black",
       "sex": "Male",
-      "age_or_dob": "DOB 1984-09-13",
-      "charges": [
-        "ASSAULT FAMILY/HOUSEHOLD MEMBER PREV CONV IAT",
-        "SEX ABUSE OF CHILD CONTINUOUS: VICTIM UNDER 14"
-      ],
-      "booking_datetime": "2026-12-12",
-      "facility_housing": "Gill-Hernandez / G-01",
-      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/c600ec95-019b-c3ab-a40c-86568c4abee9",
+      "age_or_dob": "DOB 1987-12-08",
+      "charges": [],
+      "booking_datetime": "2026-12-19",
+      "facility_housing": "",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/fc000b9b-e353-43f7-2776-7002114dbb93",
       "prior_bookings": [],
-      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26057208",
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26058157",
       "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
-      "source_last_updated": "bond valid as of 2026-12-15T08:22:31Z (UTC, as stated); fetched 2026-12-15T02:22:31-06:00",
-      "fetched_at": "2026-12-15T02:22:31-06:00",
+      "source_last_updated": "bond valid as of 2026-12-19T08:26:37Z (UTC, as stated); fetched 2026-12-19T02:26:37-06:00",
+      "fetched_at": "2026-12-19T02:26:37-06:00",
       "ethnicity": "Non Hispanic",
-      "charge_details": [
-        {
-          "chargeNumber": "F2662276",
-          "charge": "ASSAULT FAMILY/HOUSEHOLD MEMBER PREV CONV IAT",
-          "type": "",
-          "court": "?(court)",
-          "warrantNumber": "F2662276",
-          "bondAmount": 0.0,
-          "bondHeld": "",
-          "bondForfeiture": "False",
-          "magistrate": "",
-          "dateAwareOf": null,
-          "magistratedDate": null,
-          "bondSettingDate": ""
-        },
-        {
-          "chargeNumber": "F2677340",
-          "charge": "SEX ABUSE OF CHILD CONTINUOUS: VICTIM UNDER 14",
-          "type": "",
-          "court": "?(court)",
-          "warrantNumber": "F2677340",
-          "bondAmount": 100000.0,
-          "bondHeld": "",
-          "bondForfeiture": "False",
-          "magistrate": "",
-          "dateAwareOf": null,
-          "magistratedDate": null,
-          "bondSettingDate": ""
-        }
-      ],
+      "charge_details": [],
       "holds": [],
-      "total_bond_amount": 100000.0,
-      "age_status": "42 as of 2026-12-15 (from DOB)",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
+      "total_bond_amount": 0,
+      "age_status": "39 as of 2026-12-19 (from DOB)",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "meta": {
     "jurisdiction": "dallas_county_tx",
     "shard": 1,
-    "record_count": 153,
-    "updated_at": "2026-12-15T02:43:05-06:00"
+    "record_count": 154,
+    "updated_at": "2026-12-19T06:24:43-06:00"
   },
   "records": [
     {
@@ -9932,6 +9932,28 @@
       "total_bond_amount": 100000.0,
       "age_status": "42 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-15"
+    },
+    {
+      "full_name": "JOHNSON, ANTHONY",
+      "booking_number": "26058157",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1987-12-08",
+      "charges": [],
+      "booking_datetime": "2026-12-19",
+      "facility_housing": "",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/fc000b9b-e353-43f7-2776-7002114dbb93",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26058157",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-19T08:26:37Z (UTC, as stated); fetched 2026-12-19T02:26:37-06:00",
+      "fetched_at": "2026-12-19T02:26:37-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [],
+      "holds": [],
+      "total_bond_amount": 0,
+      "age_status": "39 as of 2026-12-19 (from DOB)",
+      "first_seen": "2026-12-19"
     }
   ]
 }
