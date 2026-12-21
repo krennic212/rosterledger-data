@@ -2,8 +2,8 @@
   "meta": {
     "jurisdiction": "allen_county_oh",
     "shard": 1,
-    "record_count": 244,
-    "updated_at": "2026-12-20T05:54:31-06:00"
+    "record_count": 245,
+    "updated_at": "2026-12-21T06:21:15-06:00"
   },
   "records": [
     {
@@ -7002,6 +7002,41 @@
       "classification": "",
       "age_status": "47 as of 2026-12-20 (from DOB)",
       "first_seen": "2026-12-20"
+    },
+    {
+      "full_name": "Harvey, David Eugene",
+      "booking_number": "2026-00003273",
+      "race": "W - White",
+      "sex": "M - Male",
+      "age_or_dob": "DOB 12/04/1971; Age 55",
+      "charges": [
+        "Possession of Schedule I or II >or= Bulk < 5 x Bulk (Felony; Hold for court/No bond)"
+      ],
+      "booking_datetime": "12/21/2026 1:05 AM",
+      "facility_housing": "",
+      "photo_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90B6KL?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00003052",
+          "booking_datetime": "11/23/2026 7:20 PM",
+          "release_date": "11/24/2026 3:23 PM",
+          "charges": [
+            "HAVING WEAPONS WHILE UNDER DISABILITY (Felony; No File)"
+          ]
+        }
+      ],
+      "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-77204",
+      "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-21T02:13:29-06:00",
+      "fetched_at": "2026-12-21T02:13:29-06:00",
+      "subject_number": "40493",
+      "photo_date": "11/23/2026 8:22 PM",
+      "arresting_or_origin_agency": "",
+      "total_bond": "$0.00",
+      "prisoner_type": "",
+      "classification": "",
+      "age_status": "55 as of 2026-12-21 (from DOB)",
+      "first_seen": "2026-12-21"
     }
   ]
 }

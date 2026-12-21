@@ -2,8 +2,8 @@
   "meta": {
     "jurisdiction": "dallas_county_tx",
     "shard": 1,
-    "record_count": 160,
-    "updated_at": "2026-12-20T05:54:31-06:00"
+    "record_count": 164,
+    "updated_at": "2026-12-21T06:21:15-06:00"
   },
   "records": [
     {
@@ -10363,6 +10363,195 @@
       "total_bond_amount": 700000.0,
       "age_status": "38 as of 2026-12-20 (from DOB)",
       "first_seen": "2026-12-20"
+    },
+    {
+      "full_name": "MENDOZANAVICHOC, MANUEL",
+      "booking_number": "26058232",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 2000-11-25",
+      "charges": [
+        "DRIVING WHILE INTOXICATED"
+      ],
+      "booking_datetime": "2026-12-19",
+      "facility_housing": "West Tower / 02P 13",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/450125b5-87b2-f005-0fe9-d7a95f4e9370",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26058232",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-21T08:24:02Z (UTC, as stated); fetched 2026-12-21T02:24:02-06:00",
+      "fetched_at": "2026-12-21T02:24:02-06:00",
+      "ethnicity": "Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "M2636006",
+          "charge": "DRIVING WHILE INTOXICATED",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "M2636006",
+          "bondAmount": 1500.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [
+        {
+          "charge": "ILLEGAL ALIEN",
+          "holdForAgency": "IMMIGRATION",
+          "warrantNumber": "404669605",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 1500.0,
+      "age_status": "26 as of 2026-12-21 (from DOB)",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "full_name": "SANDERS, JIMMY",
+      "booking_number": "26058280",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1983-07-06",
+      "charges": [
+        "TAMPER W/ IDENTIFICATION NUMBERS PERSONAL PROPERTY",
+        "UNL POSS FIREARM FAM/HOUSE/COURT ORDER/GANG"
+      ],
+      "booking_datetime": "2026-12-20",
+      "facility_housing": "Kays Tower / KT 02-E",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/c600ec95-019b-6eac-0842-807cba4297fb",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26058280",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-21T08:24:06Z (UTC, as stated); fetched 2026-12-21T02:24:06-06:00",
+      "fetched_at": "2026-12-21T02:24:06-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "M2663284",
+          "charge": "TAMPER W/ IDENTIFICATION NUMBERS PERSONAL PROPERTY",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "M2663284",
+          "bondAmount": 500.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "M2663283",
+          "charge": "UNL POSS FIREARM FAM/HOUSE/COURT ORDER/GANG",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "M2663283",
+          "bondAmount": 750.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [],
+      "total_bond_amount": 1250.0,
+      "age_status": "43 as of 2026-12-21 (from DOB)",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "full_name": "ROSS, ARSHAWNTO",
+      "booking_number": "26057891",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1972-09-22",
+      "charges": [],
+      "booking_datetime": "2026-12-17",
+      "facility_housing": "North Tower / 2E01",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/c600ec95-019b-5e57-ae5b-5e6c164b81df",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26057891",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-21T08:24:10Z (UTC, as stated); fetched 2026-12-21T02:24:10-06:00",
+      "fetched_at": "2026-12-21T02:24:10-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [],
+      "holds": [
+        {
+          "charge": "PAROLE VIOLATION",
+          "holdForAgency": "TDC  PARDONS & PAROLE",
+          "warrantNumber": "06075885",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 0.0,
+      "age_status": "54 as of 2026-12-21 (from DOB)",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "full_name": "RUSSELL, ARSOL",
+      "booking_number": "26057668",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1995-09-27",
+      "charges": [
+        "EVADING ARREST DETENTION",
+        "RESIST ARREST SEARCH OR TRANSPORT"
+      ],
+      "booking_datetime": "2026-12-16",
+      "facility_housing": "Kays Tower / KT 01-I",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/2100b2a2-4ffa-197e-a48b-733f61498b8b",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26057668",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-21T08:24:14Z (UTC, as stated); fetched 2026-12-21T02:24:14-06:00",
+      "fetched_at": "2026-12-21T02:24:14-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "M2663141",
+          "charge": "EVADING ARREST DETENTION",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "M2663141",
+          "bondAmount": 500.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "M2663142",
+          "charge": "RESIST ARREST SEARCH OR TRANSPORT",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "M2663142",
+          "bondAmount": 500.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [],
+      "total_bond_amount": 1000.0,
+      "age_status": "31 as of 2026-12-21 (from DOB)",
+      "first_seen": "2026-12-21"
     }
   ]
 }

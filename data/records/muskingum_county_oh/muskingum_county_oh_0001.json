@@ -2,8 +2,8 @@
   "meta": {
     "jurisdiction": "muskingum_county_oh",
     "shard": 1,
-    "record_count": 227,
-    "updated_at": "2026-12-20T05:54:31-06:00"
+    "record_count": 229,
+    "updated_at": "2026-12-21T06:21:15-06:00"
   },
   "records": [
     {
@@ -7616,15 +7616,15 @@
       ],
       "record_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Detail/-147934",
       "source_agency": "Muskingum County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-19T02:14:15-06:00",
-      "fetched_at": "2026-12-19T02:14:15-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-21T02:11:44-06:00",
+      "fetched_at": "2026-12-21T02:11:44-06:00",
       "subject_number": "78368",
       "photo_date": "12/17/2026 9:03 PM",
       "arresting_or_origin_agency": "Muskingum County Sheriff's Office",
-      "total_bond": "$0.00",
+      "total_bond": "$150,000.00",
       "prisoner_type": "Felony",
       "classification": "",
-      "age_status": "21 as of 2026-12-19 (from DOB)",
+      "age_status": "21 as of 2026-12-21 (from DOB)",
       "first_seen": "2026-12-19"
     },
     {
@@ -8059,6 +8059,69 @@
       "classification": "",
       "age_status": "25 as of 2026-12-20 (from DOB)",
       "first_seen": "2026-12-20"
+    },
+    {
+      "full_name": "CHRISTIE, MICHAEL JASON Junior",
+      "booking_number": "2026-00001938",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 08/02/2007; Age 19",
+      "charges": [
+        "Illegal Use of a Minor in Nudity Oriented Material or Performance - possess,view material or performance",
+        "Illegal Use of a Minor in Nudity Oriented Material or Performance - photograph or transfer"
+      ],
+      "booking_datetime": "12/21/2026 1:32 AM",
+      "facility_housing": "Muskingum County Jail",
+      "photo_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Photo/1FU0MG8T?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Detail/-148013",
+      "source_agency": "Muskingum County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-21T02:12:09-06:00",
+      "fetched_at": "2026-12-21T02:12:09-06:00",
+      "subject_number": "78412",
+      "photo_date": "12/21/2026 2:21 AM",
+      "arresting_or_origin_agency": "Muskingum County Sheriff's Office",
+      "total_bond": "$0.00",
+      "prisoner_type": "Felony",
+      "classification": "",
+      "age_status": "19 as of 2026-12-21 (from DOB)",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "full_name": "HILL, CORY ALLEN",
+      "booking_number": "2026-00001937",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 01/18/1995; Age 31",
+      "charges": [
+        "Driving Under Suspension - All Other Suspensions"
+      ],
+      "booking_datetime": "12/20/2026 6:24 PM",
+      "facility_housing": "Muskingum County Jail",
+      "photo_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Photo/1FU0MG58?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2024-00001543",
+          "booking_datetime": "9/5/2024 2:40 PM",
+          "release_date": "1/9/2025 7:56 AM",
+          "charges": [
+            "Strangulation - Cause Serious Physical Harm to Another by Strangulation or Suffocation (Sentenced)",
+            "Domestic Violence (Sentenced)"
+          ]
+        }
+      ],
+      "record_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Detail/-17947",
+      "source_agency": "Muskingum County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-21T02:13:39-06:00",
+      "fetched_at": "2026-12-21T02:13:39-06:00",
+      "subject_number": "12696",
+      "photo_date": "12/20/2026 7:46 PM",
+      "arresting_or_origin_agency": "Muskingum County Sheriff's Office",
+      "total_bond": "$5,000.00",
+      "prisoner_type": "Misdemeanor",
+      "classification": "",
+      "age_status": "31 as of 2026-12-21 (from DOB)",
+      "first_seen": "2026-12-21"
     }
   ]
 }
