@@ -5,35 +5,35 @@
     "source_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000?InCustody=True",
     "method": "full public in-custody roster + official detail pages (plain HTTP)",
     "robots_note": "no robots.txt (404) at https://inmatesearch.corp1840.ohiomuskingumsheriff.org; path allowed for *",
-    "roster_people_listed": 185,
+    "roster_people_listed": 186,
     "photo_url_sample_checks": {
-      "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Photo/1FU0ME2W?type=Full": "ok image/jpeg 28645 bytes",
       "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Photo/1FU0LWQ6?type=Full": "ok image/jpeg 37178 bytes",
-      "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Photo/1FU0LWVM?type=Full": "ok image/jpeg 30531 bytes"
+      "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Photo/1FU0LWVM?type=Full": "ok image/jpeg 30531 bytes",
+      "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Photo/1FU0M5N5?type=Full": "ok image/jpeg 38294 bytes"
     },
     "stop_reason": "",
-    "run_date": "2026-12-23",
-    "record_count": 184,
-    "dropped_missing_photo_or_race": 1,
+    "run_date": "2026-12-24",
+    "record_count": 186,
+    "dropped_missing_photo_or_race": 0,
     "minor_filter": {
-      "input": 184,
-      "kept": 184,
+      "input": 186,
+      "kept": 186,
       "dropped_minor_as_of_run_date": 0,
       "dropped_marked_juvenile_or_expunged": 0,
       "kept_no_age_or_dob": 0,
       "kept_only_because_of_as_of_rule": 0
     },
     "dropped_placeholder_photo": 0,
-    "generated_at": "2026-12-23T02:22:35-06:00",
-    "records_in_this_run": 184,
-    "master_record_count": 241,
+    "generated_at": "2026-12-24T02:16:10-06:00",
+    "records_in_this_run": 186,
+    "master_record_count": 248,
     "master_shards": [
       "data/records/muskingum_county_oh/muskingum_county_oh_0001.json"
     ],
     "note": "Pointer copy: the records collected in the newest run (no photo copies). The full accumulated set is in master_shards.",
     "part": 1,
     "parts": 1,
-    "part_record_count": 184
+    "part_record_count": 186
   },
   "records": [
     {
@@ -97,7 +97,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "AGIN, ROY KENNETH",
@@ -137,7 +137,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "ALLENDER, JOHN EDWARD",
@@ -176,7 +176,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "ANDREWS, D'MITRI MICHAEL",
@@ -222,7 +222,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "ANDREWS, RYAN Z",
@@ -256,7 +256,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "ANKROM, HOPE CHRISTINE",
@@ -298,7 +298,7 @@
       "classification": "",
       "age_status": "64 as of 2026-12-22 (from DOB)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "ARMSTRONG, DETRIUS W",
@@ -336,7 +336,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "ATHEY, STEPHANIE NICOLE",
@@ -388,7 +388,7 @@
       "classification": "",
       "age_status": "35 as of 2026-12-22 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BAKER, JERRY KEITH Third",
@@ -416,7 +416,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BARNHART, JOHN ELBERT",
@@ -455,7 +455,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Misdemeanor",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BEACH, REX VERNETT Third",
@@ -485,7 +485,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BEATTY, ALDEN ANDREW",
@@ -516,7 +516,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Misdemeanor",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BEISSER, TREVOR JAMES",
@@ -543,7 +543,7 @@
       "classification": "",
       "age_status": "25 as of 2026-12-19 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BELCHER, DALLAS WAYNE",
@@ -579,7 +579,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Misdemeanor",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BESSER, ALEXANDRIA JANE",
@@ -616,7 +616,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BICE, DALLAS LACY",
@@ -671,7 +671,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BINTZ, AUSTIN ALBERT",
@@ -718,7 +718,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BLAGG, JACKSON RICHARD",
@@ -747,7 +747,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BOBO, TRAYVON REGINALD",
@@ -787,7 +787,54 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
+    },
+    {
+      "full_name": "BOLIN, CHERIE SUZETTE",
+      "booking_number": "2026-00001960",
+      "race": "White",
+      "sex": "Female",
+      "age_or_dob": "DOB 06/04/1996; Age 30",
+      "charges": [
+        "Tampering w/Evidence-Alter, Destroy, Conceal, Remove Record",
+        "Falsification-Public Official, Mislead",
+        "Hit-Skip - Failure to Stop after Accident",
+        "Driving While Under the Influence of Alcohol/Drug"
+      ],
+      "booking_datetime": "12/23/2026 7:15 PM",
+      "facility_housing": "Muskingum County Jail",
+      "photo_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Photo/1FU0MHHJ?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00001828",
+          "booking_datetime": "12/3/2026 9:08 AM",
+          "release_date": "12/7/2026 10:28 AM",
+          "charges": [
+            "Probation Violation - Arrest of Person Under Community Control Sanction (Per Court)"
+          ]
+        },
+        {
+          "booking_number": "2025-00001226",
+          "booking_datetime": "7/26/2025 3:07 AM",
+          "release_date": "7/26/2025 4:34 AM",
+          "charges": [
+            "Driving While Under the Influence of Alcohol/Drug (Released OR)"
+          ]
+        }
+      ],
+      "record_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Detail/-120940",
+      "source_agency": "Muskingum County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-24T02:09:07-06:00",
+      "fetched_at": "2026-12-24T02:09:07-06:00",
+      "subject_number": "69371",
+      "photo_date": "12/23/2026 7:26 PM",
+      "arresting_or_origin_agency": "Zanesville Police Department",
+      "total_bond": "$0.00",
+      "prisoner_type": "Felony",
+      "classification": "",
+      "age_status": "30 as of 2026-12-24 (from DOB)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BONNER, JOHNNY LEE",
@@ -826,7 +873,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BOTTOMLEY, JODI LYNN",
@@ -858,7 +905,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BRADSHAW, AUSTIN LEE",
@@ -898,7 +945,7 @@
       "classification": "",
       "age_status": "21 as of 2026-12-21 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BREWSTER, WILLIAM RYAN",
@@ -926,7 +973,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Misdemeanor",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BROWN, TRENTTIN ALEXANDER",
@@ -958,7 +1005,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BUNGER, JAIME LEE",
@@ -997,7 +1044,7 @@
       "classification": "",
       "age_status": "33 as of 2026-12-19 (from DOB)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CABLE, GRAYDE LANE",
@@ -1061,7 +1108,7 @@
       "classification": "",
       "age_status": "19 as of 2026-12-22 (from DOB)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CALENDINE, BURL L",
@@ -1097,7 +1144,7 @@
       "classification": "",
       "age_status": "71 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CAPLINGER, ERICA LANE",
@@ -1163,7 +1210,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Misdemeanor",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CARNES, TYRELL XVAIER",
@@ -1213,7 +1260,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CASTLE, CHRISTOPHER ROBERT",
@@ -1254,7 +1301,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CHAPMAN, JULIE DARLENE",
@@ -1282,7 +1329,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CHARLES, RENEE FALLON",
@@ -1327,35 +1374,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Misdemeanor",
       "classification": "",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "full_name": "CHRISTIE, MICHAEL JASON Junior",
-      "booking_number": "2026-00001938",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 08/02/2007; Age 19",
-      "charges": [
-        "Illegal Use of a Minor in Nudity Oriented Material or Performance - possess,view material or performance",
-        "Illegal Use of a Minor in Nudity Oriented Material or Performance - photograph or transfer"
-      ],
-      "booking_datetime": "12/21/2026 1:32 AM",
-      "facility_housing": "Muskingum County Jail",
-      "photo_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Photo/1FU0MG8T?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Detail/-148013",
-      "source_agency": "Muskingum County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-21T02:12:09-06:00",
-      "fetched_at": "2026-12-21T02:12:09-06:00",
-      "subject_number": "78412",
-      "photo_date": "12/21/2026 2:21 AM",
-      "arresting_or_origin_agency": "Muskingum County Sheriff's Office",
-      "total_bond": "$0.00",
-      "prisoner_type": "Felony",
-      "classification": "",
-      "age_status": "19 as of 2026-12-21 (from DOB)",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CLAPPER, STEVEN JAY",
@@ -1404,7 +1423,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CORDER, DANIEL JOSEPH",
@@ -1433,7 +1452,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CRAVEN, CHRISTOPHER ALLEN",
@@ -1462,7 +1481,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CROM, CAMERON JAMES",
@@ -1499,7 +1518,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "DAVIS, EARL ALLEN Third",
@@ -1508,6 +1527,7 @@
       "sex": "Male",
       "age_or_dob": "DOB 10/18/2007; Age 19",
       "charges": [
+        "Rape - Force or Threat Of",
         "Obstructing Official Business"
       ],
       "booking_datetime": "12/22/2026 3:19 PM",
@@ -1516,17 +1536,17 @@
       "prior_bookings": [],
       "record_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Detail/-143252",
       "source_agency": "Muskingum County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-23T02:16:19-06:00",
-      "fetched_at": "2026-12-23T02:16:19-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-24T02:09:52-06:00",
+      "fetched_at": "2026-12-24T02:09:52-06:00",
       "subject_number": "76680",
       "photo_date": "12/22/2026 4:07 PM",
       "arresting_or_origin_agency": "Zanesville Police Department",
       "total_bond": "$0.00",
       "prisoner_type": "Felony",
       "classification": "",
-      "age_status": "19 as of 2026-12-23 (from DOB)",
+      "age_status": "19 as of 2026-12-24 (from DOB)",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "DAVIS, KYLE ANDREW",
@@ -1581,7 +1601,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "DAY, MARSHALL AARON",
@@ -1610,7 +1630,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "DAYS, CLYDE JULIUS Second",
@@ -1639,7 +1659,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "DENNEY, GREGORY CHARLES",
@@ -1668,7 +1688,7 @@
       "classification": "",
       "age_status": "40 as of 2026-12-20 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "DILLEY, SARA JO",
@@ -1720,7 +1740,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Misdemeanor",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "DOBBS, WALTER EUGIENE Junior",
@@ -1750,7 +1770,7 @@
       "classification": "",
       "age_status": "55 as of 2026-12-20 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "DODSON, DOUGLAS A",
@@ -1779,7 +1799,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "DUNN, CORDERRO LEE",
@@ -1856,7 +1876,7 @@
       "classification": "",
       "age_status": "36 as of 2026-12-22 (from DOB)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "DUPLER, TROY ANTHONY",
@@ -1885,7 +1905,7 @@
       "classification": "",
       "age_status": "29 as of 2026-12-22 (from DOB)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "ECHELBERRY, DANIEL ALLAN",
@@ -1913,7 +1933,7 @@
       "classification": "",
       "age_status": "43 as of 2026-12-22 (from DOB)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "EFAW, MICHAEL ROSS",
@@ -1942,7 +1962,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "EHRNFIELD, TRAVIS LEE",
@@ -1969,7 +1989,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Misdemeanor",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "EMMONS, DAKOTA JAMES",
@@ -1996,7 +2016,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "FURRER, JESSICA ANNE",
@@ -2027,7 +2047,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "FURY, SHAWN MATTHEW",
@@ -2054,7 +2074,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "GANESS, BOUBA",
@@ -2081,7 +2101,7 @@
       "classification": "",
       "age_status": "23 as of 2026-12-22 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "GANNON, KYLEE ANN",
@@ -2110,7 +2130,7 @@
       "classification": "",
       "age_status": "35 as of 2026-12-19 (from DOB)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "GELTRUDE, MICHAEL XAVIER",
@@ -2158,7 +2178,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "GESSNER, SETH ALLEN",
@@ -2190,7 +2210,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "GILES, JANIYAH KHALIA",
@@ -2224,7 +2244,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "GILL, BRANDON MIKAEL",
@@ -2255,7 +2275,7 @@
       "classification": "",
       "age_status": "31 as of 2026-12-20 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "GILLOGLY, ROBERT HARRY Third",
@@ -2302,7 +2322,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "GOINS, MARCUS WILLIAM",
@@ -2340,7 +2360,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "GOOD, DESTINY JO",
@@ -2393,7 +2413,45 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
+    },
+    {
+      "full_name": "HALE, CHRISTOPHER BRANDON",
+      "booking_number": "2026-00001961",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 01/21/1986; Age 40",
+      "charges": [
+        "Contempt of Court",
+        "Contempt of Court"
+      ],
+      "booking_datetime": "12/23/2026 8:22 PM",
+      "facility_housing": "Muskingum County Jail",
+      "photo_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Photo/1FU0MHI4?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00001149",
+          "booking_datetime": "7/28/2026 2:16 PM",
+          "release_date": "7/29/2026 3:32 PM",
+          "charges": [
+            "Contempt of Court (Per Court)",
+            "Contempt of Court (Per Court)"
+          ]
+        }
+      ],
+      "record_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Detail/-36802",
+      "source_agency": "Muskingum County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-24T02:10:55-06:00",
+      "fetched_at": "2026-12-24T02:10:55-06:00",
+      "subject_number": "25449",
+      "photo_date": "12/23/2026 9:09 PM",
+      "arresting_or_origin_agency": "Muskingum County Sheriff's Office",
+      "total_bond": "$2,000.00",
+      "prisoner_type": "Misdemeanor",
+      "classification": "",
+      "age_status": "40 as of 2026-12-24 (from DOB)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HAMMOND, BENJAMIN THOMAS",
@@ -2439,7 +2497,7 @@
       "classification": "",
       "age_status": "20 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HANCOCK, BRITTANY MARIE",
@@ -2479,7 +2537,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HAY, LAJADE'A NICHOLE",
@@ -2533,7 +2591,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HAY, MICHAEL JAMES",
@@ -2571,7 +2629,35 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
+    },
+    {
+      "full_name": "HAYES, NICHOLAS RYAN",
+      "booking_number": "2026-00001954",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 10/08/1997; Age 29",
+      "charges": [
+        "Illegal use or Possession of Drug Paraphernalia",
+        "Possession of Drugs"
+      ],
+      "booking_datetime": "12/23/2026 2:14 AM",
+      "facility_housing": "Muskingum County Jail",
+      "photo_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Photo/1FU0MH6M?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Detail/-148185",
+      "source_agency": "Muskingum County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-24T02:11:07-06:00",
+      "fetched_at": "2026-12-24T02:11:07-06:00",
+      "subject_number": "78472",
+      "photo_date": "12/23/2026 3:20 AM",
+      "arresting_or_origin_agency": "Muskingum County Sheriff's Office",
+      "total_bond": "$0.00",
+      "prisoner_type": "Felony",
+      "classification": "",
+      "age_status": "29 as of 2026-12-24 (from DOB)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HAYES, SCOTT ALLAN",
@@ -2599,7 +2685,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Misdemeanor",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HIGHFIELD, EVAN SCOTT",
@@ -2627,7 +2713,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HILL, CORY ALLEN",
@@ -2664,7 +2750,7 @@
       "classification": "",
       "age_status": "31 as of 2026-12-23 (from DOB)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HILL, MATTHEW LEVONN",
@@ -2694,7 +2780,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HOLDCROFT, ZACHARY CHEYENNE",
@@ -2727,7 +2813,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HOLLAR, KENNETH DEREK",
@@ -2767,7 +2853,7 @@
       "classification": "",
       "age_status": "38 as of 2026-12-10 (from DOB)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HUFF, PETER ANTHONY",
@@ -2794,7 +2880,7 @@
       "classification": "",
       "age_status": "71 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HUNTER, JABRIA DESMONE PETTWAY",
@@ -2825,7 +2911,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "ISRAEL, KAIDEN ZACHARY",
@@ -2888,7 +2974,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Misdemeanor",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "JENKINS, BRIAN JAY",
@@ -2928,7 +3014,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "JEWELL, ANDREW WILLIAM",
@@ -2958,7 +3044,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "JEWELL, SHARLENE MARIE",
@@ -2994,7 +3080,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "JOHNSON FOWLER, JEREMY LEE",
@@ -3031,7 +3117,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "JOHNSON, CAIDEN JAMES",
@@ -3060,7 +3146,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "JOHNSON, KEVIN BRADLEY",
@@ -3094,7 +3180,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "JOHNSON, MICHAEL LARRY",
@@ -3122,7 +3208,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "JOHNSON, NATHANIEL  Junior",
@@ -3157,7 +3243,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "JONES, BRIAN DAKOTA",
@@ -3188,7 +3274,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "KATHARY, JAMIE LEE",
@@ -3226,7 +3312,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "KELLER, THOMAS LEWIS",
@@ -3267,7 +3353,7 @@
       "classification": "",
       "age_status": "32 as of 2026-12-20 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "KELLY, AVERY G",
@@ -3294,7 +3380,7 @@
       "classification": "",
       "age_status": "19 as of 2026-12-10 (from DOB)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "KERN, DANIEL ALAN",
@@ -3323,7 +3409,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "KIMBLE, BRANDON ALAN",
@@ -3362,53 +3448,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Misdemeanor",
       "classification": "",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "full_name": "KING, MICHAEL ANN",
-      "booking_number": "2026-00001876",
-      "race": "White",
-      "sex": "Female",
-      "age_or_dob": "DOB 05/09/1969; Age 57",
-      "charges": [
-        "Probation Violation - Arrest of Person Under Community Control Sanction"
-      ],
-      "booking_datetime": "12/9/2026 3:08 PM",
-      "facility_housing": "Muskingum County Jail",
-      "photo_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Photo/1FU0MCR6?type=Full",
-      "prior_bookings": [
-        {
-          "booking_number": "2026-00001502",
-          "booking_datetime": "10/1/2026 5:44 PM",
-          "release_date": "11/24/2026 9:49 AM",
-          "charges": [
-            "Bond Revocation (Per Court)"
-          ]
-        },
-        {
-          "booking_number": "2026-00001178",
-          "booking_datetime": "8/1/2026 11:28 AM",
-          "release_date": "9/1/2026 10:50 AM",
-          "charges": [
-            "Driving While Under the Influence of Alcohol/Drug (Posted Bond)",
-            "Drug Paraphernalia (Posted Bond)",
-            "Drug Possession - Knowingly Obtain, Possess, or Use a Controlled Substance (Posted Bond)"
-          ]
-        }
-      ],
-      "record_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Detail/-5208",
-      "source_agency": "Muskingum County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-10T02:12:20-06:00",
-      "fetched_at": "2026-12-10T02:12:20-06:00",
-      "subject_number": "3011",
-      "photo_date": "12/9/2026 4:47 PM",
-      "arresting_or_origin_agency": "Muskingum County Sheriff's Office",
-      "total_bond": "$0.00",
-      "prisoner_type": "Felony",
-      "classification": "",
-      "age_status": "57 as of 2026-12-10 (from DOB)",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "KINNEY, REBECCA AUTUMN TAYLOR",
@@ -3450,7 +3490,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "KNIPE, JAMES MARTIN",
@@ -3478,7 +3518,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "LANE, DARRYL A Junior",
@@ -3507,7 +3547,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "LAUDERMILK, STEPHEN WILLIAM Junior",
@@ -3551,7 +3591,7 @@
       "classification": "",
       "age_status": "19 as of 2026-12-22 (from DOB)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "LEE, GEORGE MICHAEL",
@@ -3608,7 +3648,7 @@
       "classification": "",
       "age_status": "58 as of 2026-12-23 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "LENT, CHAD D",
@@ -3638,7 +3678,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "LEWIS, MALIK RESHAUN",
@@ -3667,34 +3707,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "full_name": "LIGHTFOOT, MICHAEL J",
-      "booking_number": "2026-00001415",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 02/07/1991; Age 35",
-      "charges": [
-        "Domestic Violence - Knowingly Cause Physical Harm"
-      ],
-      "booking_datetime": "9/17/2026 11:24 AM",
-      "facility_housing": "Muskingum County Jail",
-      "photo_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Photo/1FU0LJEA?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Detail/-3310",
-      "source_agency": "Muskingum County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:22:21-06:00",
-      "fetched_at": "2026-12-09T12:22:21-06:00",
-      "subject_number": "1357",
-      "photo_date": "9/17/2026 1:23 PM",
-      "arresting_or_origin_agency": "Muskingum County Sheriff's Office",
-      "total_bond": "$100,000.00",
-      "age_status": "35 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
-      "prisoner_type": "Felony",
-      "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "LOUGHMAN, LANCE EARL",
@@ -3736,7 +3749,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "LYONS, DESARAY LYNN",
@@ -3773,7 +3786,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Misdemeanor",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MADDOCKS, BRYAN ROBERT",
@@ -3802,7 +3815,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MARSHALL, ANTHONY RAY",
@@ -3830,7 +3843,7 @@
       "classification": "",
       "age_status": "27 as of 2026-12-22 (from DOB)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MAULLER, JACOB ALLEN",
@@ -3857,7 +3870,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MAY, KEVIN DERELL",
@@ -3890,7 +3903,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MAYLE, AARON GREGORY",
@@ -3937,7 +3950,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MAYLE, MARCUS LEE",
@@ -3991,7 +4004,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MAYLE, TENESHA ROSALEE ANN",
@@ -4020,7 +4033,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MCCALLISTER, RANDALL JAMES",
@@ -4047,7 +4060,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MCCLAIN, CHANCEY ANDY XERXES",
@@ -4083,7 +4096,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Misdemeanor",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MCCONNELL, JEREMY ANTHONY",
@@ -4115,7 +4128,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MCCUMBER, EARNEST CLARENCE",
@@ -4168,7 +4181,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MCDONALD, THOMAS JORDAN",
@@ -4199,7 +4212,45 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
+    },
+    {
+      "full_name": "MCGEE, GARY FLOYD Second",
+      "booking_number": "2026-00001957",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 05/02/1974; Age 52",
+      "charges": [
+        "Corrupting Another with Drugs"
+      ],
+      "booking_datetime": "12/23/2026 12:00 PM",
+      "facility_housing": "Muskingum County Jail",
+      "photo_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Photo/1FU0MHEX?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00001386",
+          "booking_datetime": "9/11/2026 1:57 PM",
+          "release_date": "9/21/2026 8:53 AM",
+          "charges": [
+            "Offenses Involving Underage Persons (Posted Bond)",
+            "Tampering w/Evidence-Alter, Destroy, Conceal, Remove Record (Posted Bond)",
+            "Corrupting Another with Drugs (Posted Bond)"
+          ]
+        }
+      ],
+      "record_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Detail/-44415",
+      "source_agency": "Muskingum County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-24T02:13:00-06:00",
+      "fetched_at": "2026-12-24T02:13:00-06:00",
+      "subject_number": "28819",
+      "photo_date": "12/23/2026 1:43 PM",
+      "arresting_or_origin_agency": "Muskingum County Sheriff's Office",
+      "total_bond": "$0.00",
+      "prisoner_type": "Felony",
+      "classification": "",
+      "age_status": "52 as of 2026-12-24 (from DOB)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MCGILTON, JESSE MICHAEL",
@@ -4244,7 +4295,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MCGUIRE, MICHAEL H",
@@ -4273,7 +4324,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MCHENRY, KALOB ALLEN",
@@ -4315,7 +4366,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MCMILLION, AMISTY MICHELLE YVONNE",
@@ -4348,7 +4399,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MILLER, CORY DELANE",
@@ -4377,7 +4428,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MIRON, ZACHERY JOHNATHAN",
@@ -4405,35 +4456,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "full_name": "MITCHELL, MEGAN LYNNE",
-      "booking_number": "2026-00001899",
-      "race": "White",
-      "sex": "Female",
-      "age_or_dob": "DOB 12/27/1991; Age 34",
-      "charges": [
-        "Forgery",
-        "Theft - All Other"
-      ],
-      "booking_datetime": "12/13/2026 10:46 PM",
-      "facility_housing": "Muskingum County Jail",
-      "photo_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Photo/1FU0MDQ8?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Detail/-146672",
-      "source_agency": "Muskingum County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-19T02:18:10-06:00",
-      "fetched_at": "2026-12-19T02:18:10-06:00",
-      "subject_number": "77924",
-      "photo_date": "12/13/2026 11:38 PM",
-      "arresting_or_origin_agency": "Muskingum County Sheriff's Office",
-      "total_bond": "$25,000.00",
-      "prisoner_type": "Felony",
-      "classification": "",
-      "age_status": "34 as of 2026-12-19 (from DOB)",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MOORE, PAUL EDWARD",
@@ -4460,7 +4483,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MURGATROYD, DEVIN LEE MICHAEL",
@@ -4491,7 +4514,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MURPHY, TERRY L",
@@ -4519,7 +4542,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "NEW, DALE RAYMOND Junior",
@@ -4550,7 +4573,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "NEWMAN, DAVID MICHAEL",
@@ -4612,7 +4635,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "NEWMAN, JOHN MICHAEL",
@@ -4641,7 +4664,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "NORTON, LEVI ANDREW",
@@ -4669,7 +4692,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "NOVARIA, JUSTIN MICHAEL",
@@ -4722,7 +4745,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "OMEN, JAYCIE YVONNE",
@@ -4775,7 +4798,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Misdemeanor",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "ORWIG, GREG ALAN",
@@ -4803,7 +4826,7 @@
       "classification": "",
       "age_status": "45 as of 2026-12-22 (from DOB)",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "PAYNTER, BO ALLEN",
@@ -4839,7 +4862,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "PORTER, DAVID KEITH",
@@ -4875,7 +4898,7 @@
       "classification": "",
       "age_status": "56 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "REECE, MATTHEW R",
@@ -4911,7 +4934,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Misdemeanor",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "REYNOLDS, JORDAN THOMAS",
@@ -4982,7 +5005,7 @@
       "classification": "",
       "age_status": "38 as of 2026-12-19 (from DOB)",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "ROBINSON, RODGER LORENZO",
@@ -5014,7 +5037,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "RODRIGUEZ, JOSE ANTONIO",
@@ -5044,7 +5067,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "RUNYON, TYLOR ALAN",
@@ -5073,7 +5096,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "RUTTER, ALBERT WALTER Junior",
@@ -5123,7 +5146,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SAXTON, HENRY ALLAN",
@@ -5150,7 +5173,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Misdemeanor",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SAYRE, ADAM MATTHEW",
@@ -5200,7 +5223,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SCHRACK, HEIDI LYNN",
@@ -5233,7 +5256,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Misdemeanor",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SHARRER, TRACEY R",
@@ -5262,7 +5285,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SHEPARD, SHAWN MICHAEL",
@@ -5301,7 +5324,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SHIELDS, DAKOTA RAY",
@@ -5332,7 +5355,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SKEESE, KAYLIN MARIE",
@@ -5372,7 +5395,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SMITH, DESTAN LEE",
@@ -5401,7 +5424,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Misdemeanor",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SMITH, DRAYDEN ELI CHAOS",
@@ -5428,7 +5451,7 @@
       "classification": "",
       "age_status": "20 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SMITH, JAMES ADAM",
@@ -5455,7 +5478,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SMITH, JONATHAN ROBERT",
@@ -5482,7 +5505,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SMITH, LACEY MARIE",
@@ -5518,7 +5541,7 @@
       "classification": "",
       "age_status": "30 as of 2026-12-22 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SMITH, TY'QUEZ AMARIE",
@@ -5548,7 +5571,7 @@
       "classification": "",
       "age_status": "20 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SNACK, JUDITH K",
@@ -5586,7 +5609,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SPEAKMAN, THOMAS FOSTER",
@@ -5633,7 +5656,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SPEARS, THOMAS EUGENE",
@@ -5661,7 +5684,36 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
+    },
+    {
+      "full_name": "SPENCER, DRAVEN LEE",
+      "booking_number": "2026-00001962",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 12/24/2002; Age 24",
+      "charges": [
+        "Driving While Under the Influence of Alcohol/Drug",
+        "Tampering w/Evidence-Alter, Destroy, Conceal, Remove Record",
+        "Aggravated Vehicular Assault; Vehicular Assault - results of committing violation under division (A) of 4511.19"
+      ],
+      "booking_datetime": "12/24/2026 12:06 AM",
+      "facility_housing": "Muskingum County Jail",
+      "photo_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Photo/1FU0MHJI?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Detail/-148246",
+      "source_agency": "Muskingum County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-24T02:14:43-06:00",
+      "fetched_at": "2026-12-24T02:14:43-06:00",
+      "subject_number": "78500",
+      "photo_date": "12/24/2026 12:52 AM",
+      "arresting_or_origin_agency": "Zanesville Police Department",
+      "total_bond": "$0.00",
+      "prisoner_type": "Felony",
+      "classification": "",
+      "age_status": "24 as of 2026-12-24 (from DOB)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SPRING, BRANDON LEE",
@@ -5691,7 +5743,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SPUNG, GAREY LEE Junior",
@@ -5726,7 +5778,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "STALLING, JAMES EDWARD",
@@ -5753,7 +5805,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Misdemeanor",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "STARKEY, STEVEN EDWARD Junior",
@@ -5799,7 +5851,7 @@
       "classification": "",
       "age_status": "55 as of 2026-12-19 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "STEWART, JORDAN MICHAEL",
@@ -5828,7 +5880,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "STIRES, JERRY ELSWORTH Junior",
@@ -5856,7 +5908,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SYKES, NICOLE ANN",
@@ -5892,7 +5944,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "TAYLOR, ANDREW KENNETH BRYANT",
@@ -5939,7 +5991,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "TERRY, TRINITY ANN",
@@ -5975,7 +6027,39 @@
       "classification": "",
       "age_status": "25 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
+    },
+    {
+      "full_name": "TINGLER, ROBERT SCOTT",
+      "booking_number": "2026-00001959",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 07/09/1984; Age 42",
+      "charges": [
+        "Intimidation",
+        "Endangering Children",
+        "Disrupting Public Service",
+        "Strangulation - Cause Serious Physical Harm to Another by Strangulation or Suffocation",
+        "Domestic Violence",
+        "Kidnapping"
+      ],
+      "booking_datetime": "12/23/2026 2:42 PM",
+      "facility_housing": "Muskingum County Jail",
+      "photo_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Photo/1FU0MHGF?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Detail/-144374",
+      "source_agency": "Muskingum County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-24T02:15:08-06:00",
+      "fetched_at": "2026-12-24T02:15:08-06:00",
+      "subject_number": "77113",
+      "photo_date": "12/23/2026 4:06 PM",
+      "arresting_or_origin_agency": "Muskingum County Sheriff's Office",
+      "total_bond": "$0.00",
+      "prisoner_type": "Felony",
+      "classification": "",
+      "age_status": "42 as of 2026-12-24 (from DOB)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "TOKIE, DESHAWN MICHAEL",
@@ -6014,7 +6098,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "VEYON, ALLEN EUGENE Junior",
@@ -6043,7 +6127,7 @@
       "classification": "",
       "age_status": "46 as of 2026-12-23 (from DOB)",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "VEYON, CHEVELLE RENEE",
@@ -6121,7 +6205,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WALKER, KATHY LYNN",
@@ -6152,7 +6236,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WARFORD, AUSTIN JACOB",
@@ -6189,7 +6273,43 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
+    },
+    {
+      "full_name": "WATSON, KEVIN LEE",
+      "booking_number": "2026-00001958",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 07/28/1975; Age 51",
+      "charges": [
+        "Gross Sexual Imposition - victim < 13, statutory"
+      ],
+      "booking_datetime": "12/23/2026 2:25 PM",
+      "facility_housing": "Muskingum County Jail",
+      "photo_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Photo/1FU0MHG6?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00001261",
+          "booking_datetime": "8/19/2026 6:50 AM",
+          "release_date": "8/26/2026 3:40 PM",
+          "charges": [
+            "Gross Sexual Imposition - victim < 13, statutory (Posted Bond)"
+          ]
+        }
+      ],
+      "record_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Detail/-60316",
+      "source_agency": "Muskingum County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-24T02:15:23-06:00",
+      "fetched_at": "2026-12-24T02:15:23-06:00",
+      "subject_number": "39531",
+      "photo_date": "12/23/2026 3:20 PM",
+      "arresting_or_origin_agency": "Muskingum County Sheriff's Office",
+      "total_bond": "$0.00",
+      "prisoner_type": "Felony",
+      "classification": "",
+      "age_status": "51 as of 2026-12-24 (from DOB)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WATSON, TALON JESSY",
@@ -6220,7 +6340,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WEAVER, KYLEE DENISE LYNE",
@@ -6265,7 +6385,7 @@
       "classification": "",
       "age_status": "32 as of 2026-12-23 (from DOB)",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WHEELER, JAVAUGHN LEDGEN",
@@ -6295,7 +6415,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WHITE, CANDACE ROSE",
@@ -6334,7 +6454,7 @@
       "classification": "",
       "age_status": "43 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WHITE, CHRISTOPHER JOE",
@@ -6362,7 +6482,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WHITE, DAKOTA ALAN",
@@ -6391,7 +6511,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WHITE, DUSTIN JAMES",
@@ -6422,51 +6542,7 @@
       "classification": "",
       "age_status": "34 as of 2026-12-20 (from DOB)",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "full_name": "WHITE, HEATHER KAY",
-      "booking_number": "2026-00001873",
-      "race": "White",
-      "sex": "Female",
-      "age_or_dob": "DOB 01/04/1973; Age 53",
-      "charges": [
-        "Probation Violation - Arrest of Person Under Community Control Sanction"
-      ],
-      "booking_datetime": "12/9/2026 11:01 AM",
-      "facility_housing": "Muskingum County Jail",
-      "photo_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Photo/1FU0MCNR?type=Full",
-      "prior_bookings": [
-        {
-          "booking_number": "2026-00001688",
-          "booking_datetime": "11/4/2026 12:06 PM",
-          "release_date": "11/18/2026 12:12 PM",
-          "charges": [
-            "Probation Violation - Arrest of Person Under Community Control Sanction (Time Served)"
-          ]
-        },
-        {
-          "booking_number": "2026-00001434",
-          "booking_datetime": "9/21/2026 5:38 PM",
-          "release_date": "9/25/2026 1:14 PM",
-          "charges": [
-            "Driving While Under the Influence of Alcohol/Drug (Time Served)"
-          ]
-        }
-      ],
-      "record_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Detail/-3299",
-      "source_agency": "Muskingum County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:11:32-06:00",
-      "fetched_at": "2026-12-09T12:11:32-06:00",
-      "subject_number": "1347",
-      "photo_date": "12/9/2026 11:59 AM",
-      "arresting_or_origin_agency": "Muskingum County Sheriff's Office",
-      "total_bond": "$0.00",
-      "prisoner_type": "Misdemeanor",
-      "classification": "",
-      "age_status": "53 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WHITE, MICHAEL DEANDRE",
@@ -6503,7 +6579,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WILKEY, KADEN NATHANIEL",
@@ -6531,7 +6607,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WILLIAMS, HOSEA JEREMIAH",
@@ -6560,7 +6636,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WILLIAMS, ROBERT A",
@@ -6591,7 +6667,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WILSON, MEGAN ANN",
@@ -6635,7 +6711,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WOOD, COREY WILLIAM",
@@ -6644,7 +6720,7 @@
       "sex": "Male",
       "age_or_dob": "DOB 04/15/1984; Age 42",
       "charges": [
-        "Failure To Appear; Issuance of Warrant",
+        "Failure To Appear; Issuance of Warrant (Per Court)",
         "Tampering with Records",
         "Failure to Provide Change of Address"
       ],
@@ -6654,17 +6730,17 @@
       "prior_bookings": [],
       "record_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Detail/-3449",
       "source_agency": "Muskingum County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-22T02:24:48-06:00",
-      "fetched_at": "2026-12-22T02:24:48-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-24T02:15:55-06:00",
+      "fetched_at": "2026-12-24T02:15:55-06:00",
       "subject_number": "1488",
       "photo_date": "9/16/2026 12:39 PM",
       "arresting_or_origin_agency": "Muskingum County Sheriff's Office",
-      "total_bond": "$152,500.00",
-      "age_status": "42 as of 2026-12-22 (from DOB)",
+      "total_bond": "$150,000.00",
+      "age_status": "42 as of 2026-12-24 (from DOB)",
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WOODY, JASMINE ALEXIS",
@@ -6702,7 +6778,7 @@
       "classification": "",
       "age_status": "28 as of 2026-12-20 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "ZAKANY, JORDAN THOMAS",
@@ -6742,7 +6818,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "ZINK, DEVAN LEE",
@@ -6783,7 +6859,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Felony",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     }
   ]
 }

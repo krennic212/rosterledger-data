@@ -5,35 +5,35 @@
     "source_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default?Facility=Lorain+County+Jail&InCustody=True",
     "method": "full public in-custody roster + official detail pages (plain HTTP)",
     "robots_note": "no robots.txt (404) at https://loraincooh-wii.publicsafety.tylerapp.com; path allowed for *",
-    "roster_people_listed": 286,
+    "roster_people_listed": 280,
     "photo_url_sample_checks": {
-      "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52RGGQ?type=Full": "ok image/jpeg 38118 bytes",
-      "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52S9KO?type=Full": "ok image/jpeg 40735 bytes",
-      "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52ROLT?type=Full": "ok image/jpeg 31064 bytes"
+      "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52RQD4?type=Full": "ok image/jpeg 36004 bytes",
+      "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SADV?type=Full": "ok image/jpeg 32082 bytes",
+      "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52NRJL?type=Full": "ok image/jpeg 23410 bytes"
     },
     "stop_reason": "",
-    "run_date": "2026-12-23",
-    "record_count": 286,
+    "run_date": "2026-12-24",
+    "record_count": 280,
     "dropped_missing_photo_or_race": 0,
     "minor_filter": {
-      "input": 286,
-      "kept": 286,
+      "input": 280,
+      "kept": 280,
       "dropped_minor_as_of_run_date": 0,
       "dropped_marked_juvenile_or_expunged": 0,
       "kept_no_age_or_dob": 0,
       "kept_only_because_of_as_of_rule": 0
     },
     "dropped_placeholder_photo": 0,
-    "generated_at": "2026-12-23T02:27:18-06:00",
-    "records_in_this_run": 286,
-    "master_record_count": 511,
+    "generated_at": "2026-12-24T02:20:45-06:00",
+    "records_in_this_run": 280,
+    "master_record_count": 521,
     "master_shards": [
       "data/records/lorain_county_oh/lorain_county_oh_0001.json"
     ],
     "note": "Pointer copy: the records collected in the newest run (no photo copies). The full accumulated set is in master_shards.",
     "part": 1,
     "parts": 1,
-    "part_record_count": 286
+    "part_record_count": 280
   },
   "records": [
     {
@@ -115,7 +115,7 @@
       "classification": "MEDIUM",
       "age_status": "45 as of 2026-12-23 (from DOB)",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "ACHESON, CHRISTOPHER A",
@@ -142,7 +142,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "ACOSTA, MIGUEL M",
@@ -297,7 +297,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "ADAMS, MARIO D",
@@ -325,7 +325,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "ALBERT, RANDELL TRENT",
@@ -381,7 +381,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "ANDERSON, CEDRIC",
@@ -411,7 +411,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "ANDREWS, STEPHEN A",
@@ -459,7 +459,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Secret Indictment",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "ARMSTRONG, JOHN A",
@@ -570,7 +570,150 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
+    },
+    {
+      "full_name": "BAKOS, AMY CHRISTINE",
+      "booking_number": "2026-00213425",
+      "race": "White",
+      "sex": "Female",
+      "age_or_dob": "DOB 03/31/1971; Age 55",
+      "charges": [
+        "Acts in contempt of court (Bench Warrant)",
+        "Burglary"
+      ],
+      "booking_datetime": "12/23/2026 7:09 PM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SACH?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00210762",
+          "booking_datetime": "8/11/2026 9:10 AM",
+          "release_date": "9/1/2026 10:43 AM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Personal)",
+            "Drug Paraphernalia (Bond Posted)",
+            "Possessing Criminal Tools (Bond Posted)",
+            "Possession of Controlled Substance (Felony 5; Bond Posted)",
+            "Possession of Controlled Substance (Felony 5; Bond Posted)",
+            "Possession of Controlled Substance (Felony 5; Bond Posted)",
+            "Trafficking in Drugs (Bond Posted)",
+            "Trafficking in Drugs (Bond Posted)",
+            "Possession of Controlled Substance (Felony 5; Bond Posted)",
+            "Trafficking in Drugs (Bond Posted)",
+            "Possession of Controlled Substance (Felony 5; Bond Posted)",
+            "Trafficking in Drugs (Bond Posted)",
+            "Possession of Controlled Substance (Felony 5; Bond Posted)",
+            "Trafficking in Drugs (Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2025-00204242",
+          "booking_datetime": "10/4/2025 4:26 PM",
+          "release_date": "10/6/2025 4:46 PM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Personal)"
+          ]
+        },
+        {
+          "booking_number": "2025-00202279",
+          "booking_datetime": "7/3/2025 12:23 PM",
+          "release_date": "7/8/2025 6:51 PM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Court ordered release)"
+          ]
+        },
+        {
+          "booking_number": "2024-00195700",
+          "booking_datetime": "9/4/2024 6:31 AM",
+          "release_date": "9/9/2024 6:11 PM",
+          "charges": [
+            "Theft-All Other (Bond Posted)",
+            "Unauthorized Use of Motor Vehicle (Bond Posted)",
+            "Acts in contempt of court (Bench Warrant; Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2024-00191021",
+          "booking_datetime": "2/10/2024 6:48 PM",
+          "release_date": "2/21/2024 5:36 PM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Personal)"
+          ]
+        },
+        {
+          "booking_number": "2023-00188992",
+          "booking_datetime": "11/6/2023 11:12 PM",
+          "release_date": "12/20/2023 4:21 PM",
+          "charges": [
+            "Permitting Drug Abuse (Felony 1; Court ordered release)",
+            "Acts in contempt of court (Bench Warrant; Court ordered release)",
+            "Acts in contempt of court (Bench Warrant; Court ordered release)"
+          ]
+        },
+        {
+          "booking_number": "2023-00187814",
+          "booking_datetime": "9/14/2023 12:46 PM",
+          "release_date": "9/25/2023 9:47 PM",
+          "charges": [
+            "PERMITTING DRUG ABUSE - REAL ESTATE (Bond Posted)",
+            "Acts in contempt of court (Bench Warrant; Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2022-00181214",
+          "booking_datetime": "12/6/2022 1:57 PM",
+          "release_date": "12/7/2022 12:36 PM",
+          "charges": [
+            "Counterfeiting (Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2022-00180171",
+          "booking_datetime": "10/13/2022 8:24 AM",
+          "release_date": "10/13/2022 9:44 AM",
+          "charges": [
+            "Receiving Stolen Property (Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2022-00179689",
+          "booking_datetime": "9/19/2022 7:19 PM",
+          "release_date": "9/22/2022 8:44 AM",
+          "charges": [
+            "Receiving Stolen Property (Personal)"
+          ]
+        },
+        {
+          "booking_number": "2020-00166541",
+          "booking_datetime": "9/27/2020 3:13 PM",
+          "release_date": "9/28/2020 1:57 PM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Court ordered release)"
+          ]
+        },
+        {
+          "booking_number": "2017-00141893",
+          "booking_datetime": "8/31/2017 7:06 PM",
+          "release_date": "9/1/2017 11:10 AM",
+          "charges": [
+            "Domestic Violence (Bond Posted)"
+          ]
+        }
+      ],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-651367",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-24T02:09:18-06:00",
+      "fetched_at": "2026-12-24T02:09:18-06:00",
+      "subject_number": "30884",
+      "photo_date": "12/23/2026 8:23 PM",
+      "arresting_or_origin_agency": "Lorain County Sheriff's Office",
+      "total_bond": "$0.00",
+      "prisoner_type": "Warrant",
+      "classification": "MAXIMUM",
+      "age_status": "55 as of 2026-12-24 (from DOB)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BALLARD, EVIN P",
@@ -613,7 +756,7 @@
       "classification": "MEDIUM",
       "age_status": "26 as of 2026-12-23 (from DOB)",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BEARD, TIMOTHY J",
@@ -668,7 +811,35 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
+    },
+    {
+      "full_name": "BELDA, DEAN M",
+      "booking_number": "2026-00213422",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 04/11/1987; Age 39",
+      "charges": [
+        "Theft - Pick Pocket",
+        "Counterfeiting"
+      ],
+      "booking_datetime": "12/23/2026 5:50 PM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SACF?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1618277",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-24T02:09:25-06:00",
+      "fetched_at": "2026-12-24T02:09:25-06:00",
+      "subject_number": "554387",
+      "photo_date": "12/23/2026 8:20 PM",
+      "arresting_or_origin_agency": "North Ridgeville Police Department",
+      "total_bond": "$2,000.00",
+      "prisoner_type": "Warrant",
+      "classification": "MINIMUM",
+      "age_status": "39 as of 2026-12-24 (from DOB)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BELONGIA, JONATHAN",
@@ -696,7 +867,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BERBERICK, DERRICK KENNETH",
@@ -876,7 +1047,7 @@
       "classification": "MEDIUM",
       "age_status": "32 as of 2026-12-19 (from DOB)",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BERGER, CODSH'E M Junior",
@@ -1011,7 +1182,7 @@
       "classification": "MAXIMUM",
       "age_status": "26 as of 2026-12-23 (from DOB)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BLACKBURN, AMBER NICOLE",
@@ -1149,7 +1320,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BOLINGER, JONATHON PAUL",
@@ -1280,7 +1451,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Committed",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BOWENS, SHATERRIS UNIQUE",
@@ -1646,7 +1817,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BRADLEY, CIARA M",
@@ -1761,7 +1932,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BREHM, MICHEAL JACOB",
@@ -1789,7 +1960,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BROUGHSVILLE, MYCAL T",
@@ -1869,7 +2040,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BROWN, JASON E",
@@ -1949,188 +2120,7 @@
       "classification": "MINIMUM",
       "age_status": "48 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "full_name": "BROWN, SHAVAR HASSAN",
-      "booking_number": "2026-00213278",
-      "race": "Black/African American",
-      "sex": "Male",
-      "age_or_dob": "DOB 07/12/1989; Age 37",
-      "charges": [
-        "Acts in contempt of court (Bench Warrant; Personal)",
-        "Acts in contempt of court (Bench Warrant; Court ordered release)",
-        "Acts in contempt of court (Bench Warrant)"
-      ],
-      "booking_datetime": "12/14/2026 10:26 PM",
-      "facility_housing": "Lorain County Jail",
-      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52S27F?type=Full",
-      "prior_bookings": [
-        {
-          "booking_number": "2026-00211709",
-          "booking_datetime": "9/26/2026 4:09 AM",
-          "release_date": "9/28/2026 8:48 PM",
-          "charges": [
-            "Acts in contempt of court (Bench Warrant; Court ordered release)"
-          ]
-        },
-        {
-          "booking_number": "2026-00207572",
-          "booking_datetime": "3/20/2026 11:29 PM",
-          "release_date": "3/30/2026 11:49 PM",
-          "charges": [
-            "Acts in contempt of court (Bench Warrant; Court ordered release)",
-            "DUS-FRA CANCELLATION OR NON PAYMENT OF JUDGMENT SUSPENSION (Personal)",
-            "Drug Paraphernalia (Personal)",
-            "POSSESSION OF A FENTANYL RELATED COMPOUND >1 GRAMS UNIT DOSES >5 GRAMS (Felony 1; Personal)",
-            "POSSESSION OF DRUGS COCAINE (Felony 1; Personal)"
-          ]
-        },
-        {
-          "booking_number": "2025-00199951",
-          "booking_datetime": "3/20/2025 10:12 PM",
-          "release_date": "3/27/2025 6:20 PM",
-          "charges": [
-            "Theft w/o Consent (Court ordered release)"
-          ]
-        },
-        {
-          "booking_number": "2024-00195407",
-          "booking_datetime": "8/22/2024 8:23 PM",
-          "release_date": "3/8/2025 8:25 AM",
-          "charges": [
-            "Tampering with Evidence (Time Served)",
-            "POSSESSION OF DRUGS COCAINE (Felony 1; Time Served)",
-            "Disrupting Public Service (Time Served)",
-            "PROBATION VIOLATION (Time Served)",
-            "Willful/Wanton Disregard of Safety - On Streets (Minor Misdemeanor; Bond Posted)",
-            "Possession of Controlled Substance (Felony 5; Personal)",
-            "Obstructing Official Business (Personal)",
-            "Compliance with Lawful Order of Police Officer / Fleeing (Personal)",
-            "Tampering with Evidence (Personal)"
-          ]
-        },
-        {
-          "booking_number": "2024-00193971",
-          "booking_datetime": "6/19/2024 8:25 AM",
-          "release_date": "7/10/2024 3:39 PM",
-          "charges": [
-            "PROBATION VIOLATION (Personal)",
-            "Resisting Arrest (Personal)",
-            "Obstructing Official Business (Personal)",
-            "Disrupting Public Service (Personal)"
-          ]
-        },
-        {
-          "booking_number": "2024-00190195",
-          "booking_datetime": "1/5/2024 5:19 AM",
-          "release_date": "1/31/2024 3:23 PM",
-          "charges": [
-            "Acts in contempt of court (Bench Warrant; Bond Posted)"
-          ]
-        },
-        {
-          "booking_number": "2023-00185157",
-          "booking_datetime": "5/25/2023 10:09 AM",
-          "release_date": "5/31/2023 9:17 PM",
-          "charges": [
-            "Breaking and Entering (Bond Posted)"
-          ]
-        },
-        {
-          "booking_number": "2022-00175785",
-          "booking_datetime": "3/25/2022 4:02 AM",
-          "release_date": "4/4/2022 9:19 PM",
-          "charges": [
-            "Acts in contempt of court (Bench Warrant; Personal)",
-            "Stopping After Accident - Public Roadway (Misdemeanor; Personal)",
-            "Acts in contempt of court (Bench Warrant; Personal)",
-            "Acts in contempt of court (Bench Warrant; Personal)",
-            "DUS-FRA CANCELLATION OR NON PAYMENT OF JUDGMENT SUSPENSION (Personal)"
-          ]
-        },
-        {
-          "booking_number": "2021-00172891",
-          "booking_datetime": "10/7/2021 1:31 PM",
-          "release_date": "10/18/2021 6:27 PM",
-          "charges": [
-            "Acts in contempt of court (Bench Warrant; Court ordered release)",
-            "Unlawful Restraint (Misdemeanor 3; Dismissed)",
-            "Robbery - force, threat of force (Dismissed)"
-          ]
-        },
-        {
-          "booking_number": "2020-00167751",
-          "booking_datetime": "12/28/2020 2:26 AM",
-          "release_date": "12/30/2020 5:30 PM",
-          "charges": [
-            "POSSESSION OF DRUGS COCAINE (Felony 1; Bond Posted)"
-          ]
-        },
-        {
-          "booking_number": "2020-00165539",
-          "booking_datetime": "8/5/2020 5:40 AM",
-          "release_date": "8/5/2020 12:46 PM",
-          "charges": [
-            "Acts in contempt of court (Bench Warrant; Bond Posted)",
-            "Criminal Damaging (Bond Posted)"
-          ]
-        },
-        {
-          "booking_number": "2018-00151899",
-          "booking_datetime": "10/29/2018 12:13 AM",
-          "release_date": "2/19/2019 8:11 AM",
-          "charges": [
-            "Theft-All Other (Time Served)",
-            "Burglary (Time Served)"
-          ]
-        },
-        {
-          "booking_number": "2018-00150344",
-          "booking_datetime": "8/27/2018 10:57 AM",
-          "release_date": "8/27/2018 12:13 PM",
-          "charges": [
-            "Contempt of Court (Bond Posted)"
-          ]
-        },
-        {
-          "booking_number": "2018-00146987",
-          "booking_datetime": "4/9/2018 9:10 AM",
-          "release_date": "4/30/2018 8:52 AM",
-          "charges": [
-            "Contempt of Court (Released to Other Agency)"
-          ]
-        },
-        {
-          "booking_number": "2017-00143947",
-          "booking_datetime": "11/30/2017 3:21 AM",
-          "release_date": "12/5/2017 12:23 PM",
-          "charges": [
-            "Contempt of Court (Bond Posted)"
-          ]
-        },
-        {
-          "booking_number": "2017-00139903",
-          "booking_datetime": "6/13/2017 4:11 AM",
-          "release_date": "6/13/2017 12:53 PM",
-          "charges": [
-            "Acts in contempt of court (Bench Warrant; Bond Posted)"
-          ]
-        }
-      ],
-      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-705753",
-      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-20T02:09:22-06:00",
-      "fetched_at": "2026-12-20T02:09:22-06:00",
-      "subject_number": "91725",
-      "photo_date": "12/14/2026 11:22 PM",
-      "arresting_or_origin_agency": "Lorain County Sheriff's Office",
-      "total_bond": "$0.00",
-      "prisoner_type": "Warrant",
-      "classification": "MEDIUM",
-      "age_status": "37 as of 2026-12-20 (from DOB)",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BRYANT, LAURENCE D",
@@ -2159,14 +2149,14 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BUCKLER-TINO, ABIGAIL ELIZABETH",
       "booking_number": "2026-00213310",
       "race": "White",
       "sex": "Female",
-      "age_or_dob": "DOB 12/24/2000; Age 25",
+      "age_or_dob": "DOB 12/24/2000; Age 26",
       "charges": [
         "Drug Paraphernalia",
         "Possession of Controlled Substance (Felony 5)"
@@ -2206,24 +2196,24 @@
       ],
       "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1383257",
       "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-19T02:14:57-06:00",
-      "fetched_at": "2026-12-19T02:14:57-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-24T02:09:56-06:00",
+      "fetched_at": "2026-12-24T02:09:56-06:00",
       "subject_number": "535515",
       "photo_date": "12/16/2026 8:09 PM",
       "arresting_or_origin_agency": "Lorain Police Department",
       "total_bond": "$2,500.00",
       "prisoner_type": "New Arrest",
       "classification": "MINIMUM",
-      "age_status": "25 as of 2026-12-19 (from DOB)",
+      "age_status": "26 as of 2026-12-24 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BURNETTE, JOHNNY LEE Third",
       "booking_number": "2026-00212054",
       "race": "Black/African American",
       "sex": "Male",
-      "age_or_dob": "DOB 12/24/1986; Age 39",
+      "age_or_dob": "DOB 12/24/1986; Age 40",
       "charges": [
         "Acts in contempt of court (Bench Warrant; Personal)",
         "Acts in contempt of court (Bench Warrant; Personal)",
@@ -2349,17 +2339,17 @@
       ],
       "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-664629",
       "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:21:05-06:00",
-      "fetched_at": "2026-12-09T12:21:05-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-24T02:09:58-06:00",
+      "fetched_at": "2026-12-24T02:09:58-06:00",
       "subject_number": "46740",
       "photo_date": "10/13/2026 6:54 PM",
       "arresting_or_origin_agency": "Lorain County Sheriff's Office",
       "total_bond": "$0.00",
-      "age_status": "39 as of 2026-12-09 (from DOB)",
+      "age_status": "40 as of 2026-12-24 (from DOB)",
       "first_seen": "2026-12-09",
       "prisoner_type": "Committed",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BUXA, ERICH A",
@@ -2416,7 +2406,7 @@
       "classification": "MINIMUM",
       "age_status": "51 as of 2026-12-23 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "BYRGE, SCARLET ROSE",
@@ -2682,7 +2672,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CAIN, BOBBY R",
@@ -2720,130 +2710,7 @@
       "classification": "MAXIMUM",
       "age_status": "44 as of 2026-12-19 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "full_name": "CALVERT, DONALD WAYNE",
-      "booking_number": "2026-00213338",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 11/09/1969; Age 57",
-      "charges": [
-        "Parole Violation"
-      ],
-      "booking_datetime": "12/18/2026 9:27 AM",
-      "facility_housing": "Lorain County Jail",
-      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52S5DI?type=Full",
-      "prior_bookings": [
-        {
-          "booking_number": "2025-00201790",
-          "booking_datetime": "6/10/2025 6:12 PM",
-          "release_date": "7/15/2025 3:15 AM",
-          "charges": [
-            "Possession of Controlled Substance (Felony 5; Shipped/Returned to ODRC)"
-          ]
-        },
-        {
-          "booking_number": "2024-00190308",
-          "booking_datetime": "1/10/2024 5:17 AM",
-          "release_date": "4/16/2024 5:32 AM",
-          "charges": [
-            "Burglary (Shipped/Returned to ODRC)",
-            "Assault Simple (Misdemeanor 1; Shipped/Returned to ODRC)",
-            "Domestic Violence (Shipped/Returned to ODRC)"
-          ]
-        },
-        {
-          "booking_number": "2023-00189822",
-          "booking_datetime": "12/17/2023 12:09 AM",
-          "release_date": "12/29/2023 1:11 PM",
-          "charges": [
-            "Open Container Prohibited (Bond Posted)",
-            "Drug Paraphernalia (Bond Posted)",
-            "Possession of Controlled Substance (Felony 5; Bond Posted)"
-          ]
-        },
-        {
-          "booking_number": "2022-00179358",
-          "booking_datetime": "9/3/2022 2:22 AM",
-          "release_date": "9/14/2022 3:34 PM",
-          "charges": [
-            "POSSESSION OF DRUGS COCAINE (Felony 1; Bond Posted)"
-          ]
-        },
-        {
-          "booking_number": "2022-00177871",
-          "booking_datetime": "6/30/2022 8:24 PM",
-          "release_date": "7/6/2022 7:11 PM",
-          "charges": [
-            "Acts in contempt of court (Bench Warrant; Bond Posted)"
-          ]
-        },
-        {
-          "booking_number": "2022-00175675",
-          "booking_datetime": "3/20/2022 11:35 PM",
-          "release_date": "3/21/2022 1:38 PM",
-          "charges": [
-            "Burglary (Bond Posted)"
-          ]
-        },
-        {
-          "booking_number": "2020-00164493",
-          "booking_datetime": "6/3/2020 3:31 PM",
-          "release_date": "6/15/2020 11:59 AM",
-          "charges": [
-            "Acts in contempt of court (Bench Warrant; Court ordered release)",
-            "Acts in contempt of court (Bench Warrant; Court ordered release)"
-          ]
-        },
-        {
-          "booking_number": "2020-00163307",
-          "booking_datetime": "3/8/2020 5:24 AM",
-          "release_date": "4/15/2020 10:34 AM",
-          "charges": [
-            "Acts in contempt of court (Bench Warrant; Bond Posted)",
-            "Aggravated Burglary (Bond Posted)"
-          ]
-        },
-        {
-          "booking_number": "2020-00162513",
-          "booking_datetime": "2/4/2020 4:15 AM",
-          "release_date": "2/12/2020 7:09 PM",
-          "charges": [
-            "Drug Paraphernalia (Bond Posted)",
-            "POSSESSION OF DRUGS COCAINE (Felony 1; Bond Posted)"
-          ]
-        },
-        {
-          "booking_number": "2017-00143069",
-          "booking_datetime": "10/23/2017 9:59 PM",
-          "release_date": "11/22/2017 4:48 PM",
-          "charges": [
-            "PROBATION VIOLATION (Bond Posted)",
-            "MOTOR VEHICLE AND MOTORCYCLE BREAKS (Unclassified Misdemeanor; Bond Posted)",
-            "Seat belt violation (Unclassified Misdemeanor; Bond Posted)",
-            "Unsafe vehicle (Unclassified Misdemeanor; Bond Posted)",
-            "Red light/flag on extended loads (Unclassified Misdemeanor; Bond Posted)",
-            "Driving Under Suspension - Points (Bond Posted)",
-            "Possession Drug Abuse Instruments (Bond Posted)",
-            "Contempt of Court (Time Served)",
-            "Assault (Misdemeanor 1; Time Served)"
-          ]
-        }
-      ],
-      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-685450",
-      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-19T02:15:09-06:00",
-      "fetched_at": "2026-12-19T02:15:09-06:00",
-      "subject_number": "70273",
-      "photo_date": "12/18/2026 9:29 AM",
-      "arresting_or_origin_agency": "Lorain County Adult Probation Department",
-      "total_bond": "$0.00",
-      "prisoner_type": "APA Arrest",
-      "classification": "MEDIUM",
-      "age_status": "57 as of 2026-12-19 (from DOB)",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CAMIOLA, ROBERT W",
@@ -2903,7 +2770,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CANTU, DALE E",
@@ -2962,7 +2829,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CARRILLO, DANIEL L",
@@ -2993,35 +2860,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "full_name": "CASTRO, JOSEPH M",
-      "booking_number": "2026-00213395",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 06/10/1992; Age 34",
-      "charges": [
-        "Domestic Violence (Bond Posted)",
-        "Aggravated Menacing (Misdemeanor 1; Bond Posted)"
-      ],
-      "booking_datetime": "12/22/2026 2:21 AM",
-      "facility_housing": "Lorain County Jail",
-      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52S90B?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-722567",
-      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-23T02:16:29-06:00",
-      "fetched_at": "2026-12-23T02:16:29-06:00",
-      "subject_number": "109553",
-      "photo_date": "12/22/2026 10:40 AM",
-      "arresting_or_origin_agency": "Elyria Police Department",
-      "total_bond": "$0.00",
-      "prisoner_type": "New Arrest",
-      "classification": "MEDIUM",
-      "age_status": "34 as of 2026-12-23 (from DOB)",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CHAPMAN, JACOB CARTER",
@@ -3273,7 +3112,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CHAPMAN, ZAYANNA DEONSHAI",
@@ -3359,7 +3198,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CHARLTON, SHANELLE MARIE",
@@ -3400,7 +3239,7 @@
       "classification": "MINIMUM",
       "age_status": "37 as of 2026-12-22 (from DOB)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CHRISTIAN, RAMONE V",
@@ -3479,7 +3318,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CHURCH, JAMAL L",
@@ -3534,7 +3373,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CLAYTON, ANTHONY H",
@@ -3597,7 +3436,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CLUTTER, LOGAN ROBERT",
@@ -3668,7 +3507,7 @@
       "classification": "MEDIUM",
       "age_status": "29 as of 2026-12-22 (from DOB)",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "COFIELD, CHRISTOPHER N",
@@ -3695,7 +3534,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "COLE, JESSE O",
@@ -3733,7 +3572,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Secret Indictment",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "COLE, WILLIAM EDWARD",
@@ -3765,7 +3604,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "COLEGROVE, FOREST R",
@@ -3793,7 +3632,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CONCEPCION, FREDDIE JR. Third",
@@ -3851,7 +3690,7 @@
       "classification": "MAXIMUM",
       "age_status": "22 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CONLEY, NOAH WILLIAM",
@@ -3964,7 +3803,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Committed",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CORBIN, DONOVAN J",
@@ -4169,7 +4008,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CORTEZ-PLAZA, LOURDES",
@@ -4309,7 +4148,7 @@
       "classification": "MEDIUM",
       "age_status": "38 as of 2026-12-22 (from DOB)",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CRASE, SHAWN EDWARD",
@@ -4318,7 +4157,7 @@
       "sex": "Male",
       "age_or_dob": "DOB 09/13/1973; Age 53",
       "charges": [
-        "Acts in contempt of court (Bench Warrant)",
+        "Acts in contempt of court (Bench Warrant; Personal)",
         "Acts in contempt of court (Bench Warrant)"
       ],
       "booking_datetime": "11/21/2026 10:15 PM",
@@ -4364,17 +4203,17 @@
       ],
       "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-759415",
       "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-23T02:17:09-06:00",
-      "fetched_at": "2026-12-23T02:17:09-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-24T02:10:53-06:00",
+      "fetched_at": "2026-12-24T02:10:53-06:00",
       "subject_number": "148429",
       "photo_date": "11/21/2026 10:15 PM",
       "arresting_or_origin_agency": "Lorain County Sheriff's Office",
-      "total_bond": "$1,000.00",
-      "age_status": "53 as of 2026-12-23 (from DOB)",
+      "total_bond": "$0.00",
+      "age_status": "53 as of 2026-12-24 (from DOB)",
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CRUZ, MIREYA YVETTE",
@@ -4400,17 +4239,17 @@
       "prior_bookings": [],
       "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1509110",
       "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:22:05-06:00",
-      "fetched_at": "2026-12-09T12:22:05-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-24T02:10:55-06:00",
+      "fetched_at": "2026-12-24T02:10:55-06:00",
       "subject_number": "545995",
       "photo_date": "11/3/2026 12:02 AM",
       "arresting_or_origin_agency": "Lorain Police Department",
-      "total_bond": "$105,000.00",
-      "age_status": "22 as of 2026-12-09 (from DOB)",
+      "total_bond": "$30,000.00",
+      "age_status": "22 as of 2026-12-24 (from DOB)",
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CRUZ-GONZALEZ, JEAN",
@@ -4457,7 +4296,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CUEVAS, JOSEPH M",
@@ -4541,7 +4380,7 @@
       "classification": "CLASS CONTROL",
       "age_status": "40 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CUMMINGS, WILLIAM C",
@@ -4586,7 +4425,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CUSTIS, KEVIN L",
@@ -4745,7 +4584,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Adult Probation Arrest",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CYRUS, MICHAEL L",
@@ -4773,7 +4612,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "CYRUS, RONALD S",
@@ -4850,7 +4689,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "ADMIN II",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "DARIENZO, KRYSTAL A",
@@ -4907,7 +4746,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "DARR, SARAH ELIZABETH",
@@ -4998,7 +4837,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "DAVIS, CRANDALL E",
@@ -5055,7 +4894,7 @@
       "classification": "MINIMUM",
       "age_status": "49 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "DAVIS, ELONZO D",
@@ -5108,7 +4947,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "DAWSON, MISTY DAWN",
@@ -5164,7 +5003,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "CLASS CONTROL",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "DEWITT, JASON A",
@@ -5201,7 +5040,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Secret Indictment",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "DISANTO, MICHELLE M",
@@ -5272,7 +5111,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "EARL, AVEON A",
@@ -5301,7 +5140,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "EASON, MALAYSIA A",
@@ -5408,7 +5247,7 @@
       "classification": "",
       "age_status": "24 as of 2026-12-23 (from DOB)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "EBLIN, BRIAN T",
@@ -5506,7 +5345,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "ELSLEGER, JOHN MATTHEW",
@@ -5627,7 +5466,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "EPPS, GARY C",
@@ -5667,7 +5506,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "EZELL, REGINALD N",
@@ -5764,7 +5603,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "FAIRLEY, MAURICE D",
@@ -5809,7 +5648,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "FENNELL, ROY L",
@@ -5875,7 +5714,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "FERLAND, RIKKI JEAN",
@@ -5997,7 +5836,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "FIGUEROA-MATIAS, YADIEL J",
@@ -6035,7 +5874,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "FINDLEY, PAUL M",
@@ -6082,7 +5921,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "FISHER, LARRY J Second",
@@ -6546,7 +6385,7 @@
       "classification": "MEDIUM",
       "age_status": "57 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "FITZGERALD, NATHANIEL V Junior",
@@ -6598,34 +6437,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "full_name": "FLEMONS, MARCUS",
-      "booking_number": "2026-00213406",
-      "race": "Black/African American",
-      "sex": "Male",
-      "age_or_dob": "DOB 03/14/1984; Age 42",
-      "charges": [
-        "Hold for Other Agency"
-      ],
-      "booking_datetime": "12/22/2026 5:50 PM",
-      "facility_housing": "Lorain County Jail",
-      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52S9GB?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1618166",
-      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-23T02:18:18-06:00",
-      "fetched_at": "2026-12-23T02:18:18-06:00",
-      "subject_number": "554378",
-      "photo_date": "12/22/2026 6:54 PM",
-      "arresting_or_origin_agency": "Sheffield Village Police Department",
-      "total_bond": "$0.00",
-      "prisoner_type": "Hold for Another Agency",
-      "classification": "MINIMUM",
-      "age_status": "42 as of 2026-12-23 (from DOB)",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "FLORES, AVALON SAPHIRE WILLIAM",
@@ -6734,7 +6546,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "FLORES, RICHARD A",
@@ -6802,7 +6614,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "FLOWERS, JR E",
@@ -6886,7 +6698,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "FOSTER, ADRIAN D",
@@ -6958,7 +6770,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "FOX, AARON DREW",
@@ -6985,7 +6797,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "CLASS CONTROL",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "FREED, DEVON",
@@ -7023,108 +6835,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "full_name": "FRYE, MELONY MARIE",
-      "booking_number": "2026-00213408",
-      "race": "White",
-      "sex": "Female",
-      "age_or_dob": "DOB 10/23/1976; Age 50",
-      "charges": [
-        "Acts in contempt of court (Bench Warrant)"
-      ],
-      "booking_datetime": "12/22/2026 7:47 PM",
-      "facility_housing": "Lorain County Jail",
-      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52S9IZ?type=Full",
-      "prior_bookings": [
-        {
-          "booking_number": "2026-00212104",
-          "booking_datetime": "10/16/2026 1:08 AM",
-          "release_date": "10/22/2026 6:01 PM",
-          "charges": [
-            "Acts in contempt of court (Bench Warrant; Personal)",
-            "Drug Paraphernalia (Personal)",
-            "Illegal Conveyance Weapons, Drugs, Prohibited Items on Grounds (Personal)"
-          ]
-        },
-        {
-          "booking_number": "2026-00206567",
-          "booking_datetime": "2/5/2026 12:01 AM",
-          "release_date": "2/8/2026 7:56 AM",
-          "charges": [
-            "Acts in contempt of court (Bench Warrant; Time Served)"
-          ]
-        },
-        {
-          "booking_number": "2025-00201717",
-          "booking_datetime": "6/6/2025 2:01 PM",
-          "release_date": "6/11/2025 5:11 PM",
-          "charges": [
-            "Acts in contempt of court (Bench Warrant; Personal)",
-            "Acts in contempt of court (Bench Warrant; Personal)"
-          ]
-        },
-        {
-          "booking_number": "2025-00199062",
-          "booking_datetime": "2/8/2025 10:58 AM",
-          "release_date": "2/19/2025 6:53 PM",
-          "charges": [
-            "Acts in contempt of court (Bench Warrant; Personal)",
-            "Acts in contempt of court (Bench Warrant; Court ordered release)",
-            "Acts in contempt of court (Bench Warrant; Court ordered release)"
-          ]
-        },
-        {
-          "booking_number": "2024-00195149",
-          "booking_datetime": "8/11/2024 12:20 PM",
-          "release_date": "8/12/2024 3:44 PM",
-          "charges": [
-            "Possession of Controlled Substance (Felony 5; Personal)"
-          ]
-        },
-        {
-          "booking_number": "2024-00192016",
-          "booking_datetime": "3/22/2024 4:47 PM",
-          "release_date": "3/22/2024 5:55 PM",
-          "charges": [
-            "Assault Simple (Misdemeanor 1; Bond Posted)"
-          ]
-        },
-        {
-          "booking_number": "2023-00182167",
-          "booking_datetime": "1/20/2023 3:55 AM",
-          "release_date": "2/6/2023 10:17 PM",
-          "charges": [
-            "Acts in contempt of court (Bench Warrant; Court ordered release)",
-            "Acts in contempt of court (Bench Warrant; Court ordered release)",
-            "Obstructing Official Business (Court ordered release)",
-            "Theft-All Other (Sentenced)"
-          ]
-        },
-        {
-          "booking_number": "2020-00162509",
-          "booking_datetime": "2/4/2020 2:24 AM",
-          "release_date": "3/19/2020 7:16 PM",
-          "charges": [
-            "Acts in contempt of court (Bench Warrant; Court ordered release)",
-            "Acts in contempt of court (Bench Warrant; Court ordered release)"
-          ]
-        }
-      ],
-      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-630551",
-      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-23T02:18:36-06:00",
-      "fetched_at": "2026-12-23T02:18:36-06:00",
-      "subject_number": "6910",
-      "photo_date": "12/22/2026 8:28 PM",
-      "arresting_or_origin_agency": "Elyria Police Department",
-      "total_bond": "$0.00",
-      "prisoner_type": "Warrant",
-      "classification": "MINIMUM",
-      "age_status": "50 as of 2026-12-23 (from DOB)",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "GADDY, WILLIE",
@@ -7151,7 +6862,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "GAUSE, EVAN MICHAEL",
@@ -7328,7 +7039,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "GAUSE, JAMES H Third",
@@ -7507,7 +7218,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "GIBBONS, ALEXANDER",
@@ -7539,7 +7250,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "GIBBS, TYREE JARELL",
@@ -7699,7 +7410,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "GLINSEY, MAURICE",
@@ -7727,7 +7438,7 @@
       "classification": "MEDIUM",
       "age_status": "20 as of 2026-12-23 (from DOB)",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "GLOVER, JOHN PAUL Second",
@@ -8020,7 +7731,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "GREEN, KEEON AUGUSTUS SUNIL",
@@ -8165,7 +7876,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "GREEN, MESSIAH",
@@ -8194,7 +7905,7 @@
       "classification": "CLASS CONTROL",
       "age_status": "18 as of 2026-12-19 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HAIRSTON, RAYMOND M",
@@ -8267,7 +7978,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HALL, ALBERT S",
@@ -8306,7 +8017,7 @@
       "classification": "MINIMUM",
       "age_status": "51 as of 2026-12-19 (from DOB)",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HALL, BRYAN",
@@ -8346,7 +8057,60 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
+    },
+    {
+      "full_name": "HARMON, MELISSA R",
+      "booking_number": "2026-00213424",
+      "race": "White",
+      "sex": "Female",
+      "age_or_dob": "DOB 08/10/1979; Age 47",
+      "charges": [
+        "Acts in contempt of court (Bench Warrant)"
+      ],
+      "booking_datetime": "12/23/2026 7:02 PM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SACN?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2024-00195346",
+          "booking_datetime": "8/20/2024 7:55 PM",
+          "release_date": "8/21/2024 7:01 PM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2022-00180892",
+          "booking_datetime": "11/17/2022 8:17 PM",
+          "release_date": "11/18/2022 1:28 PM",
+          "charges": [
+            "Domestic Violence (Personal)",
+            "Acts in contempt of court (Bench Warrant; Court ordered release)"
+          ]
+        },
+        {
+          "booking_number": "2021-00168094",
+          "booking_datetime": "1/18/2021 11:17 PM",
+          "release_date": "1/26/2021 3:28 PM",
+          "charges": [
+            "Grand Theft of a Motor Vehicle (Bond Posted)"
+          ]
+        }
+      ],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-639895",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-24T02:12:48-06:00",
+      "fetched_at": "2026-12-24T02:12:48-06:00",
+      "subject_number": "17825",
+      "photo_date": "12/23/2026 8:31 PM",
+      "arresting_or_origin_agency": "Lorain Police Department",
+      "total_bond": "$2,500.00",
+      "prisoner_type": "Warrant",
+      "classification": "MAXIMUM",
+      "age_status": "47 as of 2026-12-24 (from DOB)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HARRIS, TONY LEON",
@@ -8571,7 +8335,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HASSAN, HASSAN ALIOE",
@@ -8626,7 +8390,7 @@
       "classification": "MINIMUM",
       "age_status": "31 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HATFIELD, JORDAN",
@@ -8671,7 +8435,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HAYES, SYLVESTER N",
@@ -8827,7 +8591,34 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
+    },
+    {
+      "full_name": "HEADE, BRIANNA D",
+      "booking_number": "2026-00213416",
+      "race": "Black/African American",
+      "sex": "Female",
+      "age_or_dob": "DOB 06/27/1994; Age 32",
+      "charges": [
+        "Disrupting Public Service"
+      ],
+      "booking_datetime": "12/23/2026 5:22 AM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52S9TR?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1618213",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-24T02:13:01-06:00",
+      "fetched_at": "2026-12-24T02:13:01-06:00",
+      "subject_number": "554381",
+      "photo_date": "12/23/2026 8:07 AM",
+      "arresting_or_origin_agency": "Lorain Police Department",
+      "total_bond": "$5,000.00",
+      "prisoner_type": "New Arrest",
+      "classification": "MINIMUM",
+      "age_status": "32 as of 2026-12-24 (from DOB)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HEISLER, SCOTT JAMES",
@@ -8916,7 +8707,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HERSHEY, BRIAN J",
@@ -9006,69 +8797,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "full_name": "HICKS, DION TIMOTHY",
-      "booking_number": "2026-00213376",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 09/02/1964; Age 62",
-      "charges": [
-        "Failure to Control - Weaving Course (Minor Misdemeanor)",
-        "Open Container",
-        "DRIVING UNDER OVI SUSPENSION (Misdemeanor 1)",
-        "OVI - CURRENT REFUSAL - PREVIOUS OVI WITHIN 20 YEARS",
-        "OVI"
-      ],
-      "booking_datetime": "12/20/2026 10:07 AM",
-      "facility_housing": "Lorain County Jail",
-      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52S70J?type=Full",
-      "prior_bookings": [
-        {
-          "booking_number": "2018-00150006",
-          "booking_datetime": "8/14/2018 2:01 PM",
-          "release_date": "9/4/2018 9:04 AM",
-          "charges": [
-            "PROBATION VIOLATION (Personal)",
-            "PROBATION VIOLATION (Personal)"
-          ]
-        },
-        {
-          "booking_number": "2017-00140083",
-          "booking_datetime": "6/20/2017 7:52 PM",
-          "release_date": "7/28/2017 9:44 AM",
-          "charges": [
-            "OVI (Time Served)",
-            "Driving Under Suspension - All Other Suspensions (Time Served)"
-          ]
-        },
-        {
-          "booking_number": "2016-00135872",
-          "booking_datetime": "12/12/2016 2:52 AM",
-          "release_date": "3/14/2017 7:11 AM",
-          "charges": [
-            "Acts in contempt of court (Bench Warrant; Shipped/Returned to ODRC)",
-            "Failure to Control; Weaving; Full Time & Attention (Shipped/Returned to ODRC)",
-            "Implied consent to test (Shipped/Returned to ODRC)",
-            "DRIVING UNDER OVI SUSPENSION (Misdemeanor 1; Shipped/Returned to ODRC)",
-            "OVI - UNDER THE INFLUENCE (Shipped/Returned to ODRC)"
-          ]
-        }
-      ],
-      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-625401",
-      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-22T02:22:17-06:00",
-      "fetched_at": "2026-12-22T02:22:17-06:00",
-      "subject_number": "1939",
-      "photo_date": "12/20/2026 11:33 AM",
-      "arresting_or_origin_agency": "Lorain County Sheriff's Office",
-      "total_bond": "$0.00",
-      "prisoner_type": "New Arrest",
-      "classification": "MINIMUM",
-      "age_status": "62 as of 2026-12-22 (from DOB)",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HIDALGO, ALEXANDRA M",
@@ -9119,7 +8848,7 @@
       "classification": "MEDIUM",
       "age_status": "44 as of 2026-12-19 (from DOB)",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HILL, DOMINIQUE C",
@@ -9331,7 +9060,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HINES, LAMONT LAVELL Junior",
@@ -9636,7 +9365,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HINTZ, ENRIQUE S M",
@@ -9704,7 +9433,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HOLLER, DENNIS W",
@@ -9733,7 +9462,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HOLLIS-HENRY, DARIUS DENZELL",
@@ -9847,7 +9576,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HOPKINS, EDWARD C",
@@ -9935,7 +9664,7 @@
       "classification": "MAXIMUM",
       "age_status": "44 as of 2026-12-23 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HUNTER, ADAM L",
@@ -10012,7 +9741,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "HYDE, ANTONIO E",
@@ -10049,7 +9778,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "ISLAM, MALIK H",
@@ -10116,7 +9845,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "ISOM, JEFFREY D",
@@ -10368,7 +10097,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "JACK, TAVIO",
@@ -10411,7 +10140,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "JACKSON, CAMERON WILLIS",
@@ -10498,7 +10227,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "JACKSON, CLINT D",
@@ -10620,7 +10349,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "JACKSON, JERMAINE M Junior",
@@ -10749,7 +10478,45 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "CLASS CONTROL",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
+    },
+    {
+      "full_name": "JACKSON, MALIK HASSAN",
+      "booking_number": "2026-00213430",
+      "race": "Black/African American",
+      "sex": "Male",
+      "age_or_dob": "DOB 05/11/1998; Age 28",
+      "charges": [
+        "Obstructing Official Business",
+        "Acts in contempt of court (Bench Warrant)"
+      ],
+      "booking_datetime": "12/24/2026 1:53 AM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SAI0?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2017-00138329",
+          "booking_datetime": "4/3/2017 5:35 AM",
+          "release_date": "4/3/2017 11:26 AM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Court ordered release)",
+            "Acts in contempt of court (Bench Warrant; Court ordered release)"
+          ]
+        }
+      ],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-779130",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-24T02:13:46-06:00",
+      "fetched_at": "2026-12-24T02:13:46-06:00",
+      "subject_number": "500696",
+      "photo_date": "12/24/2026 2:37 AM",
+      "arresting_or_origin_agency": "Avon Police Department",
+      "total_bond": "$1,750.00",
+      "prisoner_type": "Warrant",
+      "classification": "MINIMUM",
+      "age_status": "28 as of 2026-12-24 (from DOB)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "JENKINS, ADAM P",
@@ -10835,7 +10602,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "JOHNSON, DEMAREON O",
@@ -10855,17 +10622,17 @@
       "prior_bookings": [],
       "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1613906",
       "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-23T02:20:06-06:00",
-      "fetched_at": "2026-12-23T02:20:06-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-24T02:13:51-06:00",
+      "fetched_at": "2026-12-24T02:13:51-06:00",
       "subject_number": "553968",
       "photo_date": "11/21/2026 8:07 AM",
       "arresting_or_origin_agency": "Lorain Police Department",
-      "total_bond": "$100,000.00",
-      "age_status": "23 as of 2026-12-23 (from DOB)",
+      "total_bond": "$250,000.00",
+      "age_status": "23 as of 2026-12-24 (from DOB)",
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "JOHNSON, JORDAN ALLEN",
@@ -11040,7 +10807,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Borrowed Inmate",
       "classification": "CLASS CONTROL",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "JOHNSON, MONTANA M",
@@ -11056,7 +10823,7 @@
       ],
       "booking_datetime": "12/23/2026 2:31 AM",
       "facility_housing": "Lorain County Jail",
-      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C51V56D?type=Full",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52S9XZ?type=Full",
       "prior_bookings": [
         {
           "booking_number": "2023-00184647",
@@ -11126,17 +10893,17 @@
       ],
       "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1100197",
       "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-23T02:20:11-06:00",
-      "fetched_at": "2026-12-23T02:20:11-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-24T02:13:56-06:00",
+      "fetched_at": "2026-12-24T02:13:56-06:00",
       "subject_number": "516465",
-      "photo_date": "5/4/2023 11:31 PM",
+      "photo_date": "12/23/2026 10:30 AM",
       "arresting_or_origin_agency": "Elyria Police Department",
-      "total_bond": "$0.00",
+      "total_bond": "$500,000.00",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "age_status": "31 as of 2026-12-23 (from DOB)",
+      "age_status": "31 as of 2026-12-24 (from DOB)",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "JOHNSON, VICTOR",
@@ -11163,7 +10930,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "JONES, DANIEL",
@@ -11201,7 +10968,111 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
+    },
+    {
+      "full_name": "JONES, DYLAN MATTHEW",
+      "booking_number": "2026-00213415",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 10/25/1994; Age 32",
+      "charges": [
+        "Acts in contempt of court (Bench Warrant; Court ordered release)",
+        "Possession of Controlled Substance (Felony 5; Personal)",
+        "Acts in contempt of court (Bench Warrant)",
+        "Acts in contempt of court (Bench Warrant)",
+        "Acts in contempt of court (Bench Warrant)",
+        "Burglary",
+        "Acts in contempt of court (Bench Warrant; Personal)"
+      ],
+      "booking_datetime": "12/23/2026 4:44 AM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52S9PE?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2023-00187241",
+          "booking_datetime": "8/20/2023 1:49 AM",
+          "release_date": "8/25/2023 3:20 PM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Bond Posted)",
+            "Acts in contempt of court (Bench Warrant; Time Served)"
+          ]
+        },
+        {
+          "booking_number": "2023-00186769",
+          "booking_datetime": "7/30/2023 7:42 AM",
+          "release_date": "8/2/2023 6:18 PM",
+          "charges": [
+            "Display of License Plates (Minor Misdemeanor; Personal)",
+            "Driving Under Suspension - All Other Suspensions (Personal)",
+            "Obstructing Official Business (Personal)",
+            "Drug Paraphernalia (Personal)",
+            "Possession of Controlled Substance (Felony 5; Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2023-00185420",
+          "booking_datetime": "6/3/2023 7:08 PM",
+          "release_date": "7/13/2023 9:46 AM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Bond Posted)",
+            "Drug Paraphernalia (Bond Posted)",
+            "Possession of Controlled Substance (Felony 5; Bond Posted)",
+            "Aggravated Menacing (Misdemeanor 1; Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2023-00184908",
+          "booking_datetime": "5/14/2023 10:00 AM",
+          "release_date": "5/15/2023 8:32 PM",
+          "charges": [
+            "Drug Paraphernalia (Bond Posted)",
+            "Assault Simple (Misdemeanor 1; Bond Posted)",
+            "Possession of Controlled Substance (Felony 5; Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2023-00183783",
+          "booking_datetime": "3/29/2023 7:11 PM",
+          "release_date": "3/29/2023 8:44 PM",
+          "charges": [
+            "Aggravated Menacing (Misdemeanor 1; Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2023-00182466",
+          "booking_datetime": "2/1/2023 7:03 AM",
+          "release_date": "2/22/2023 2:01 PM",
+          "charges": [
+            "Drug Paraphenalia (Bond Posted)",
+            "Compliance with Lawful Order of Police Officer / Fleeing (Bond Posted)",
+            "Possession of Controlled Substance (Felony 5; Personal)"
+          ]
+        },
+        {
+          "booking_number": "2022-00180970",
+          "booking_datetime": "11/22/2022 7:14 PM",
+          "release_date": "11/23/2022 4:28 PM",
+          "charges": [
+            "Obstructing Official Business (Bond Posted)",
+            "Assault Simple (Misdemeanor 1; Bond Posted)",
+            "Domestic Violence (Bond Posted)"
+          ]
+        }
+      ],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-678451",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-24T02:14:03-06:00",
+      "fetched_at": "2026-12-24T02:14:03-06:00",
+      "subject_number": "62741",
+      "photo_date": "12/23/2026 4:41 AM",
+      "arresting_or_origin_agency": "Amherst Police Department, Elyria Police Department, Lorain County Sheriff's Office",
+      "total_bond": "$75,000.00",
+      "prisoner_type": "Warrant",
+      "classification": "MEDIUM",
+      "age_status": "32 as of 2026-12-24 (from DOB)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "JORDAN, KENNETH",
@@ -11228,7 +11099,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "JORDAN, TREYVIONE",
@@ -11266,7 +11137,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "KILEY, JAMES F",
@@ -11313,7 +11184,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "KING, DELAWRENCE A",
@@ -11366,7 +11237,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "KING, KNOWLEDGE RAYSHAWN",
@@ -11465,7 +11336,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "KINNEY, TYRELL JAMAR",
@@ -11626,7 +11497,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "KLINKIEWICZ, TIFFANY L",
@@ -11671,7 +11542,7 @@
       "classification": "MINIMUM",
       "age_status": "50 as of 2026-12-14 (from DOB)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "KOVACH, JEFFERY L",
@@ -11836,7 +11707,7 @@
       "classification": "MEDIUM",
       "age_status": "27 as of 2026-12-23 (from DOB)",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "KROCHMALNY, ELIZABETH A",
@@ -11899,7 +11770,7 @@
       "classification": "CLASS CONTROL",
       "age_status": "47 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "KUDELA, TANYA M",
@@ -11971,7 +11842,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "LANE, KASIN R",
@@ -12063,7 +11934,7 @@
       "classification": "MEDIUM",
       "age_status": "27 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "LANG, LUKE D",
@@ -12128,7 +11999,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "LANGDON, CODY",
@@ -12199,7 +12070,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "LAWHORN, SABRINA N",
@@ -12299,7 +12170,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "LAWRENCE, DEZMON DEANDRAY",
@@ -12571,7 +12442,7 @@
       "classification": "MAXIMUM",
       "age_status": "44 as of 2026-12-19 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "LEE, ANDRE'DONTE R",
@@ -12645,7 +12516,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "LEE, ZACHARY M",
@@ -12707,7 +12578,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "LEONE, GABRIEL C",
@@ -12737,7 +12608,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "LESURE, JAQUEZ F",
@@ -12766,7 +12637,7 @@
       "classification": "MINIMUM",
       "age_status": "19 as of 2026-12-22 (from DOB)",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "LEUSZLER, DAVID SCOTT",
@@ -12808,134 +12679,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Secret Indictment",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "full_name": "LOPEZ, MICHAEL JOHN Senior",
-      "booking_number": "2026-00213386",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 11/25/1973; Age 53",
-      "charges": [
-        "Drug Paraphernalia",
-        "Acts in contempt of court (Bench Warrant)",
-        "Drug Paraphernalia (Personal)",
-        "Possession of Controlled Substance (Felony 5; Personal)"
-      ],
-      "booking_datetime": "12/21/2026 3:38 AM",
-      "facility_housing": "Lorain County Jail",
-      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52S8GV?type=Full",
-      "prior_bookings": [
-        {
-          "booking_number": "2026-00212353",
-          "booking_datetime": "10/29/2026 11:11 AM",
-          "release_date": "11/2/2026 7:46 PM",
-          "charges": [
-            "Drug Paraphernalia (Bond Posted)",
-            "POSSESSION OF DRUGS COCAINE (Felony 1; Bond Posted)"
-          ]
-        },
-        {
-          "booking_number": "2024-00196976",
-          "booking_datetime": "10/30/2024 5:49 PM",
-          "release_date": "10/31/2024 11:33 AM",
-          "charges": [
-            "Acts in contempt of court (Bench Warrant; Bond Posted)"
-          ]
-        },
-        {
-          "booking_number": "2024-00192551",
-          "booking_datetime": "4/15/2024 1:17 AM",
-          "release_date": "7/17/2024 5:07 PM",
-          "charges": [
-            "Theft-All Other (Bond Posted)",
-            "Acts in contempt of court (Bench Warrant; Time Served)"
-          ]
-        },
-        {
-          "booking_number": "2021-00173306",
-          "booking_datetime": "11/8/2021 5:10 PM",
-          "release_date": "11/30/2021 9:56 AM",
-          "charges": [
-            "PROBATION VIOLATION (Personal)"
-          ]
-        },
-        {
-          "booking_number": "2021-00171475",
-          "booking_datetime": "7/26/2021 6:06 PM",
-          "release_date": "7/29/2021 3:24 PM",
-          "charges": [
-            "Acts in contempt of court (Bench Warrant; Personal)"
-          ]
-        },
-        {
-          "booking_number": "2021-00170518",
-          "booking_datetime": "6/9/2021 4:59 PM",
-          "release_date": "6/13/2021 8:38 AM",
-          "charges": [
-            "Acts in contempt of court (Bench Warrant; Court ordered release)"
-          ]
-        },
-        {
-          "booking_number": "2019-00161499",
-          "booking_datetime": "12/19/2019 5:05 PM",
-          "release_date": "1/9/2020 11:02 AM",
-          "charges": [
-            "PROBATION VIOLATION (Bond Posted)"
-          ]
-        },
-        {
-          "booking_number": "2019-00157461",
-          "booking_datetime": "6/28/2019 4:46 PM",
-          "release_date": "8/21/2019 7:17 AM",
-          "charges": [
-            "PROBATION VIOLATION (Time Served)"
-          ]
-        },
-        {
-          "booking_number": "2019-00154979",
-          "booking_datetime": "3/18/2019 9:49 PM",
-          "release_date": "3/20/2019 1:01 PM",
-          "charges": [
-            "Theft-All Other (Released to Other Agency)"
-          ]
-        },
-        {
-          "booking_number": "2018-00152855",
-          "booking_datetime": "12/13/2018 2:24 AM",
-          "release_date": "2/4/2019 4:18 PM",
-          "charges": [
-            "Theft-All Other (Bond Posted)",
-            "FAILURE TO DISCLOSE PERSONAL INFORMATION (Personal)",
-            "Obstructing Official Business (Personal)",
-            "Making False Alarms (Personal)",
-            "Theft-All Other (Personal)"
-          ]
-        },
-        {
-          "booking_number": "2017-00143316",
-          "booking_datetime": "11/2/2017 11:49 PM",
-          "release_date": "2/21/2018 5:57 PM",
-          "charges": [
-            "Nonsupport of Dependents (Court ordered release)",
-            "Possessing Criminal Tools (Time Served)",
-            "Breaking and Entering (Time Served)"
-          ]
-        }
-      ],
-      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-687684",
-      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-22T02:24:14-06:00",
-      "fetched_at": "2026-12-22T02:24:14-06:00",
-      "subject_number": "72630",
-      "photo_date": "12/21/2026 10:02 PM",
-      "arresting_or_origin_agency": "Elyria Police Department",
-      "total_bond": "$10,000.00",
-      "prisoner_type": "New Arrest",
-      "classification": "MAXIMUM",
-      "age_status": "53 as of 2026-12-22 (from DOB)",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "LOPEZ, RAUL A Junior",
@@ -12996,36 +12740,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "full_name": "LOPEZ-CRUZ, APOLINAR",
-      "booking_number": "2026-00213335",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 01/22/1994; Age 32",
-      "charges": [
-        "Operating a motor vehicle without a valid license. (Bond Posted)",
-        "Certain Acts Prohibited (Misdemeanor 1; Bond Posted)",
-        "Forgery"
-      ],
-      "booking_datetime": "12/18/2026 1:21 AM",
-      "facility_housing": "Lorain County Jail",
-      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52S57B?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1617520",
-      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-19T02:20:25-06:00",
-      "fetched_at": "2026-12-19T02:20:25-06:00",
-      "subject_number": "554309",
-      "photo_date": "12/18/2026 2:59 AM",
-      "arresting_or_origin_agency": "North Ridgeville Police Department",
-      "total_bond": "$10,000.00",
-      "prisoner_type": "New Arrest",
-      "classification": "MINIMUM",
-      "age_status": "32 as of 2026-12-19 (from DOB)",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "LOPEZ-HANCE, JONATHAN",
@@ -13096,7 +12811,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "LUCERO, RAYMOND",
@@ -13124,7 +12839,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "LUCKEY, JEROME ALLEN",
@@ -13164,7 +12879,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Secret Indictment",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MAKUCH, MATTHEW A",
@@ -13282,7 +12997,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MALONE, MARIAH CHRISTINE",
@@ -13377,7 +13092,100 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
+    },
+    {
+      "full_name": "MALONE, WILLIAM T Senior",
+      "booking_number": "2026-00213420",
+      "race": "Black/African American",
+      "sex": "Male",
+      "age_or_dob": "DOB 10/15/1972; Age 54",
+      "charges": [
+        "Domestic Violence"
+      ],
+      "booking_datetime": "12/23/2026 4:27 PM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SA99?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2023-00185546",
+          "booking_datetime": "6/9/2023 12:12 AM",
+          "release_date": "6/9/2023 9:33 AM",
+          "charges": [
+            "Possessing Criminal Tools (Bond Posted)",
+            "Possession of Controlled Substance (Felony 5; Bond Posted)",
+            "Trafficking in Drugs (Bond Posted)",
+            "Possession of Controlled Substance (Felony 5; Bond Posted)",
+            "Trafficking in Drugs (Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2020-00164178",
+          "booking_datetime": "5/14/2020 3:19 PM",
+          "release_date": "7/3/2020 4:20 PM",
+          "charges": [
+            "Trafficking in Drugs (Bond Posted)",
+            "Felonious Assault (Personal)",
+            "Domestic Violence (Personal)"
+          ]
+        },
+        {
+          "booking_number": "2020-00163011",
+          "booking_datetime": "2/25/2020 3:11 AM",
+          "release_date": "2/25/2020 3:10 PM",
+          "charges": [
+            "Possession of Controlled Substance (Felony 5; Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2018-00152700",
+          "booking_datetime": "12/5/2018 12:51 PM",
+          "release_date": "12/5/2018 1:36 PM",
+          "charges": [
+            "Possessing Criminal Tools (Bond Posted)",
+            "Trafficking in Drugs (Bond Posted)",
+            "Trafficking in Drugs (Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2018-00151718",
+          "booking_datetime": "10/20/2018 1:49 AM",
+          "release_date": "10/24/2018 10:21 AM",
+          "charges": [
+            "TRAFFICKING IN DRUGS-CONTAINING COCAINE (Felony 1; Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2018-00149579",
+          "booking_datetime": "7/27/2018 12:37 PM",
+          "release_date": "7/31/2018 4:44 PM",
+          "charges": [
+            "Trafficking in Drugs (Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2017-00140770",
+          "booking_datetime": "7/18/2017 4:37 PM",
+          "release_date": "7/18/2017 6:21 PM",
+          "charges": [
+            "Assault Simple (Misdemeanor 1; Court ordered release)",
+            "AGGRAVATED RIOT (Court ordered release)"
+          ]
+        }
+      ],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-624956",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-24T02:15:11-06:00",
+      "fetched_at": "2026-12-24T02:15:11-06:00",
+      "subject_number": "1439",
+      "photo_date": "12/23/2026 5:32 PM",
+      "arresting_or_origin_agency": "Lorain Police Department",
+      "total_bond": "$0.00",
+      "prisoner_type": "New Arrest",
+      "classification": "MEDIUM",
+      "age_status": "54 as of 2026-12-24 (from DOB)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MANN, DAIJON",
@@ -13424,7 +13232,7 @@
       "classification": "MAXIMUM",
       "age_status": "27 as of 2026-12-23 (from DOB)",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MARCIAL, XAVIER A",
@@ -13452,7 +13260,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MARTIN, JENNIFER G",
@@ -13492,7 +13300,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Secret Indictment",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MARTIN, MARCEL L",
@@ -13525,7 +13333,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MARTIN, SAMUEL LEMAR",
@@ -13580,7 +13388,7 @@
       "classification": "MEDIUM",
       "age_status": "29 as of 2026-12-23 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MASON, DOMINIC KEITH",
@@ -13647,7 +13455,7 @@
       "classification": "MAXIMUM",
       "age_status": "39 as of 2026-12-22 (from DOB)",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MATTHEWS, JIMMY RODGER",
@@ -13770,7 +13578,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "CLASS CONTROL",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MAYER, ANGELA",
@@ -13798,7 +13606,7 @@
       "classification": "MEDIUM",
       "age_status": "55 as of 2026-12-19 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MCAREAVEY, BRANDEE S",
@@ -13903,7 +13711,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MCCALLISTER, BRIAN",
@@ -13933,7 +13741,7 @@
       "classification": "MINIMUM",
       "age_status": "26 as of 2026-12-22 (from DOB)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MCCONNELL, LOGAN P",
@@ -14017,7 +13825,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MCCULLUM, JERMAINE E Junior",
@@ -14121,7 +13929,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MCLEMORE, MANUEL S",
@@ -14187,7 +13995,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MCVETTA, JEFFREY ROGER",
@@ -14243,7 +14051,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MCWILLIAMS-SMITH, JAYMIR",
@@ -14272,7 +14080,7 @@
       "classification": "MEDIUM",
       "age_status": "18 as of 2026-12-22 (from DOB)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MEANOR, ROBERT W",
@@ -14308,7 +14116,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Committed",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MEEKS, DAVID XAZIAR",
@@ -14396,7 +14204,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MENDEZ, EDVIN",
@@ -14424,7 +14232,7 @@
       "classification": "MINIMUM",
       "age_status": "32 as of 2026-12-19 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MILLER, CLAY A",
@@ -14626,7 +14434,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Adult Probation Arrest",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MITCHELL, EDWIN GREGORY Junior",
@@ -14750,7 +14558,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MOLINA, JOEL F",
@@ -14855,7 +14663,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MONTICUE, ANTONIO MIGUEL",
@@ -15004,7 +14812,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MOON, JA'QUON R",
@@ -15105,7 +14913,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MORALES-ARROYO, LUIS ANTONIO",
@@ -15215,7 +15023,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MORROW, TRISHA LYNN",
@@ -15439,7 +15247,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "MUCHA, AUSTIN SCOTT",
@@ -15553,7 +15361,7 @@
       "classification": "MAXIMUM",
       "age_status": "26 as of 2026-12-19 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "NEAL, WILLIAM L",
@@ -15590,7 +15398,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "NEAL-MARTIN, MICHELLE M",
@@ -15646,7 +15454,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "NIEVES, DAVID",
@@ -15686,7 +15494,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Secret Indictment",
       "classification": "CLASS CONTROL",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "NIEVES, SAMUEL J",
@@ -15742,7 +15550,7 @@
       "classification": "MEDIUM",
       "age_status": "43 as of 2026-12-19 (from DOB)",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "NOEL, EARL STANLEY",
@@ -16106,7 +15914,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "NOEL, TREVON LAMAR",
@@ -16208,7 +16016,7 @@
       "classification": "MINIMUM",
       "age_status": "29 as of 2026-12-22 (from DOB)",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "O'CONNOR, DEVIN G",
@@ -16254,7 +16062,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "CLASS CONTROL",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "OLIVER, RICHARD L Junior",
@@ -16376,35 +16184,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "full_name": "ORR, JAVON D",
-      "booking_number": "2026-00213362",
-      "race": "Black/African American",
-      "sex": "Male",
-      "age_or_dob": "DOB 08/07/2008; Age 18",
-      "charges": [
-        "Aggravated Menacing (Misdemeanor 1)",
-        "Domestic Violence (Personal)"
-      ],
-      "booking_datetime": "12/20/2026 12:00 AM",
-      "facility_housing": "Lorain County Jail",
-      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52S6S2?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1617749",
-      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-22T02:25:57-06:00",
-      "fetched_at": "2026-12-22T02:25:57-06:00",
-      "subject_number": "554327",
-      "photo_date": "12/20/2026 2:26 AM",
-      "arresting_or_origin_agency": "Elyria Police Department",
-      "total_bond": "$10,000.00",
-      "prisoner_type": "New Arrest",
-      "classification": "MINIMUM",
-      "age_status": "18 as of 2026-12-22 (from DOB)",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "ORTIZ, EDDIE A",
@@ -16581,7 +16361,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "ORTIZ, STUART P",
@@ -16627,7 +16407,7 @@
       "classification": "MAXIMUM",
       "age_status": "43 as of 2026-12-19 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "OWENS, ANTHONY L",
@@ -16666,7 +16446,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "PARTIN, JASON DWAYNE",
@@ -16714,7 +16494,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "PATFIELD, NATHAN CHARLES",
@@ -16774,7 +16554,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "PATFIELD-BRIGGS, CORY A",
@@ -16898,7 +16678,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "PENNINGTON, JAMES ROBERT",
@@ -16944,7 +16724,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "PEREZ, JOMAR ALEXIS",
@@ -17004,7 +16784,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "CLASS CONTROL",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "PEREZ, REYNOSO",
@@ -17032,7 +16812,7 @@
       "classification": "MINIMUM",
       "age_status": "30 as of 2026-12-19 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "PERRY, RASHAD",
@@ -17064,7 +16844,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "PETTRY, BRANDON M",
@@ -17144,7 +16924,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Borrowed Inmate",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "PHILLIPS, CARLTON R",
@@ -17191,7 +16971,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "PHIPPS, KENNY",
@@ -17243,7 +17023,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "PRICE, VERMAN",
@@ -17300,7 +17080,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Commitment",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "PRIMM, MILEEK D",
@@ -17357,7 +17137,7 @@
       "classification": "MINIMUM",
       "age_status": "28 as of 2026-12-19 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "PRUITT, RAYFIELD M",
@@ -17421,7 +17201,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "RATLIFF, LISA M",
@@ -17477,7 +17257,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "REBOK, JOHN J Junior",
@@ -17536,7 +17316,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "RECKER, ADRIAN D",
@@ -17573,7 +17353,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "REYES, KAITLYN",
@@ -17635,7 +17415,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "REYNA, JAVIANNA C",
@@ -17731,7 +17511,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "RIGGINS, CHARLES J Junior",
@@ -17740,12 +17520,13 @@
       "sex": "Male",
       "age_or_dob": "DOB 10/03/1997; Age 29",
       "charges": [
+        "PROBATION VIOLATION",
         "Violation of Protection Order",
         "Domestic Violence"
       ],
       "booking_datetime": "12/23/2026 12:09 AM",
       "facility_housing": "Lorain County Jail",
-      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52FIWU?type=Full",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52S9V9?type=Full",
       "prior_bookings": [
         {
           "booking_number": "2025-00202726",
@@ -17854,17 +17635,17 @@
       ],
       "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1001088",
       "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-23T02:23:49-06:00",
-      "fetched_at": "2026-12-23T02:23:49-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-24T02:17:31-06:00",
+      "fetched_at": "2026-12-24T02:17:31-06:00",
       "subject_number": "510613",
-      "photo_date": "7/24/2025 4:45 PM",
+      "photo_date": "12/23/2026 8:48 AM",
       "arresting_or_origin_agency": "Lorain Police Department",
-      "total_bond": "$0.00",
+      "total_bond": "$75,000.00",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "age_status": "29 as of 2026-12-23 (from DOB)",
+      "age_status": "29 as of 2026-12-24 (from DOB)",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "RILEY, JULIUS",
@@ -17891,7 +17672,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "RIOS, EDUARDO J",
@@ -17920,7 +17701,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "RIVERA, ALBERTO",
@@ -18008,7 +17789,7 @@
       "classification": "MINIMUM",
       "age_status": "47 as of 2026-12-19 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "RIVERA, FRANCISCO  Fourth",
@@ -18109,7 +17890,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "RIVERA-BOONE, TYRA NICOLE",
@@ -18197,7 +17978,7 @@
       "classification": "MINIMUM",
       "age_status": "31 as of 2026-12-22 (from DOB)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "RIVERS, ISRAEL ARMONTI",
@@ -18228,7 +18009,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "ROBBINS, CODY JAMES",
@@ -18270,44 +18051,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "full_name": "ROBINSON, SHAKYRA M",
-      "booking_number": "2026-00213404",
-      "race": "Black/African American",
-      "sex": "Female",
-      "age_or_dob": "DOB 03/24/1988; Age 38",
-      "charges": [
-        "Domestic Violence"
-      ],
-      "booking_datetime": "12/22/2026 3:48 PM",
-      "facility_housing": "Lorain County Jail",
-      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52S9JS?type=Full",
-      "prior_bookings": [
-        {
-          "booking_number": "2021-00171522",
-          "booking_datetime": "7/28/2021 11:07 AM",
-          "release_date": "7/28/2021 12:41 PM",
-          "charges": [
-            "Nonsupport of Dependents (Bond Posted)",
-            "Nonsupport of Dependents (Bond Posted)"
-          ]
-        }
-      ],
-      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-694860",
-      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-23T02:24:09-06:00",
-      "fetched_at": "2026-12-23T02:24:09-06:00",
-      "subject_number": "80216",
-      "photo_date": "12/22/2026 9:05 PM",
-      "arresting_or_origin_agency": "Lorain Police Department",
-      "total_bond": "$0.00",
-      "prisoner_type": "New Arrest",
-      "classification": "MINIMUM",
-      "age_status": "38 as of 2026-12-23 (from DOB)",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "RODRIGUEZ, JOSUE R",
@@ -18362,7 +18106,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "CLASS CONTROL",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "RODRIGUEZ, JUAN A",
@@ -18397,7 +18141,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Secret Indictment",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "ROMES, BRANDON LEE",
@@ -18517,97 +18261,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "full_name": "ROSEMARK, BENJAMIN W",
-      "booking_number": "2026-00213330",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 10/02/1992; Age 34",
-      "charges": [
-        "Acts in contempt of court (Bench Warrant)"
-      ],
-      "booking_datetime": "12/17/2026 11:39 PM",
-      "facility_housing": "Lorain County Jail",
-      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52S56F?type=Full",
-      "prior_bookings": [
-        {
-          "booking_number": "2026-00208595",
-          "booking_datetime": "5/5/2026 11:29 PM",
-          "release_date": "5/27/2026 2:04 PM",
-          "charges": [
-            "Assault Simple (Misdemeanor 1; Bond Posted)"
-          ]
-        },
-        {
-          "booking_number": "2026-00207962",
-          "booking_datetime": "4/6/2026 9:36 AM",
-          "release_date": "4/7/2026 12:58 PM",
-          "charges": [
-            "Acts in contempt of court (Bench Warrant; Personal)"
-          ]
-        },
-        {
-          "booking_number": "2025-00204113",
-          "booking_datetime": "9/28/2025 7:17 PM",
-          "release_date": "10/14/2025 4:09 PM",
-          "charges": [
-            "Obstructing Official Business (Court ordered release)",
-            "Disorderly Conduct - Persisting (Court ordered release)",
-            "Disorderly Conduct Intoxication (Court ordered release)"
-          ]
-        },
-        {
-          "booking_number": "2024-00196886",
-          "booking_datetime": "10/26/2024 7:28 PM",
-          "release_date": "11/1/2024 6:47 PM",
-          "charges": [
-            "Disorderly conduct (Minor Misdemeanor; Bond Posted)",
-            "DRIVING ONTO ROADWAY FROM PLACE OTHER THEN ROADWAY; DUTY TO YIELD (Minor Misdemeanor; Bond Posted)",
-            "No drivers license (Minor Misdemeanor; Bond Posted)",
-            "Obstructing Official Business (Bond Posted)"
-          ]
-        },
-        {
-          "booking_number": "2024-00190574",
-          "booking_datetime": "1/22/2024 7:36 PM",
-          "release_date": "1/27/2024 9:24 AM",
-          "charges": [
-            "Disorderly Conduct (Time Served)"
-          ]
-        },
-        {
-          "booking_number": "2022-00181700",
-          "booking_datetime": "12/30/2022 7:06 PM",
-          "release_date": "1/12/2023 7:57 PM",
-          "charges": [
-            "Domestic Violence (Court ordered release)"
-          ]
-        },
-        {
-          "booking_number": "2019-00159379",
-          "booking_datetime": "9/15/2019 8:19 PM",
-          "release_date": "9/18/2019 8:30 PM",
-          "charges": [
-            "Operating a motor vehicle without a valid license. (Court ordered release)",
-            "Failure to Appear (Court ordered release)"
-          ]
-        }
-      ],
-      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-706010",
-      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-19T02:23:37-06:00",
-      "fetched_at": "2026-12-19T02:23:37-06:00",
-      "subject_number": "91998",
-      "photo_date": "12/18/2026 1:09 AM",
-      "arresting_or_origin_agency": "Lorain Police Department",
-      "total_bond": "$1,000.00",
-      "prisoner_type": "New Arrest",
-      "classification": "MEDIUM",
-      "age_status": "34 as of 2026-12-19 (from DOB)",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "RUSSO, DAVID ANTHONY",
@@ -18820,7 +18474,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SANCHEZ-AMARO, ANGEL OMAR",
@@ -18881,7 +18535,7 @@
       "classification": "CLASS CONTROL",
       "age_status": "27 as of 2026-12-11 (from DOB)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SAND, JORDAN LEE",
@@ -19061,7 +18715,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SANTIAGO-RODRIGUEZ, JOSE ANGEL",
@@ -19100,7 +18754,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "CLASS CONTROL",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SAUNDERS, ALAN A",
@@ -19305,7 +18959,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "CLASS CONTROL",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SCHIRGER, DUSTIN",
@@ -19343,7 +18997,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SCHUTT, CALEB",
@@ -19373,7 +19027,7 @@
       "classification": "MINIMUM",
       "age_status": "50 as of 2026-12-19 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SCOTT, OLYMPIA D",
@@ -19489,7 +19143,51 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Adult Probation Arrest",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
+    },
+    {
+      "full_name": "SHAFFER, COREY J",
+      "booking_number": "2026-00213419",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 08/07/1978; Age 48",
+      "charges": [
+        "Acts in contempt of court (Bench Warrant)"
+      ],
+      "booking_datetime": "12/23/2026 12:01 PM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SA9N?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00207153",
+          "booking_datetime": "3/2/2026 1:49 AM",
+          "release_date": "4/2/2026 8:01 AM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Personal)"
+          ]
+        },
+        {
+          "booking_number": "2024-00193318",
+          "booking_datetime": "5/19/2024 11:56 PM",
+          "release_date": "5/23/2024 5:01 PM",
+          "charges": [
+            "POSSESSION OF DRUGS SCHEDULE I/II SUBSTANCE (Felony 1; Personal)"
+          ]
+        }
+      ],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1474528",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-24T02:18:19-06:00",
+      "fetched_at": "2026-12-24T02:18:19-06:00",
+      "subject_number": "543124",
+      "photo_date": "12/23/2026 5:49 PM",
+      "arresting_or_origin_agency": "Lorain County Sheriff's Office",
+      "total_bond": "$0.00",
+      "prisoner_type": "Warrant",
+      "classification": "MEDIUM",
+      "age_status": "48 as of 2026-12-24 (from DOB)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SHEPPARD, AUSTIN WAYNE",
@@ -19613,7 +19311,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SHERRILL, JASON PATRICK",
@@ -19694,7 +19392,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SHERRILL, KAYLEE NICOLE",
@@ -19859,7 +19557,7 @@
       "classification": "MINIMUM",
       "age_status": "32 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SMITH, BRANDON L",
@@ -19927,7 +19625,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SMITH, CHAD A",
@@ -19973,7 +19671,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SMITH, ISAIAH",
@@ -20008,7 +19706,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SMITH, JACOB TYLER",
@@ -20113,7 +19811,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SMITH, JAYDEN RAMONE",
@@ -20180,7 +19878,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SMITH, SHERMAN A",
@@ -20427,7 +20125,34 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
+    },
+    {
+      "full_name": "SNYDER, EDELARIO T",
+      "booking_number": "2026-00213429",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 05/30/1990; Age 36",
+      "charges": [
+        "Domestic Violence"
+      ],
+      "booking_datetime": "12/24/2026 1:13 AM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SAH8?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1618305",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-24T02:18:44-06:00",
+      "fetched_at": "2026-12-24T02:18:44-06:00",
+      "subject_number": "554388",
+      "photo_date": "12/24/2026 1:36 AM",
+      "arresting_or_origin_agency": "Lorain County Sheriff's Office",
+      "total_bond": "$0.00",
+      "prisoner_type": "New Arrest",
+      "classification": "MINIMUM",
+      "age_status": "36 as of 2026-12-24 (from DOB)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SPAULDING, RACHAEL MARIE",
@@ -20556,7 +20281,7 @@
       "classification": "MAXIMUM",
       "age_status": "44 as of 2026-12-23 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "ST CLAIR, ERIC TODD",
@@ -20745,7 +20470,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "STEPHEN, DANTAVIEUN BRUCE",
@@ -20924,7 +20649,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "STEVENSON, HARRY  Fourth",
@@ -21000,7 +20725,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SURRY, DANIEL  Third",
@@ -21009,6 +20734,10 @@
       "sex": "Male",
       "age_or_dob": "DOB 08/19/1977; Age 49",
       "charges": [
+        "Failure to Control - Weaving Course (Minor Misdemeanor)",
+        "Driving in Marked Lanes or Continuous Lines of Traffic (Minor Misdemeanor)",
+        "OVI - CURRENT REFUSAL - PREVIOUS OVI WITHIN 20 YEARS",
+        "OVI",
         "DRIVING UNDER OVI SUSPENSION (Misdemeanor 1)"
       ],
       "booking_datetime": "12/22/2026 1:35 PM",
@@ -21080,17 +20809,17 @@
       ],
       "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-626439",
       "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-23T02:25:15-06:00",
-      "fetched_at": "2026-12-23T02:25:15-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-24T02:18:56-06:00",
+      "fetched_at": "2026-12-24T02:18:56-06:00",
       "subject_number": "3088",
       "photo_date": "12/22/2026 8:00 PM",
       "arresting_or_origin_agency": "Lorain County Sheriff's Office",
-      "total_bond": "$0.00",
+      "total_bond": "$50,000.00",
       "prisoner_type": "New Arrest",
       "classification": "MEDIUM",
-      "age_status": "49 as of 2026-12-23 (from DOB)",
+      "age_status": "49 as of 2026-12-24 (from DOB)",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "SUTPHIN, HOPE D",
@@ -21142,73 +20871,7 @@
       "classification": "MINIMUM",
       "age_status": "42 as of 2026-12-15 (from DOB)",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "full_name": "SUTTLE, DOMINIC MALIK",
-      "booking_number": "2026-00212817",
-      "race": "Black/African American",
-      "sex": "Male",
-      "age_or_dob": "DOB 08/20/1998; Age 28",
-      "charges": [
-        "Acts in contempt of court (Bench Warrant)",
-        "Acts in contempt of court (Bench Warrant; Bond Posted)"
-      ],
-      "booking_datetime": "11/21/2026 2:34 AM",
-      "facility_housing": "Lorain County Jail",
-      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52RHU5?type=Full",
-      "prior_bookings": [
-        {
-          "booking_number": "2024-00192371",
-          "booking_datetime": "4/6/2024 5:59 PM",
-          "release_date": "4/6/2024 7:09 PM",
-          "charges": [
-            "Acts in contempt of court (Bench Warrant; Bond Posted)"
-          ]
-        },
-        {
-          "booking_number": "2023-00186947",
-          "booking_datetime": "8/8/2023 11:22 AM",
-          "release_date": "8/9/2023 5:08 PM",
-          "charges": [
-            "Trafficking in Drugs (Court ordered release)"
-          ]
-        },
-        {
-          "booking_number": "2022-00174281",
-          "booking_datetime": "1/5/2022 1:17 PM",
-          "release_date": "1/11/2022 4:07 AM",
-          "charges": [
-            "Corrupting Another with Drugs (Shipped/Returned to ODRC)"
-          ]
-        },
-        {
-          "booking_number": "2019-00158082",
-          "booking_datetime": "7/23/2019 7:20 AM",
-          "release_date": "7/26/2019 11:25 AM",
-          "charges": [
-            "Trafficking in Drugs (Bond Posted)",
-            "Drug Paraphernalia (Bond Posted)",
-            "POSSESSION OF DRUGS MARIJUANA (Bond Posted)",
-            "Improper Handling Firearms in Vehicle (Bond Posted)",
-            "Carrying Concealed Weapon (Bond Posted)",
-            "Possession of Controlled Substance (Felony 5; Bond Posted)"
-          ]
-        }
-      ],
-      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1128715",
-      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-10T02:21:19-06:00",
-      "fetched_at": "2026-12-10T02:21:19-06:00",
-      "subject_number": "518231",
-      "photo_date": "11/21/2026 1:19 PM",
-      "arresting_or_origin_agency": "Lorain Police Department",
-      "total_bond": "$200,000.00",
-      "age_status": "28 as of 2026-12-10 (from DOB)",
-      "first_seen": "2026-12-09",
-      "prisoner_type": "New Arrest",
-      "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "TALLEY, PIERRE T",
@@ -21288,7 +20951,7 @@
       "classification": "MAXIMUM",
       "age_status": "38 as of 2026-12-10 (from DOB)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "TAYLOR, MAURICE A Junior",
@@ -21440,7 +21103,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "THOMAS, KUDOR E",
@@ -21509,7 +21172,7 @@
       "classification": "MAXIMUM",
       "age_status": "27 as of 2026-12-23 (from DOB)",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "THOMAS, MALCOLM A Junior",
@@ -21599,7 +21262,7 @@
       "classification": "MAXIMUM",
       "age_status": "31 as of 2026-12-19 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "THOMAS, STANLEY TYLER",
@@ -21770,7 +21433,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "THOMPKINS, DARRYL L",
@@ -21822,7 +21485,7 @@
       "classification": "CLASS CONTROL",
       "age_status": "62 as of 2026-12-19 (from DOB)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "TIFFANY, JOHN THOMAS",
@@ -21870,7 +21533,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "TRACY, BRYCE E",
@@ -21897,17 +21560,17 @@
       ],
       "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1598024",
       "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-23T02:25:40-06:00",
-      "fetched_at": "2026-12-23T02:25:40-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-24T02:19:19-06:00",
+      "fetched_at": "2026-12-24T02:19:19-06:00",
       "subject_number": "552741",
       "photo_date": "12/22/2026 9:54 PM",
       "arresting_or_origin_agency": "Lorain Police Department",
-      "total_bond": "$750.00",
+      "total_bond": "$10,000.00",
       "prisoner_type": "New Arrest",
       "classification": "MEDIUM",
-      "age_status": "20 as of 2026-12-23 (from DOB)",
+      "age_status": "20 as of 2026-12-24 (from DOB)",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "TYES, LUTHER E",
@@ -21981,34 +21644,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "full_name": "VAN, CLAYTON MICHAEL",
-      "booking_number": "2026-00213357",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 01/10/1970; Age 56",
-      "charges": [
-        "Domestic Violence"
-      ],
-      "booking_datetime": "12/19/2026 6:39 PM",
-      "facility_housing": "Lorain County Jail",
-      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52S6LK?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1427348",
-      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-22T02:28:44-06:00",
-      "fetched_at": "2026-12-22T02:28:44-06:00",
-      "subject_number": "539406",
-      "photo_date": "12/19/2026 7:25 PM",
-      "arresting_or_origin_agency": "Lorain Police Department",
-      "total_bond": "$750.00",
-      "prisoner_type": "New Arrest",
-      "classification": "MINIMUM",
-      "age_status": "56 as of 2026-12-22 (from DOB)",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "VANETTA, JONATHON AARON",
@@ -22082,7 +21718,60 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
+    },
+    {
+      "full_name": "VELAZQUEZ, MICHEL FLORENTINO",
+      "booking_number": "2026-00213428",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 02/18/1999; Age 27",
+      "charges": [
+        "Acts in contempt of court (Bench Warrant)"
+      ],
+      "booking_datetime": "12/23/2026 10:00 PM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SADV?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2023-00184324",
+          "booking_datetime": "4/21/2023 4:16 AM",
+          "release_date": "4/25/2023 9:24 AM",
+          "charges": [
+            "Extortion (Felony 3; Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2021-00168996",
+          "booking_datetime": "3/15/2021 3:32 AM",
+          "release_date": "3/16/2021 3:51 PM",
+          "charges": [
+            "Violation of Protection Order (Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2020-00167063",
+          "booking_datetime": "11/2/2020 12:55 AM",
+          "release_date": "11/2/2020 6:18 PM",
+          "charges": [
+            "Endangering Children (Misdemeanor 1; Bond Posted)",
+            "Domestic Violence (Bond Posted)"
+          ]
+        }
+      ],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1014111",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-24T02:19:26-06:00",
+      "fetched_at": "2026-12-24T02:19:26-06:00",
+      "subject_number": "511353",
+      "photo_date": "12/23/2026 10:09 PM",
+      "arresting_or_origin_agency": "Lorain County Sheriff's Office",
+      "total_bond": "$0.00",
+      "prisoner_type": "Committed",
+      "classification": "MINIMUM",
+      "age_status": "27 as of 2026-12-24 (from DOB)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "VENSON, UTAH JAMES",
@@ -22172,7 +21861,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WAGNER, DONTEZ D",
@@ -22324,7 +22013,7 @@
       "classification": "MINIMUM",
       "age_status": "35 as of 2026-12-10 (from DOB)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WALTER, RICHARD D",
@@ -22403,7 +22092,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WANNAMAKER, RAYON J",
@@ -22459,7 +22148,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WARD, ANTONIO TENELL Junior",
@@ -22608,143 +22297,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "full_name": "WARD, MARK A Junior",
-      "booking_number": "2026-00213326",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 11/06/1978; Age 48",
-      "charges": [
-        "Tampering with Records (Personal)",
-        "Failure to register change of address (Felony 1; Personal)"
-      ],
-      "booking_datetime": "12/17/2026 4:38 PM",
-      "facility_housing": "Lorain County Jail",
-      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52S50O?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-626487",
-      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-23T02:26:02-06:00",
-      "fetched_at": "2026-12-23T02:26:02-06:00",
-      "subject_number": "3139",
-      "photo_date": "12/17/2026 7:55 PM",
-      "arresting_or_origin_agency": "Lorain County Sheriff's Office",
-      "total_bond": "$0.00",
-      "prisoner_type": "New Arrest",
-      "classification": "MINIMUM",
-      "age_status": "48 as of 2026-12-23 (from DOB)",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "full_name": "WATKINS, DEVONTAE D",
-      "booking_number": "2026-00213394",
-      "race": "Black/African American",
-      "sex": "Male",
-      "age_or_dob": "DOB 07/01/1994; Age 32",
-      "charges": [
-        "Disturbing the Peace",
-        "Discharging Firearms",
-        "Using Weapons while Intoxicated (Misdemeanor 1)",
-        "Having Weapons While Under Disability"
-      ],
-      "booking_datetime": "12/21/2026 7:30 PM",
-      "facility_housing": "Lorain County Jail",
-      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52S8KS?type=Full",
-      "prior_bookings": [
-        {
-          "booking_number": "2026-00210594",
-          "booking_datetime": "8/4/2026 2:21 AM",
-          "release_date": "9/18/2026 7:36 AM",
-          "charges": [
-            "DRIVING UNDER OVI SUSPENSION (Misdemeanor 1; Time Served)",
-            "Point System Suspension (Time Served)",
-            "Acts in contempt of court (Bench Warrant; Time Served)",
-            "Acts in contempt of court (Bench Warrant; Time Served)"
-          ]
-        },
-        {
-          "booking_number": "2026-00206057",
-          "booking_datetime": "1/11/2026 5:38 AM",
-          "release_date": "1/13/2026 8:44 AM",
-          "charges": [
-            "Disorderly Conduct (Time Served)"
-          ]
-        },
-        {
-          "booking_number": "2024-00196623",
-          "booking_datetime": "10/14/2024 1:21 AM",
-          "release_date": "10/15/2024 11:48 AM",
-          "charges": [
-            "Domestic Violence (Bond Posted)"
-          ]
-        },
-        {
-          "booking_number": "2024-00190991",
-          "booking_datetime": "2/9/2024 7:39 AM",
-          "release_date": "2/14/2024 7:32 AM",
-          "charges": [
-            "Acts in contempt of court (Bench Warrant; Time Served)"
-          ]
-        },
-        {
-          "booking_number": "2021-00168734",
-          "booking_datetime": "3/1/2021 4:35 AM",
-          "release_date": "3/1/2021 10:30 AM",
-          "charges": [
-            "Acts in contempt of court (Bench Warrant; Court ordered release)"
-          ]
-        },
-        {
-          "booking_number": "2020-00161746",
-          "booking_datetime": "1/2/2020 5:39 PM",
-          "release_date": "1/3/2020 7:26 PM",
-          "charges": [
-            "Domestic Violence (Bond Posted)"
-          ]
-        },
-        {
-          "booking_number": "2019-00157660",
-          "booking_datetime": "7/6/2019 7:06 AM",
-          "release_date": "7/9/2019 1:20 PM",
-          "charges": [
-            "Obstructing Official Business (Bond Posted)"
-          ]
-        },
-        {
-          "booking_number": "2019-00155245",
-          "booking_datetime": "3/30/2019 10:41 AM",
-          "release_date": "4/21/2019 3:26 AM",
-          "charges": [
-            "Operating a motor vehicle without a valid license. (Time Served)",
-            "Contempt of Court (Time Served)",
-            "Contempt of Court (Court ordered release)"
-          ]
-        },
-        {
-          "booking_number": "2018-00149536",
-          "booking_datetime": "7/25/2018 6:45 PM",
-          "release_date": "8/1/2018 11:41 AM",
-          "charges": [
-            "Speed (Court ordered release)"
-          ]
-        }
-      ],
-      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-735677",
-      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-23T02:26:05-06:00",
-      "fetched_at": "2026-12-23T02:26:05-06:00",
-      "subject_number": "123404",
-      "photo_date": "12/22/2026 3:16 AM",
-      "arresting_or_origin_agency": "Amherst Police Department",
-      "total_bond": "$75,000.00",
-      "prisoner_type": "New Arrest",
-      "classification": "MAXIMUM",
-      "age_status": "32 as of 2026-12-23 (from DOB)",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WATTS, AKIL D",
@@ -22815,7 +22368,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WEAVER, ANTHONY O",
@@ -22901,7 +22454,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WEST, DAVIONNA",
@@ -22964,7 +22517,7 @@
       "classification": "MINIMUM",
       "age_status": "21 as of 2026-12-19 (from DOB)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WEST, JAVID",
@@ -23014,7 +22567,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WHITE, ALAJAH K",
@@ -23196,7 +22749,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Adult Probation Arrest",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WHITE, SHANNEL M",
@@ -23260,7 +22813,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WHITFIELD, CHLOE",
@@ -23443,7 +22996,7 @@
       "classification": "MEDIUM",
       "age_status": "26 as of 2026-12-12 (from DOB)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WHITFIELD, JYHEIL",
@@ -23474,7 +23027,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WHITFIELD, RICHARD J",
@@ -23527,7 +23080,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WHITTAKER, KARLOS MAURICE Junior",
@@ -23647,7 +23200,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Borrowed Inmate",
       "classification": "CLASS CONTROL",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WICHOWSKI, LAUREN P",
@@ -23709,7 +23262,7 @@
       "classification": "MEDIUM",
       "age_status": "62 as of 2026-12-23 (from DOB)",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WILLIAMS, DANEISHA R",
@@ -23817,7 +23370,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WILLIAMS, RICHARD L",
@@ -23858,7 +23411,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WILLIAMS, TERRENCE D",
@@ -23998,7 +23551,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WILLIAMS, TRACY L Junior",
@@ -24043,7 +23596,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WILSON, TERRY L",
@@ -24087,7 +23640,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Borrowed Inmate",
       "classification": "CLASS CONTROL",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WIRTANEN, JULIA",
@@ -24125,34 +23678,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "full_name": "WOLTERS, AMANDA AILEENE",
-      "booking_number": "2026-00212902",
-      "race": "White",
-      "sex": "Female",
-      "age_or_dob": "DOB 06/28/1980; Age 46",
-      "charges": [
-        "OVI"
-      ],
-      "booking_datetime": "11/25/2026 1:15 PM",
-      "facility_housing": "Lorain County Jail",
-      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52RLOJ?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-734431",
-      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:32:39-06:00",
-      "fetched_at": "2026-12-09T12:32:39-06:00",
-      "subject_number": "122113",
-      "photo_date": "11/25/2026 3:17 PM",
-      "arresting_or_origin_agency": "Lorain County Sheriff's Office",
-      "total_bond": "$0.00",
-      "age_status": "46 as of 2026-12-09 (from DOB)",
-      "first_seen": "2026-12-09",
-      "prisoner_type": "New Arrest",
-      "classification": "MINIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WOODS, DANA EDMUND",
@@ -24215,7 +23741,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "WRIGHT, JACOB D",
@@ -24359,7 +23885,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "Warrant",
       "classification": "MEDIUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "YOUNG, CURTIS LAMAR Junior",
@@ -24473,7 +23999,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "YOUNG, DAVID JOSHUA",
@@ -24585,7 +24111,7 @@
       "classification": "MAXIMUM",
       "age_status": "36 as of 2026-12-22 (from DOB)",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "YOUNG, SEAN A Junior",
@@ -24712,7 +24238,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "full_name": "ZIMMERMAN, DEAN MATTHEW",
@@ -24739,7 +24265,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "CLASS CONTROL",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     }
   ]
 }

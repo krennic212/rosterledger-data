@@ -2,8 +2,8 @@
   "meta": {
     "jurisdiction": "dallas_county_tx",
     "shard": 1,
-    "record_count": 169,
-    "updated_at": "2026-12-23T06:33:52-06:00"
+    "record_count": 171,
+    "updated_at": "2026-12-24T06:34:58-06:00"
   },
   "records": [
     {
@@ -10797,6 +10797,87 @@
       "total_bond_amount": 0.0,
       "age_status": "23 as of 2026-12-23 (from DOB)",
       "first_seen": "2026-12-23"
+    },
+    {
+      "full_name": "WALKER, JORRYN",
+      "booking_number": "26058351",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 2001-06-26",
+      "charges": [
+        "TERRORISTIC THREAT AGAINST PUBLIC SERVANT"
+      ],
+      "booking_datetime": "2026-12-20",
+      "facility_housing": "Gill-Hernandez / 01-05",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/97005faf-c630-27e4-914f-a2e2ad4faf21",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26058351",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-24T08:21:33Z (UTC, as stated); fetched 2026-12-24T02:21:33-06:00",
+      "fetched_at": "2026-12-24T02:21:33-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "M2644912",
+          "charge": "TERRORISTIC THREAT AGAINST PUBLIC SERVANT",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "M2644912",
+          "bondAmount": 10000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [
+        {
+          "charge": "TERRORISTIC THREAT AGAINST PUBLIC SERVANT",
+          "holdForAgency": "SPECIAL PROGRAMS/ ELECTRONIC MONITORING",
+          "warrantNumber": "M2644912",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 10000.0,
+      "age_status": "25 as of 2026-12-24 (from DOB)",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "full_name": "CARTER, JAMES",
+      "booking_number": "26058782",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1986-08-08",
+      "charges": [],
+      "booking_datetime": "2026-12-23",
+      "facility_housing": "",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/2f001c97-297a-dbe0-3dbe-c196bd4c86fb",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26058782",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-24T08:21:36Z (UTC, as stated); fetched 2026-12-24T02:21:36-06:00",
+      "fetched_at": "2026-12-24T02:21:36-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [],
+      "holds": [
+        {
+          "charge": "ASSULT CAUSES BODILY INJURYFAMILY MEMBER ",
+          "holdForAgency": "COLLIN CO SO",
+          "warrantNumber": "0078169620",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 0.0,
+      "age_status": "40 as of 2026-12-24 (from DOB)",
+      "first_seen": "2026-12-24"
     }
   ]
 }

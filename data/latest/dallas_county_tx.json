@@ -7,29 +7,28 @@
     "queries_made": 200,
     "robots_note": "robots.txt 200 at https://www.dallascounty.org/robots.txt; path allowed for *",
     "photo_url_sample_checks": {
-      "https://www.dallascounty.org/jaillookup/api/image/1901e3b4-d8e0-13f0-7442-5d41f0499e85": "ok image/jpeg 824780 bytes",
-      "https://www.dallascounty.org/jaillookup/api/image/690025b5-2125-c522-fc1f-46b8984daf60": "ok image/jpeg 466623 bytes",
-      "https://www.dallascounty.org/jaillookup/api/image/fb00c1a8-69f2-817c-1491-9ead94408fb2": "ok image/jpeg 373947 bytes"
+      "https://www.dallascounty.org/jaillookup/api/image/97005faf-c630-27e4-914f-a2e2ad4faf21": "ok image/jpeg 918294 bytes",
+      "https://www.dallascounty.org/jaillookup/api/image/2f001c97-297a-dbe0-3dbe-c196bd4c86fb": "ok image/jpeg 329151 bytes"
     },
     "stop_reason": "",
     "note": "Pointer copy: the records collected in the newest run (no photo copies). The full accumulated set is in master_shards.",
-    "run_date": "2026-12-23",
+    "run_date": "2026-12-24",
     "record_count": 2,
     "dropped_missing_photo_or_race": 0,
     "minor_filter": {
-      "input": 4,
+      "input": 2,
       "kept": 2,
-      "dropped_minor_as_of_run_date": 2,
+      "dropped_minor_as_of_run_date": 0,
       "dropped_marked_juvenile_or_expunged": 0,
       "kept_no_age_or_dob": 0,
       "kept_only_because_of_as_of_rule": 0
     },
     "dropped_placeholder_photo": 0,
-    "generated_at": "2026-12-23T02:28:23-06:00",
+    "generated_at": "2026-12-24T02:21:44-06:00",
     "dropped_photo_not_loading": 0,
-    "all_photos_verified_at": "2026-12-23T06:33:52-06:00",
+    "all_photos_verified_at": "2026-12-24T06:34:58-06:00",
     "records_in_this_run": 2,
-    "master_record_count": 169,
+    "master_record_count": 171,
     "master_shards": [
       "data/records/dallas_county_tx/dallas_county_tx_0001.json"
     ],
@@ -39,31 +38,31 @@
   },
   "records": [
     {
-      "full_name": "SMITH, JOSHUA",
-      "booking_number": "26058623",
+      "full_name": "WALKER, JORRYN",
+      "booking_number": "26058351",
       "race": "Black",
       "sex": "Male",
-      "age_or_dob": "DOB 2000-10-19",
+      "age_or_dob": "DOB 2001-06-26",
       "charges": [
-        "VIOLATION OF CONDITIONS OF PROBATION - AGG ROBBERY"
+        "TERRORISTIC THREAT AGAINST PUBLIC SERVANT"
       ],
-      "booking_datetime": "2026-12-22",
-      "facility_housing": "Kays Tower / KT 02-G",
-      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/fb00c1a8-69f2-817c-1491-9ead94408fb2",
+      "booking_datetime": "2026-12-20",
+      "facility_housing": "Gill-Hernandez / 01-05",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/97005faf-c630-27e4-914f-a2e2ad4faf21",
       "prior_bookings": [],
-      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26058623",
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26058351",
       "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
-      "source_last_updated": "bond valid as of 2026-12-23T08:28:08Z (UTC, as stated); fetched 2026-12-23T02:28:08-06:00",
-      "fetched_at": "2026-12-23T02:28:08-06:00",
+      "source_last_updated": "bond valid as of 2026-12-24T08:21:33Z (UTC, as stated); fetched 2026-12-24T02:21:33-06:00",
+      "fetched_at": "2026-12-24T02:21:33-06:00",
       "ethnicity": "Non Hispanic",
       "charge_details": [
         {
-          "chargeNumber": "F1876128T",
-          "charge": "VIOLATION OF CONDITIONS OF PROBATION - AGG ROBBERY",
+          "chargeNumber": "M2644912",
+          "charge": "TERRORISTIC THREAT AGAINST PUBLIC SERVANT",
           "type": "",
           "court": "?(court)",
-          "warrantNumber": "F1876128T",
-          "bondAmount": 0.0,
+          "warrantNumber": "M2644912",
+          "bondAmount": 10000.0,
           "bondHeld": "",
           "bondForfeiture": "False",
           "magistrate": "",
@@ -74,9 +73,42 @@
       ],
       "holds": [
         {
-          "charge": "AGG ROBBERY",
-          "holdForAgency": "SPECIAL PROGRAM",
-          "warrantNumber": "F1876128",
+          "charge": "TERRORISTIC THREAT AGAINST PUBLIC SERVANT",
+          "holdForAgency": "SPECIAL PROGRAMS/ ELECTRONIC MONITORING",
+          "warrantNumber": "M2644912",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 10000.0,
+      "age_status": "25 as of 2026-12-24 (from DOB)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "full_name": "CARTER, JAMES",
+      "booking_number": "26058782",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1986-08-08",
+      "charges": [],
+      "booking_datetime": "2026-12-23",
+      "facility_housing": "",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/2f001c97-297a-dbe0-3dbe-c196bd4c86fb",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26058782",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-24T08:21:36Z (UTC, as stated); fetched 2026-12-24T02:21:36-06:00",
+      "fetched_at": "2026-12-24T02:21:36-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [],
+      "holds": [
+        {
+          "charge": "ASSULT CAUSES BODILY INJURYFAMILY MEMBER ",
+          "holdForAgency": "COLLIN CO SO",
+          "warrantNumber": "0078169620",
           "magistrate": "",
           "bondAmount": 0.0,
           "noBondAllowed": false,
@@ -84,64 +116,9 @@
         }
       ],
       "total_bond_amount": 0.0,
-      "age_status": "26 as of 2026-12-23 (from DOB)",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "full_name": "SMITH, JOSHUA",
-      "booking_number": "26058614",
-      "race": "Black",
-      "sex": "Male",
-      "age_or_dob": "DOB 2003-11-12",
-      "charges": [
-        "PROBATION VIOLATION - POSS CS PG 1/1-B >=1G<4G",
-        "PROBATION VIOLATION - POSS CS PG 1/1-B >=1G<4G"
-      ],
-      "booking_datetime": "2026-12-22",
-      "facility_housing": "West Tower / 03P 13",
-      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/7701b0ae-96e6-ea05-c241-29e02a47babc",
-      "prior_bookings": [],
-      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26058614",
-      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
-      "source_last_updated": "bond valid as of 2026-12-23T08:28:12Z (UTC, as stated); fetched 2026-12-23T02:28:12-06:00",
-      "fetched_at": "2026-12-23T02:28:12-06:00",
-      "ethnicity": "Non Hispanic",
-      "charge_details": [
-        {
-          "chargeNumber": "F2446046N",
-          "charge": "PROBATION VIOLATION - POSS CS PG 1/1-B >=1G<4G",
-          "type": "",
-          "court": "?(court)",
-          "warrantNumber": "F2446046N",
-          "bondAmount": 0.0,
-          "bondHeld": "",
-          "bondForfeiture": "False",
-          "magistrate": "",
-          "dateAwareOf": null,
-          "magistratedDate": null,
-          "bondSettingDate": ""
-        },
-        {
-          "chargeNumber": "F2517390N",
-          "charge": "PROBATION VIOLATION - POSS CS PG 1/1-B >=1G<4G",
-          "type": "",
-          "court": "?(court)",
-          "warrantNumber": "F2517390N",
-          "bondAmount": 0.0,
-          "bondHeld": "",
-          "bondForfeiture": "False",
-          "magistrate": "",
-          "dateAwareOf": null,
-          "magistratedDate": null,
-          "bondSettingDate": ""
-        }
-      ],
-      "holds": [],
-      "total_bond_amount": 0.0,
-      "age_status": "23 as of 2026-12-23 (from DOB)",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "age_status": "40 as of 2026-12-24 (from DOB)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
     }
   ]
 }
