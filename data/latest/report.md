@@ -1,9 +1,9 @@
-# Roster Ledger run report - 2026-12-25
+# Roster Ledger run report - 2026-12-26
 
-Generated 2026-12-25T03:22:05-06:00 (America/Chicago). Only official agency pages were used. Every record kept shows both a booking photo and a race value on the official page itself; race is copied exactly as shown and never inferred.
+Generated 2026-12-26T06:33:42-06:00 (America/Chicago). Only official agency pages were used. Every record kept shows both a booking photo and a race value on the official page itself; race is copied exactly as shown and never inferred.
 
-- Records collected this run: **2072** (new to the master store: **141**)
-- Total unique records in master store: **11492**
+- Records collected this run: **2069** (new to the master store: **155**)
+- Total unique records in master store: **11651**
 - Dropped as under 18 as of the run date: **16** (never written to disk, counted only)
 - Dropped because the page marks the record juvenile/expunged/sealed: **6**
 - Kept with no age or DOB shown: **105** this run, 138 in the master store
@@ -15,17 +15,17 @@ Age rule: age is judged as of the run date, using DOB when shown; if only an age
 
 | Jurisdiction | Collected | New | Master total | Minors dropped | Juvenile/expunged dropped | No age | Method |
 |---|---|---|---|---|---|---|---|
-| allen_county_oh | 174 | 3 | 276 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| birmingham_al | 132 | 5 | 274 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| chesapeake_va | 567 | 10 | 765 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| allen_county_oh | 171 | 1 | 277 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| birmingham_al | 134 | 7 | 281 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| chesapeake_va | 573 | 10 | 775 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
 | crawford_county_ks | 105 | 0 | 138 | 0 | 0 | 105 | 1: full public roster (plain HTTP) |
-| hancock_county_oh | 90 | 2 | 152 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| lorain_county_oh | 285 | 9 | 530 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| madison_county_in_regional | 356 | 8 | 486 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| mecklenburg_county_nc | 104 | 30 | 1096 | 0 | 0 | 0 | 1: official recent-arrests list by arrest date (plain HTTP) |
-| muskingum_county_oh | 188 | 3 | 251 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| orange_county_fl | 51 | 51 | 3591 | 6 | 6 | 0 | 1: full in-custody list via A-Z prefix search (plain HTTP) |
-| tarrant_county_tx | 20 | 20 | 2036 | 10 | 0 | 0 | 2: targeted surname search (plain HTTP), incomplete by design |
+| hancock_county_oh | 91 | 1 | 153 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| lorain_county_oh | 287 | 4 | 534 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| madison_county_in_regional | 360 | 7 | 493 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| mecklenburg_county_nc | 72 | 37 | 1133 | 0 | 0 | 0 | 1: official recent-arrests list by arrest date (plain HTTP) |
+| muskingum_county_oh | 194 | 6 | 257 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| orange_county_fl | 53 | 53 | 3644 | 6 | 6 | 0 | 1: full in-custody list via A-Z prefix search (plain HTTP) |
+| tarrant_county_tx | 29 | 29 | 2065 | 10 | 0 | 0 | 2: targeted surname search (plain HTTP), incomplete by design |
 
 Name-search sites (Dallas, Tarrant) are **incomplete by design**: each run queries a rotating slice of the Census 2010 top-200 surnames (about 40 queries per site), so coverage grows run over run.
 

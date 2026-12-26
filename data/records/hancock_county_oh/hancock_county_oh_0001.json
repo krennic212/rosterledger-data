@@ -2,8 +2,8 @@
   "meta": {
     "jurisdiction": "hancock_county_oh",
     "shard": 1,
-    "record_count": 152,
-    "updated_at": "2026-12-25T03:22:05-06:00"
+    "record_count": 153,
+    "updated_at": "2026-12-26T06:33:41-06:00"
   },
   "records": [
     {
@@ -1147,7 +1147,7 @@
       "booking_number": "2026-00001651",
       "race": "White",
       "sex": "Female",
-      "age_or_dob": "DOB 12/26/1990; Age 35",
+      "age_or_dob": "DOB 12/26/1990; Age 36",
       "charges": [
         "Disorderly Conduct (Misdemeanor 4)"
       ],
@@ -1157,13 +1157,13 @@
       "prior_bookings": [],
       "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-814563",
       "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:11:28-06:00",
-      "fetched_at": "2026-12-09T12:11:28-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-26T02:14:14-06:00",
+      "fetched_at": "2026-12-26T02:14:14-06:00",
       "subject_number": "61999",
       "photo_date": "12/8/2026 2:50 PM",
       "arresting_or_origin_agency": "Findlay Police Department",
       "total_bond": "$0.00",
-      "age_status": "35 as of 2026-12-09 (from DOB)",
+      "age_status": "36 as of 2026-12-26 (from DOB)",
       "first_seen": "2026-12-09",
       "prisoner_type": "Inmate",
       "classification": "*FAN"
@@ -4274,6 +4274,32 @@
       "classification": "*MAN",
       "age_status": "43 as of 2026-12-25 (from DOB)",
       "first_seen": "2026-12-25"
+    },
+    {
+      "full_name": "PINA, ANGELINA",
+      "booking_number": "2026-00001744",
+      "race": "Unknown",
+      "sex": "Female",
+      "age_or_dob": "DOB 03/24/1972; Age 54",
+      "charges": [
+        "Possession of Drugs (Felony 5)"
+      ],
+      "booking_datetime": "12/25/2026 11:14 PM",
+      "facility_housing": "Hancock County Justice Center",
+      "photo_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Photo/1H90KWAH?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://inmates.findlayohio.gov/NewWorld.InmateInquiry/OH0320000/Inmate/Detail/-142149",
+      "source_agency": "Hancock County (OH) Justice Center / City of Findlay - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-26T02:15:19-06:00",
+      "fetched_at": "2026-12-26T02:15:19-06:00",
+      "subject_number": "13311",
+      "photo_date": "12/26/2026 2:32 AM",
+      "arresting_or_origin_agency": "",
+      "total_bond": "$0.00",
+      "prisoner_type": "Inmate",
+      "classification": "",
+      "age_status": "54 as of 2026-12-26 (from DOB)",
+      "first_seen": "2026-12-26"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "meta": {
     "jurisdiction": "allen_county_oh",
     "shard": 1,
-    "record_count": 276,
-    "updated_at": "2026-12-25T03:22:05-06:00"
+    "record_count": 277,
+    "updated_at": "2026-12-26T06:33:41-06:00"
   },
   "records": [
     {
@@ -7844,23 +7844,23 @@
       "sex": "M - Male",
       "age_or_dob": "DOB 04/22/1993; Age 33",
       "charges": [
-        "4511.19 (Felony) (Criminal Traffic)"
+        "4511.19 (Felony) (Criminal Traffic; Hold for court or bond)"
       ],
       "booking_datetime": "12/25/2026 2:49 AM",
       "facility_housing": "",
-      "photo_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K905ZGK?type=Full",
+      "photo_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90BC23?type=Full",
       "prior_bookings": [],
       "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-48814",
       "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-25T02:14:28-06:00",
-      "fetched_at": "2026-12-25T02:14:28-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-26T02:12:43-06:00",
+      "fetched_at": "2026-12-26T02:12:43-06:00",
       "subject_number": "25689",
-      "photo_date": "2/16/2024 5:06 PM",
+      "photo_date": "12/25/2026 5:31 AM",
       "arresting_or_origin_agency": "",
-      "total_bond": "$0.00",
+      "total_bond": "$25,064.00",
       "prisoner_type": "",
       "classification": "",
-      "age_status": "33 as of 2026-12-25 (from DOB)",
+      "age_status": "33 as of 2026-12-26 (from DOB)",
       "first_seen": "2026-12-25"
     },
     {
@@ -7926,6 +7926,33 @@
       "classification": "",
       "age_status": "35 as of 2026-12-25 (from DOB)",
       "first_seen": "2026-12-25"
+    },
+    {
+      "full_name": "Maxwell, Craig Andrew",
+      "booking_number": "2026-00003321",
+      "race": "B - Black",
+      "sex": "M - Male",
+      "age_or_dob": "DOB 12/13/1988; Age 38",
+      "charges": [
+        "FAILURE TO APPEAR; ISSUANCE OF WARRANT (Hold for court or bond)",
+        "BURGLARY (Felony; Hold for court/No bond)"
+      ],
+      "booking_datetime": "12/25/2026 9:20 AM",
+      "facility_housing": "",
+      "photo_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Photo/1K90BC2C?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://cadwebview.acso-oh.us/NewWorld.InmateInquiry/OH0020000/Inmate/Detail/-41971",
+      "source_agency": "Allen County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-26T02:16:31-06:00",
+      "fetched_at": "2026-12-26T02:16:31-06:00",
+      "subject_number": "22327",
+      "photo_date": "12/25/2026 10:52 AM",
+      "arresting_or_origin_agency": "",
+      "total_bond": "$2,064.00",
+      "prisoner_type": "",
+      "classification": "",
+      "age_status": "38 as of 2026-12-26 (from DOB)",
+      "first_seen": "2026-12-26"
     }
   ]
 }
