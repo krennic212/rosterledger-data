@@ -2,8 +2,8 @@
   "meta": {
     "jurisdiction": "crawford_county_ks",
     "shard": 1,
-    "record_count": 138,
-    "updated_at": "2026-12-24T06:34:58-06:00"
+    "record_count": 140,
+    "updated_at": "2026-12-27T06:58:36-06:00"
   },
   "records": [
     {
@@ -10648,6 +10648,91 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-24"
+    },
+    {
+      "full_name": "CORREA, CHRISTINA JOY",
+      "booking_number": "2026-00001892",
+      "race": "White",
+      "sex": "Female",
+      "age_or_dob": "",
+      "charges": [
+        "Failure to appear"
+      ],
+      "booking_datetime": "12/26/2026 8:59 PM",
+      "facility_housing": "",
+      "photo_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0SHK2?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Detail/-40011",
+      "source_agency": "Crawford County Sheriff's Office / Pittsburg (KS) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:15:52-06:00",
+      "fetched_at": "2026-12-27T02:15:52-06:00",
+      "subject_number": "11559",
+      "photo_date": "12/27/2026 1:38 AM",
+      "arresting_or_origin_agency": "",
+      "total_bond": "$1,000.00",
+      "prisoner_type": "Newly Charged",
+      "classification": "",
+      "age_status": "no age or DOB shown on page",
+      "first_seen": "2026-12-27"
+    },
+    {
+      "full_name": "ROWDEN/TOMLINSON, SAMANTHA JO",
+      "booking_number": "2026-00001891",
+      "race": "White",
+      "sex": "Female",
+      "age_or_dob": "",
+      "charges": [
+        "Battery; Knowing/recklessly causing bodily harm"
+      ],
+      "booking_datetime": "12/26/2026 10:58 PM",
+      "facility_housing": "",
+      "photo_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0SHIX?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00001867",
+          "booking_datetime": "12/19/2026 7:33 AM",
+          "release_date": "12/21/2026 11:09 AM",
+          "charges": [
+            "Aggravated assault; Use of a deadly weapon"
+          ]
+        },
+        {
+          "booking_number": "2022-00001639",
+          "booking_datetime": "10/10/2022 8:58 PM",
+          "release_date": "10/10/2022 9:39 PM",
+          "charges": [
+            "Criminal trespass; Remain in defiance of order by owner"
+          ]
+        },
+        {
+          "booking_number": "2021-00001019",
+          "booking_datetime": "7/23/2021 6:46 PM",
+          "release_date": "7/25/2021 6:43 PM",
+          "charges": [
+            "Domestic battery; Knowing or reckless bodily harm to family/person in dating relationship"
+          ]
+        },
+        {
+          "booking_number": "2021-00000998",
+          "booking_datetime": "7/17/2021 5:21 AM",
+          "release_date": "7/19/2021 5:24 AM",
+          "charges": [
+            "Domestic battery; Knowing or reckless bodily harm to family/person in dating relationship"
+          ]
+        }
+      ],
+      "record_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Detail/-87069",
+      "source_agency": "Crawford County Sheriff's Office / Pittsburg (KS) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:18:28-06:00",
+      "fetched_at": "2026-12-27T02:18:28-06:00",
+      "subject_number": "29413",
+      "photo_date": "12/26/2026 11:41 PM",
+      "arresting_or_origin_agency": "",
+      "total_bond": "$0.00",
+      "prisoner_type": "Newly Charged",
+      "classification": "",
+      "age_status": "no age or DOB shown on page",
+      "first_seen": "2026-12-27"
     }
   ]
 }

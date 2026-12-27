@@ -5,27 +5,27 @@
     "source_url": "https://inmatesearch.tarrantcounty.com/",
     "method": "targeted surname search (Census 2010 top surnames), incomplete by design",
     "queries_made": 200,
-    "in_custody_new_people_found": 54,
-    "detail_pages_opened": 4,
+    "in_custody_new_people_found": 58,
+    "detail_pages_opened": 8,
     "max_people_cap": 500,
     "robots_note": "no robots.txt (404) at https://inmatesearch.tarrantcounty.com; path allowed for *",
     "stop_reason": "",
     "photo_note": "Photos are inline data URIs on the official detail page; one compressed copy per person at photos/tarrant_county_tx/<CID>.jpg. booking_number is the CID (stable key).",
-    "run_date": "2026-12-26",
+    "run_date": "2026-12-27",
     "record_count": 29,
-    "dropped_missing_photo_or_race": 15,
+    "dropped_missing_photo_or_race": 18,
     "minor_filter": {
-      "input": 39,
+      "input": 40,
       "kept": 29,
-      "dropped_minor_as_of_run_date": 10,
+      "dropped_minor_as_of_run_date": 11,
       "dropped_marked_juvenile_or_expunged": 0,
       "kept_no_age_or_dob": 0,
       "kept_only_because_of_as_of_rule": 0
     },
     "dropped_placeholder_photo": 0,
-    "generated_at": "2026-12-26T02:30:35-06:00",
+    "generated_at": "2026-12-27T02:33:37-06:00",
     "records_in_this_run": 29,
-    "master_record_count": 2065,
+    "master_record_count": 2094,
     "master_shards": [
       "data/records/tarrant_county_tx/tarrant_county_tx_0001.json"
     ],
@@ -36,1532 +36,1136 @@
   },
   "records": [
     {
-      "full_name": "WILLIAMS, RODERICK",
-      "booking_number": "1089395",
+      "full_name": "PAYNE, TRE",
+      "booking_number": "0937600",
       "race": "Black",
       "sex": "Male",
-      "age_or_dob": "DOB 4/6/1985 (search results)",
+      "age_or_dob": "DOB 9/27/2000 (search results)",
       "charges": [
-        "BURGLARY OF VEHICLES",
-        "CRIMINAL TRESPASS"
+        "UNL CARRY WEAPON W/ FELONY CONV"
       ],
-      "booking_datetime": "12/25/2026",
+      "booking_datetime": "12/26/2026",
       "facility_housing": "Tarrant County Corrections Center",
       "photo_url": "",
       "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1089395",
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=0937600",
       "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:23:17-06:00",
-      "fetched_at": "2026-12-26T02:23:17-06:00",
-      "cid": "1089395",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:24:58-06:00",
+      "fetched_at": "2026-12-27T02:24:58-06:00",
+      "cid": "0937600",
       "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
       "booking_details": [
         {
-          "Charge": "BURGLARY OF VEHICLES",
-          "BookInDate": "12/25/2026",
-          "Agency": "GRAPEVINE PD",
+          "Charge": "UNL CARRY WEAPON W/ FELONY CONV",
+          "BookInDate": "12/26/2026",
+          "Agency": "D372",
           "BondAmount": "$0.00",
           "BondType": null,
           "Hold": "",
-          "CaseNumber": null,
+          "CaseNumber": "1736307",
           "BondSet": "No",
           "Condition": "",
-          "BookingNumber": "4579433",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Tarrant County Active Bookings"
-        },
-        {
-          "Charge": "CRIMINAL TRESPASS",
-          "BookInDate": "12/25/2026",
-          "Agency": "GRAPEVINE PD",
-          "BondAmount": "$0.00",
-          "BondType": null,
-          "Hold": "",
-          "CaseNumber": null,
-          "BondSet": "No",
-          "Condition": "",
-          "BookingNumber": "4579434",
+          "BookingNumber": "4579597",
           "WarrantNumber": null,
           "NoBondAllowed": null,
           "_section": "Tarrant County Active Bookings"
         }
       ],
       "booking_numbers": [
-        "4579433",
-        "4579434"
+        "4579597"
       ],
-      "age_status": "41 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/1089395.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
+      "age_status": "26 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/0937600.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
     },
     {
-      "full_name": "JONES, RONALD",
-      "booking_number": "0331687",
-      "race": "White",
+      "full_name": "SMITH, RANDY",
+      "booking_number": "0546247",
+      "race": "Black",
       "sex": "Male",
-      "age_or_dob": "DOB 10/29/1964 (search results)",
+      "age_or_dob": "DOB 11/11/1981 (search results)",
       "charges": [
-        "THEFT PROP >=$100<$750",
-        "FAIL TO IDENTIFY FUGITIVE INTENT GIVE FALSE INFO"
+        "TERRORISTIC THREAT CAUSE FEAR OF IMMINENT SBI"
       ],
-      "booking_datetime": "12/25/2026",
-      "facility_housing": "Lon Evans Corrections Center",
-      "photo_url": "",
-      "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=0331687",
-      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:23:35-06:00",
-      "fetched_at": "2026-12-26T02:23:35-06:00",
-      "cid": "0331687",
-      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
-      "booking_details": [
-        {
-          "Charge": "THEFT PROP >=$100<$750",
-          "BookInDate": "12/25/2026",
-          "Agency": "FWPD",
-          "BondAmount": "$0.00",
-          "BondType": null,
-          "Hold": "",
-          "CaseNumber": null,
-          "BondSet": "No",
-          "Condition": "",
-          "BookingNumber": "4579367",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Tarrant County Active Bookings"
-        },
-        {
-          "Charge": "FAIL TO IDENTIFY FUGITIVE INTENT GIVE FALSE INFO",
-          "BookInDate": "12/25/2026",
-          "Agency": "FWPD",
-          "BondAmount": "$0.00",
-          "BondType": null,
-          "Hold": "",
-          "CaseNumber": null,
-          "BondSet": "No",
-          "Condition": "",
-          "BookingNumber": "4579368",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Tarrant County Active Bookings"
-        }
-      ],
-      "booking_numbers": [
-        "4579367",
-        "4579368"
-      ],
-      "age_status": "62 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/0331687.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
-    },
-    {
-      "full_name": "RODRIGUEZ, ADRIAN",
-      "booking_number": "1053564",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 5/17/2000 (search results)",
-      "charges": [
-        "ILLEGAL DUMPING COMM >200LBS OR >200CFT"
-      ],
-      "booking_datetime": "12/25/2026",
+      "booking_datetime": "12/26/2026",
       "facility_housing": "Tarrant County Corrections Center",
       "photo_url": "",
       "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1053564",
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=0546247",
       "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:23:44-06:00",
-      "fetched_at": "2026-12-26T02:23:44-06:00",
-      "cid": "1053564",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:25:25-06:00",
+      "fetched_at": "2026-12-27T02:25:25-06:00",
+      "cid": "0546247",
       "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
       "booking_details": [
         {
-          "Charge": "ILLEGAL DUMPING COMM >200LBS OR >200CFT",
-          "BookInDate": "12/25/2026",
-          "Agency": "FORT WORTH PD",
-          "BondAmount": "$0.00",
+          "Charge": "TERRORISTIC THREAT CAUSE FEAR OF IMMINENT SBI",
+          "BookInDate": "12/26/2026",
+          "Agency": "FWPD",
+          "BondAmount": "$2,500.00",
           "BondType": null,
           "Hold": "",
           "CaseNumber": null,
           "BondSet": "No",
           "Condition": "",
-          "BookingNumber": "4579442",
+          "BookingNumber": "4579549",
           "WarrantNumber": null,
           "NoBondAllowed": null,
           "_section": "Tarrant County Active Bookings"
         }
       ],
       "booking_numbers": [
-        "4579442"
+        "4579549"
       ],
-      "age_status": "26 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/1053564.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
+      "age_status": "45 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/0546247.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
     },
     {
-      "full_name": "MARTINEZ, IVETTE",
-      "booking_number": "1089415",
+      "full_name": "SMITH, ROBERT",
+      "booking_number": "0677820",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 10/15/1986 (search results)",
+      "charges": [
+        "DRIVING WHILE INTOXICATED 3RD OR MORE IAT"
+      ],
+      "booking_datetime": "12/26/2026",
+      "facility_housing": "Tarrant County Corrections Center",
+      "photo_url": "",
+      "prior_bookings": [],
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=0677820",
+      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:25:34-06:00",
+      "fetched_at": "2026-12-27T02:25:34-06:00",
+      "cid": "0677820",
+      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
+      "booking_details": [
+        {
+          "Charge": "DRIVING WHILE INTOXICATED 3RD OR MORE IAT",
+          "BookInDate": "12/26/2026",
+          "Agency": "D485",
+          "BondAmount": "$0.00",
+          "BondType": null,
+          "Hold": "",
+          "CaseNumber": "1814568",
+          "BondSet": "No",
+          "Condition": "",
+          "BookingNumber": "4579704",
+          "WarrantNumber": null,
+          "NoBondAllowed": null,
+          "_section": "Tarrant County Active Bookings"
+        }
+      ],
+      "booking_numbers": [
+        "4579704"
+      ],
+      "age_status": "40 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/0677820.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
+    },
+    {
+      "full_name": "JONES, ALEXANDRA",
+      "booking_number": "1089452",
       "race": "White",
       "sex": "Female",
-      "age_or_dob": "DOB 11/30/1993 (search results)",
+      "age_or_dob": "DOB 9/22/1991 (search results)",
       "charges": [
-        "BURGLARY OF HABITATION"
+        "DRIVING WHILE INTOXICATED/OPEN ALCH CONTAINER"
       ],
-      "booking_datetime": "12/25/2026",
+      "booking_datetime": "12/26/2026",
       "facility_housing": "Tarrant County Corrections Center",
       "photo_url": "",
       "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1089415",
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1089452",
       "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:23:53-06:00",
-      "fetched_at": "2026-12-26T02:23:53-06:00",
-      "cid": "1089415",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:26:10-06:00",
+      "fetched_at": "2026-12-27T02:26:10-06:00",
+      "cid": "1089452",
       "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
       "booking_details": [
         {
-          "Charge": "BURGLARY OF HABITATION",
-          "BookInDate": "12/25/2026",
-          "Agency": "FORT WORTH PD",
-          "BondAmount": "$0.00",
-          "BondType": null,
+          "Charge": "DRIVING WHILE INTOXICATED/OPEN ALCH CONTAINER",
+          "BookInDate": "12/26/2026",
+          "Agency": "HURST PD",
+          "BondAmount": "$1,000.00",
+          "BondType": "Personal",
           "Hold": "",
           "CaseNumber": null,
-          "BondSet": "No",
+          "BondSet": "Yes",
           "Condition": "",
-          "BookingNumber": "4579521",
+          "BookingNumber": "4579650",
           "WarrantNumber": null,
           "NoBondAllowed": null,
           "_section": "Tarrant County Active Bookings"
         }
       ],
       "booking_numbers": [
-        "4579521"
+        "4579650"
       ],
-      "age_status": "33 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/1089415.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
+      "age_status": "35 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/1089452.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
     },
     {
-      "full_name": "MARTINEZ, LEONARD",
-      "booking_number": "1089369",
-      "race": "White",
+      "full_name": "JONES, FRANK",
+      "booking_number": "0212260",
+      "race": "Black",
       "sex": "Male",
-      "age_or_dob": "DOB 5/31/1992 (search results)",
-      "charges": [
-        "CRIMINAL TRESPASS"
-      ],
-      "booking_datetime": "12/25/2026",
-      "facility_housing": "Tarrant County Corrections Center",
-      "photo_url": "",
-      "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1089369",
-      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:24:11-06:00",
-      "fetched_at": "2026-12-26T02:24:11-06:00",
-      "cid": "1089369",
-      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
-      "booking_details": [
-        {
-          "Charge": "CRIMINAL TRESPASS",
-          "BookInDate": "12/25/2026",
-          "Agency": "FWPD",
-          "BondAmount": "$0.00",
-          "BondType": null,
-          "Hold": "",
-          "CaseNumber": null,
-          "BondSet": "No",
-          "Condition": "",
-          "BookingNumber": "4579371",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Tarrant County Active Bookings"
-        }
-      ],
-      "booking_numbers": [
-        "4579371"
-      ],
-      "age_status": "34 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/1089369.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
-    },
-    {
-      "full_name": "HERNANDEZHERNANDEZ, JUAN",
-      "booking_number": "1089344",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 9/2/1996 (search results)",
-      "charges": [
-        "INDECENT EXPOSURE",
-        "DRIVING WHILE INTOXICATED",
-        "POSS CS PG 1/1-B >=1G<4G"
-      ],
-      "booking_datetime": "12/25/2026",
-      "facility_housing": "Tarrant County Corrections Center",
-      "photo_url": "",
-      "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1089344",
-      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:24:20-06:00",
-      "fetched_at": "2026-12-26T02:24:20-06:00",
-      "cid": "1089344",
-      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
-      "booking_details": [
-        {
-          "Charge": "INDECENT EXPOSURE",
-          "BookInDate": "12/25/2026",
-          "Agency": "ARLINGTON PD",
-          "BondAmount": "$750.00",
-          "BondType": null,
-          "Hold": "",
-          "CaseNumber": null,
-          "BondSet": "No",
-          "Condition": "",
-          "BookingNumber": "4579200",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Tarrant County Active Bookings"
-        },
-        {
-          "Charge": "DRIVING WHILE INTOXICATED",
-          "BookInDate": "12/25/2026",
-          "Agency": "ARLINGTON PD",
-          "BondAmount": "$750.00",
-          "BondType": null,
-          "Hold": "",
-          "CaseNumber": null,
-          "BondSet": "No",
-          "Condition": "",
-          "BookingNumber": "4579201",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Tarrant County Active Bookings"
-        },
-        {
-          "Charge": "POSS CS PG 1/1-B >=1G<4G",
-          "BookInDate": "12/25/2026",
-          "Agency": "ARLINGTON PD",
-          "BondAmount": "$3,500.00",
-          "BondType": null,
-          "Hold": "",
-          "CaseNumber": null,
-          "BondSet": "No",
-          "Condition": "",
-          "BookingNumber": "4579202",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Tarrant County Active Bookings"
-        }
-      ],
-      "booking_numbers": [
-        "4579200",
-        "4579201",
-        "4579202"
-      ],
-      "age_status": "30 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/1089344.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
-    },
-    {
-      "full_name": "LOPEZ, ALEJANDRO",
-      "booking_number": "0724648",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 5/15/1989 (search results)",
+      "age_or_dob": "DOB 5/8/1954 (search results)",
       "charges": [
         "ASSAULT CAUSES BODILY INJURY FAMILY VIOLENCE"
       ],
-      "booking_datetime": "12/25/2026",
+      "booking_datetime": "12/26/2026",
       "facility_housing": "Tarrant County Corrections Center",
       "photo_url": "",
       "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=0724648",
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=0212260",
       "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:24:29-06:00",
-      "fetched_at": "2026-12-26T02:24:29-06:00",
-      "cid": "0724648",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:26:19-06:00",
+      "fetched_at": "2026-12-27T02:26:19-06:00",
+      "cid": "0212260",
       "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
       "booking_details": [
         {
           "Charge": "ASSAULT CAUSES BODILY INJURY FAMILY VIOLENCE",
-          "BookInDate": "12/25/2026",
-          "Agency": "FORT WORTH PD",
-          "BondAmount": "$0.00",
+          "BookInDate": "12/26/2026",
+          "Agency": "HALTOM CITY",
+          "BondAmount": "$1,000.00",
           "BondType": null,
           "Hold": "",
           "CaseNumber": null,
           "BondSet": "No",
           "Condition": "",
-          "BookingNumber": "4579518",
+          "BookingNumber": "4579687",
           "WarrantNumber": null,
           "NoBondAllowed": null,
           "_section": "Tarrant County Active Bookings"
         }
       ],
       "booking_numbers": [
-        "4579518"
+        "4579687"
       ],
-      "age_status": "37 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/0724648.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
+      "age_status": "72 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/0212260.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
     },
     {
-      "full_name": "MOORE, TAZYRIA",
-      "booking_number": "1089427",
-      "race": "Black",
-      "sex": "Female",
-      "age_or_dob": "DOB 5/12/2002 (search results)",
+      "full_name": "JONES, STEVEN",
+      "booking_number": "0516050",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 9/2/1981 (search results)",
       "charges": [
         "DRIVING WHILE INTOXICATED"
       ],
-      "booking_datetime": "12/25/2026",
+      "booking_datetime": "12/26/2026",
       "facility_housing": "Tarrant County Corrections Center",
       "photo_url": "",
       "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1089427",
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=0516050",
       "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:25:14-06:00",
-      "fetched_at": "2026-12-26T02:25:14-06:00",
-      "cid": "1089427",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:26:28-06:00",
+      "fetched_at": "2026-12-27T02:26:28-06:00",
+      "cid": "0516050",
       "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
       "booking_details": [
         {
           "Charge": "DRIVING WHILE INTOXICATED",
-          "BookInDate": "12/25/2026",
-          "Agency": "FORT WORTH PD",
-          "BondAmount": "$0.00",
-          "BondType": null,
+          "BookInDate": "12/26/2026",
+          "Agency": "AZLE PD",
+          "BondAmount": "$1,500.00",
+          "BondType": "Surety",
           "Hold": "",
           "CaseNumber": null,
-          "BondSet": "No",
+          "BondSet": "Yes",
           "Condition": "",
-          "BookingNumber": "4579525",
+          "BookingNumber": "4579609",
           "WarrantNumber": null,
           "NoBondAllowed": null,
           "_section": "Tarrant County Active Bookings"
         }
       ],
       "booking_numbers": [
-        "4579525"
+        "4579609"
       ],
-      "age_status": "24 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/1089427.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
+      "age_status": "45 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/0516050.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
     },
     {
-      "full_name": "JACKSON, LYNDON",
-      "booking_number": "1089402",
-      "race": "Black",
+      "full_name": "RODRIGUEZ, DEMARCO",
+      "booking_number": "1041266",
+      "race": "White",
       "sex": "Male",
-      "age_or_dob": "DOB 4/16/1985 (search results)",
+      "age_or_dob": "DOB 5/4/2007 (search results)",
       "charges": [
-        "INDECENT EXPOSURE",
-        "PAROLE VIOLATION"
+        "MAN DEL CS PG 2 >=4G<400G"
       ],
-      "booking_datetime": "12/25/2026",
+      "booking_datetime": "12/26/2026",
       "facility_housing": "Tarrant County Corrections Center",
       "photo_url": "",
       "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1089402",
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1041266",
       "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:25:23-06:00",
-      "fetched_at": "2026-12-26T02:25:23-06:00",
-      "cid": "1089402",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:26:37-06:00",
+      "fetched_at": "2026-12-27T02:26:37-06:00",
+      "cid": "1041266",
       "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
       "booking_details": [
         {
-          "Charge": "INDECENT EXPOSURE",
-          "BookInDate": "12/25/2026",
-          "Agency": "ARLINGTON PD",
+          "Charge": "MAN DEL CS PG 2 >=4G<400G",
+          "BookInDate": "12/26/2026",
+          "Agency": "D485",
           "BondAmount": "$0.00",
+          "BondType": null,
+          "Hold": "",
+          "CaseNumber": "1918670",
+          "BondSet": "No",
+          "Condition": "",
+          "BookingNumber": "4579700",
+          "WarrantNumber": null,
+          "NoBondAllowed": null,
+          "_section": "Tarrant County Active Bookings"
+        }
+      ],
+      "booking_numbers": [
+        "4579700"
+      ],
+      "age_status": "19 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/1041266.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
+    },
+    {
+      "full_name": "RODRIGUEZCERVANTES, JULIO",
+      "booking_number": "1089434",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 11/4/1999 (search results)",
+      "charges": [
+        "AGG ASSAULT W/DEADLY WEAPON",
+        "DISCHARGE FIREARM IN CERTAIN MUNICIPALITIES",
+        "POSS MARIJ <2OZ"
+      ],
+      "booking_datetime": "12/26/2026",
+      "facility_housing": "Tarrant County Corrections Center",
+      "photo_url": "",
+      "prior_bookings": [],
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1089434",
+      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:26:55-06:00",
+      "fetched_at": "2026-12-27T02:26:55-06:00",
+      "cid": "1089434",
+      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
+      "booking_details": [
+        {
+          "Charge": "AGG ASSAULT W/DEADLY WEAPON",
+          "BookInDate": "12/26/2026",
+          "Agency": "FWPD",
+          "BondAmount": "$2,500.00",
           "BondType": null,
           "Hold": "",
           "CaseNumber": null,
           "BondSet": "No",
           "Condition": "",
-          "BookingNumber": "4579443",
+          "BookingNumber": "4579574",
           "WarrantNumber": null,
           "NoBondAllowed": null,
           "_section": "Tarrant County Active Bookings"
         },
         {
-          "Charge": "PAROLE VIOLATION",
-          "BookInDate": "12/25/2026",
-          "Agency": "TDCJ",
+          "Charge": "DISCHARGE FIREARM IN CERTAIN MUNICIPALITIES",
+          "BookInDate": "12/26/2026",
+          "Agency": "FWPD",
+          "BondAmount": "$1,500.00",
+          "BondType": null,
+          "Hold": "",
+          "CaseNumber": null,
+          "BondSet": "No",
+          "Condition": "",
+          "BookingNumber": "4579575",
+          "WarrantNumber": null,
+          "NoBondAllowed": null,
+          "_section": "Tarrant County Active Bookings"
+        },
+        {
+          "Charge": "POSS MARIJ <2OZ",
+          "BookInDate": "12/26/2026",
+          "Agency": "FWPD",
+          "BondAmount": "$750.00",
+          "BondType": null,
+          "Hold": "",
+          "CaseNumber": null,
+          "BondSet": "No",
+          "Condition": "",
+          "BookingNumber": "4579576",
+          "WarrantNumber": null,
+          "NoBondAllowed": null,
+          "_section": "Tarrant County Active Bookings"
+        }
+      ],
+      "booking_numbers": [
+        "4579574",
+        "4579575",
+        "4579576"
+      ],
+      "age_status": "27 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/1089434.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
+    },
+    {
+      "full_name": "MARTINEZ, FELIPA",
+      "booking_number": "0373071",
+      "race": "White",
+      "sex": "Female",
+      "age_or_dob": "DOB 10/15/1972 (search results)",
+      "charges": [
+        "MAN DEL CS PG 1 <1G"
+      ],
+      "booking_datetime": "12/26/2026",
+      "facility_housing": "Tarrant County Corrections Center",
+      "photo_url": "",
+      "prior_bookings": [],
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=0373071",
+      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:27:04-06:00",
+      "fetched_at": "2026-12-27T02:27:04-06:00",
+      "cid": "0373071",
+      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
+      "booking_details": [
+        {
+          "Charge": "MAN DEL CS PG 1 <1G",
+          "BookInDate": "12/26/2026",
+          "Agency": "FWPD",
+          "BondAmount": "$2,000.00",
+          "BondType": null,
+          "Hold": "",
+          "CaseNumber": null,
+          "BondSet": "No",
+          "Condition": "",
+          "BookingNumber": "4579553",
+          "WarrantNumber": null,
+          "NoBondAllowed": null,
+          "_section": "Tarrant County Active Bookings"
+        }
+      ],
+      "booking_numbers": [
+        "4579553"
+      ],
+      "age_status": "54 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/0373071.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
+    },
+    {
+      "full_name": "MARTINEZMEDINA, RENIOMAR",
+      "booking_number": "1089453",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 10/1/1980 (search results)",
+      "charges": [
+        "DRIVING WHILE INTOXICATED"
+      ],
+      "booking_datetime": "12/26/2026",
+      "facility_housing": "Tarrant County Corrections Center",
+      "photo_url": "",
+      "prior_bookings": [],
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1089453",
+      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:27:22-06:00",
+      "fetched_at": "2026-12-27T02:27:22-06:00",
+      "cid": "1089453",
+      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
+      "booking_details": [
+        {
+          "Charge": "DRIVING WHILE INTOXICATED",
+          "BookInDate": "12/26/2026",
+          "Agency": "BEDFORD PD",
+          "BondAmount": "$500.00",
+          "BondType": null,
+          "Hold": "",
+          "CaseNumber": null,
+          "BondSet": "No",
+          "Condition": "",
+          "BookingNumber": "4579653",
+          "WarrantNumber": null,
+          "NoBondAllowed": null,
+          "_section": "Tarrant County Active Bookings"
+        }
+      ],
+      "booking_numbers": [
+        "4579653"
+      ],
+      "age_status": "46 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/1089453.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
+    },
+    {
+      "full_name": "MOORE, KEVIN",
+      "booking_number": "1024711",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1/9/1981 (search results)",
+      "charges": [
+        "CRIMINAL TRESPASS"
+      ],
+      "booking_datetime": "12/26/2026",
+      "facility_housing": "Lon Evans Corrections Center",
+      "photo_url": "",
+      "prior_bookings": [],
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1024711",
+      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:28:16-06:00",
+      "fetched_at": "2026-12-27T02:28:16-06:00",
+      "cid": "1024711",
+      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
+      "booking_details": [
+        {
+          "Charge": "CRIMINAL TRESPASS",
+          "BookInDate": "12/26/2026",
+          "Agency": "FWPD",
+          "BondAmount": "$0.00",
+          "BondType": null,
+          "Hold": "",
+          "CaseNumber": null,
+          "BondSet": "No",
+          "Condition": "",
+          "BookingNumber": "4579725",
+          "WarrantNumber": null,
+          "NoBondAllowed": null,
+          "_section": "Tarrant County Active Bookings"
+        }
+      ],
+      "booking_numbers": [
+        "4579725"
+      ],
+      "age_status": "45 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/1024711.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
+    },
+    {
+      "full_name": "PEREZ, OMAR",
+      "booking_number": "1089448",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 10/5/1988 (search results)",
+      "charges": [],
+      "booking_datetime": "",
+      "facility_housing": "Tarrant County Corrections Center",
+      "photo_url": "",
+      "prior_bookings": [],
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1089448",
+      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:28:25-06:00",
+      "fetched_at": "2026-12-27T02:28:25-06:00",
+      "cid": "1089448",
+      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
+      "booking_details": [],
+      "booking_numbers": [],
+      "age_status": "38 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/1089448.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
+    },
+    {
+      "full_name": "HARRIS, MADELEINE",
+      "booking_number": "0772794",
+      "race": "White",
+      "sex": "Female",
+      "age_or_dob": "DOB 1/16/1978 (search results)",
+      "charges": [
+        "DRIVING WHILE INTOXICATED 3RD OR MORE IAT"
+      ],
+      "booking_datetime": "12/26/2026",
+      "facility_housing": "Tarrant County Corrections Center",
+      "photo_url": "",
+      "prior_bookings": [],
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=0772794",
+      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:28:43-06:00",
+      "fetched_at": "2026-12-27T02:28:43-06:00",
+      "cid": "0772794",
+      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
+      "booking_details": [
+        {
+          "Charge": "DRIVING WHILE INTOXICATED 3RD OR MORE IAT",
+          "BookInDate": "12/26/2026",
+          "Agency": "HALTOM CITY PD",
+          "BondAmount": "$2,500.00",
+          "BondType": null,
+          "Hold": "",
+          "CaseNumber": null,
+          "BondSet": "No",
+          "Condition": "",
+          "BookingNumber": "4579614",
+          "WarrantNumber": null,
+          "NoBondAllowed": null,
+          "_section": "Tarrant County Active Bookings"
+        }
+      ],
+      "booking_numbers": [
+        "4579614"
+      ],
+      "age_status": "48 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/0772794.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
+    },
+    {
+      "full_name": "RAMIREZ, JESSE",
+      "booking_number": "1089440",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 6/6/2003 (search results)",
+      "charges": [
+        "DRIVING WHILE INTOXICATED"
+      ],
+      "booking_datetime": "12/26/2026",
+      "facility_housing": "Tarrant County Corrections Center",
+      "photo_url": "",
+      "prior_bookings": [],
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1089440",
+      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:28:52-06:00",
+      "fetched_at": "2026-12-27T02:28:52-06:00",
+      "cid": "1089440",
+      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
+      "booking_details": [
+        {
+          "Charge": "DRIVING WHILE INTOXICATED",
+          "BookInDate": "12/26/2026",
+          "Agency": "FORT WORTH PD",
+          "BondAmount": "$1,000.00",
+          "BondType": null,
+          "Hold": "",
+          "CaseNumber": null,
+          "BondSet": "No",
+          "Condition": "",
+          "BookingNumber": "4579601",
+          "WarrantNumber": null,
+          "NoBondAllowed": null,
+          "_section": "Tarrant County Active Bookings"
+        }
+      ],
+      "booking_numbers": [
+        "4579601"
+      ],
+      "age_status": "23 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/1089440.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
+    },
+    {
+      "full_name": "RAMIREZPERDOMO, JAVIER",
+      "booking_number": "1089465",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 8/27/1990 (search results)",
+      "charges": [
+        "DRIVING WHILE INTOXICATED"
+      ],
+      "booking_datetime": "12/26/2026",
+      "facility_housing": "Tarrant County Corrections Center",
+      "photo_url": "",
+      "prior_bookings": [],
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1089465",
+      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:29:01-06:00",
+      "fetched_at": "2026-12-27T02:29:01-06:00",
+      "cid": "1089465",
+      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
+      "booking_details": [
+        {
+          "Charge": "DRIVING WHILE INTOXICATED",
+          "BookInDate": "12/26/2026",
+          "Agency": "ARLINGTON PD",
+          "BondAmount": "$1,000.00",
+          "BondType": null,
+          "Hold": "",
+          "CaseNumber": null,
+          "BondSet": "No",
+          "Condition": "",
+          "BookingNumber": "4579665",
+          "WarrantNumber": null,
+          "NoBondAllowed": null,
+          "_section": "Tarrant County Active Bookings"
+        }
+      ],
+      "booking_numbers": [
+        "4579665"
+      ],
+      "age_status": "36 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/1089465.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
+    },
+    {
+      "full_name": "FLORESDUARTE, MICHELLE",
+      "booking_number": "1089451",
+      "race": "White",
+      "sex": "Female",
+      "age_or_dob": "DOB 6/20/1983 (search results)",
+      "charges": [
+        "ASSAULT CAUSES BODILY INJURY FAMILY VIOLENCE"
+      ],
+      "booking_datetime": "12/26/2026",
+      "facility_housing": "Tarrant County Corrections Center",
+      "photo_url": "",
+      "prior_bookings": [],
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1089451",
+      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:29:28-06:00",
+      "fetched_at": "2026-12-27T02:29:28-06:00",
+      "cid": "1089451",
+      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
+      "booking_details": [
+        {
+          "Charge": "ASSAULT CAUSES BODILY INJURY FAMILY VIOLENCE",
+          "BookInDate": "12/26/2026",
+          "Agency": "GRAPEVINE PD",
+          "BondAmount": "$1,500.00",
+          "BondType": null,
+          "Hold": "",
+          "CaseNumber": null,
+          "BondSet": "No",
+          "Condition": "",
+          "BookingNumber": "4579656",
+          "WarrantNumber": null,
+          "NoBondAllowed": null,
+          "_section": "Tarrant County Active Bookings"
+        }
+      ],
+      "booking_numbers": [
+        "4579656"
+      ],
+      "age_status": "43 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/1089451.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
+    },
+    {
+      "full_name": "HALL, AARON",
+      "booking_number": "0964218",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 2/21/2003 (search results)",
+      "charges": [],
+      "booking_datetime": "",
+      "facility_housing": "Tarrant County Corrections Center",
+      "photo_url": "",
+      "prior_bookings": [],
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=0964218",
+      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:29:46-06:00",
+      "fetched_at": "2026-12-27T02:29:46-06:00",
+      "cid": "0964218",
+      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
+      "booking_details": [],
+      "booking_numbers": [],
+      "age_status": "23 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/0964218.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
+    },
+    {
+      "full_name": "RIVERA, DANIEL",
+      "booking_number": "0792536",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 9/20/1993 (search results)",
+      "charges": [
+        "POSS CS PG 2 >= 1G<4G",
+        "GRAND PRAIRIE PD X3",
+        "ARLINGTON PD X5"
+      ],
+      "booking_datetime": "12/26/2026",
+      "facility_housing": "Tarrant County Corrections Center",
+      "photo_url": "",
+      "prior_bookings": [],
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=0792536",
+      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:30:04-06:00",
+      "fetched_at": "2026-12-27T02:30:04-06:00",
+      "cid": "0792536",
+      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
+      "booking_details": [
+        {
+          "Charge": "POSS CS PG 2 >= 1G<4G",
+          "BookInDate": "12/26/2026",
+          "Agency": "BEDFORD PD",
+          "BondAmount": "$0.00",
+          "BondType": null,
+          "Hold": "",
+          "CaseNumber": null,
+          "BondSet": "No",
+          "Condition": "",
+          "BookingNumber": "4579637",
+          "WarrantNumber": null,
+          "NoBondAllowed": null,
+          "_section": "Tarrant County Active Bookings"
+        },
+        {
+          "Charge": "GRAND PRAIRIE PD X3",
+          "BookInDate": "12/26/2026",
+          "Agency": "GRAND PRAIRIE PD",
           "BondAmount": " ",
           "BondType": null,
           "Hold": " ",
           "CaseNumber": null,
           "BondSet": "No",
           "Condition": " ",
-          "BookingNumber": "4579444",
-          "WarrantNumber": "12242026-07152850",
+          "BookingNumber": "4579639",
+          "WarrantNumber": null,
+          "NoBondAllowed": null,
+          "_section": "Other Agency Active Bookings"
+        },
+        {
+          "Charge": "ARLINGTON PD X5",
+          "BookInDate": "12/26/2026",
+          "Agency": "ARLINGTON PD",
+          "BondAmount": " ",
+          "BondType": null,
+          "Hold": " ",
+          "CaseNumber": null,
+          "BondSet": "No",
+          "Condition": " ",
+          "BookingNumber": "4579640",
+          "WarrantNumber": null,
           "NoBondAllowed": null,
           "_section": "Other Agency Active Bookings"
         }
       ],
       "booking_numbers": [
-        "4579443",
-        "4579444"
+        "4579637",
+        "4579639",
+        "4579640"
       ],
-      "age_status": "41 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/1089402.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
+      "age_status": "33 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/0792536.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
     },
     {
-      "full_name": "JACKSON, TIMOTHY",
-      "booking_number": "0676684",
+      "full_name": "EVANS, KEITHAN",
+      "booking_number": "0805573",
       "race": "Black",
       "sex": "Male",
-      "age_or_dob": "DOB 12/25/1986 (search results)",
-      "charges": [
-        "MAN DEL CS PG 1 >=1G<4G",
-        "MAN DEL CS PG 1 >=1G<4G"
-      ],
-      "booking_datetime": "12/25/2026",
+      "age_or_dob": "DOB 1/15/1992 (search results)",
+      "charges": [],
+      "booking_datetime": "",
       "facility_housing": "Tarrant County Corrections Center",
       "photo_url": "",
       "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=0676684",
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=0805573",
       "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:25:32-06:00",
-      "fetched_at": "2026-12-26T02:25:32-06:00",
-      "cid": "0676684",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:30:31-06:00",
+      "fetched_at": "2026-12-27T02:30:31-06:00",
+      "cid": "0805573",
       "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
-      "booking_details": [
-        {
-          "Charge": "MAN DEL CS PG 1 >=1G<4G",
-          "BookInDate": "12/25/2026",
-          "Agency": "D297",
-          "BondAmount": "$0.00",
-          "BondType": null,
-          "Hold": "",
-          "CaseNumber": "1582005",
-          "BondSet": "No",
-          "Condition": "",
-          "BookingNumber": "4579485",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Tarrant County Active Bookings"
-        },
-        {
-          "Charge": "MAN DEL CS PG 1 >=1G<4G",
-          "BookInDate": "12/25/2026",
-          "Agency": "D297",
-          "BondAmount": "$0.00",
-          "BondType": null,
-          "Hold": "",
-          "CaseNumber": "1582006",
-          "BondSet": "No",
-          "Condition": "",
-          "BookingNumber": "4579486",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Tarrant County Active Bookings"
-        }
-      ],
-      "booking_numbers": [
-        "4579485",
-        "4579486"
-      ],
-      "age_status": "40 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/0676684.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
+      "booking_details": [],
+      "booking_numbers": [],
+      "age_status": "34 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/0805573.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
     },
     {
-      "full_name": "PEREZ, JACQUALINE",
-      "booking_number": "1089368",
+      "full_name": "DIAZRIVERA, JORGE",
+      "booking_number": "1089460",
       "race": "White",
-      "sex": "Female",
-      "age_or_dob": "DOB 8/10/2003 (search results)",
+      "sex": "Male",
+      "age_or_dob": "DOB 10/25/2003 (search results)",
       "charges": [
-        "ASSAULT CAUSES BODILY INJURY FAMILY VIOLENCE"
+        "AGG ASSAULT W/DEADLY WEAPON"
       ],
-      "booking_datetime": "12/25/2026",
+      "booking_datetime": "12/26/2026",
       "facility_housing": "Tarrant County Corrections Center",
       "photo_url": "",
       "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1089368",
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1089460",
       "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:25:41-06:00",
-      "fetched_at": "2026-12-26T02:25:41-06:00",
-      "cid": "1089368",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:30:40-06:00",
+      "fetched_at": "2026-12-27T02:30:40-06:00",
+      "cid": "1089460",
       "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
       "booking_details": [
         {
-          "Charge": "ASSAULT CAUSES BODILY INJURY FAMILY VIOLENCE",
-          "BookInDate": "12/25/2026",
-          "Agency": "FORT WORTH PD",
+          "Charge": "AGG ASSAULT W/DEADLY WEAPON",
+          "BookInDate": "12/26/2026",
+          "Agency": "ARLINGTON PD",
           "BondAmount": "$0.00",
           "BondType": null,
           "Hold": "",
           "CaseNumber": null,
           "BondSet": "No",
           "Condition": "",
-          "BookingNumber": "4579365",
+          "BookingNumber": "4579698",
           "WarrantNumber": null,
           "NoBondAllowed": null,
           "_section": "Tarrant County Active Bookings"
         }
       ],
       "booking_numbers": [
-        "4579365"
+        "4579698"
       ],
-      "age_status": "23 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/1089368.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
+      "age_status": "23 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/1089460.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
     },
     {
-      "full_name": "HARRISON, TYREE",
-      "booking_number": "0910655",
+      "full_name": "ROGERS, JAMYRIAN",
+      "booking_number": "1029183",
       "race": "Black",
       "sex": "Male",
-      "age_or_dob": "DOB 5/25/1999 (search results)",
-      "charges": [
-        "ASSAULT FAM/HOUSE MEM IMPEDE BREATH/CIRCULAT"
-      ],
-      "booking_datetime": "12/25/2026",
-      "facility_housing": "Tarrant County Corrections Center",
-      "photo_url": "",
-      "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=0910655",
-      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:25:59-06:00",
-      "fetched_at": "2026-12-26T02:25:59-06:00",
-      "cid": "0910655",
-      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
-      "booking_details": [
-        {
-          "Charge": "ASSAULT FAM/HOUSE MEM IMPEDE BREATH/CIRCULAT",
-          "BookInDate": "12/25/2026",
-          "Agency": "D396",
-          "BondAmount": "$0.00",
-          "BondType": null,
-          "Hold": "",
-          "CaseNumber": "1917779",
-          "BondSet": "No",
-          "Condition": "",
-          "BookingNumber": "4579537",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Tarrant County Active Bookings"
-        }
-      ],
-      "booking_numbers": [
-        "4579537"
-      ],
-      "age_status": "27 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/0910655.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
-    },
-    {
-      "full_name": "SANCHEZMENDOZA, OSCAR",
-      "booking_number": "1079724",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 7/10/2002 (search results)",
-      "charges": [
-        "ASSAULT EMS PERSONNEL PROV SERV",
-        "EVADING ARREST DETENTION"
-      ],
-      "booking_datetime": "12/25/2026",
-      "facility_housing": "Tarrant County Corrections Center",
-      "photo_url": "",
-      "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1079724",
-      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:26:08-06:00",
-      "fetched_at": "2026-12-26T02:26:08-06:00",
-      "cid": "1079724",
-      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
-      "booking_details": [
-        {
-          "Charge": "ASSAULT EMS PERSONNEL PROV SERV",
-          "BookInDate": "12/25/2026",
-          "Agency": "FORT WORTH PD",
-          "BondAmount": "$0.00",
-          "BondType": null,
-          "Hold": "",
-          "CaseNumber": null,
-          "BondSet": "No",
-          "Condition": "",
-          "BookingNumber": "4579373",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Tarrant County Active Bookings"
-        },
-        {
-          "Charge": "EVADING ARREST DETENTION",
-          "BookInDate": "12/25/2026",
-          "Agency": "FORT WORTH PD",
-          "BondAmount": "$0.00",
-          "BondType": null,
-          "Hold": "",
-          "CaseNumber": null,
-          "BondSet": "No",
-          "Condition": "",
-          "BookingNumber": "4579375",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Tarrant County Active Bookings"
-        }
-      ],
-      "booking_numbers": [
-        "4579373",
-        "4579375"
-      ],
-      "age_status": "24 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/1079724.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
-    },
-    {
-      "full_name": "RAMIREZ, ALAN",
-      "booking_number": "0237485",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 8/22/1967 (search results)",
-      "charges": [
-        "FAIL TO IDENTIFY FUGITIVE FROM JUSTICE",
-        "BURGLARY OF HABITATION"
-      ],
-      "booking_datetime": "12/25/2026",
-      "facility_housing": "Tarrant County Corrections Center",
-      "photo_url": "",
-      "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=0237485",
-      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:26:17-06:00",
-      "fetched_at": "2026-12-26T02:26:17-06:00",
-      "cid": "0237485",
-      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
-      "booking_details": [
-        {
-          "Charge": "FAIL TO IDENTIFY FUGITIVE FROM JUSTICE",
-          "BookInDate": "12/25/2026",
-          "Agency": "FORT WORTH PD",
-          "BondAmount": "$0.00",
-          "BondType": null,
-          "Hold": "",
-          "CaseNumber": null,
-          "BondSet": "No",
-          "Condition": "",
-          "BookingNumber": "4579538",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Tarrant County Active Bookings"
-        },
-        {
-          "Charge": "BURGLARY OF HABITATION",
-          "BookInDate": "12/25/2026",
-          "Agency": "FORT WORTH PD",
-          "BondAmount": "$0.00",
-          "BondType": null,
-          "Hold": "",
-          "CaseNumber": null,
-          "BondSet": "No",
-          "Condition": "",
-          "BookingNumber": "4579540",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Tarrant County Active Bookings"
-        }
-      ],
-      "booking_numbers": [
-        "4579538",
-        "4579540"
-      ],
-      "age_status": "59 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/0237485.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
-    },
-    {
-      "full_name": "LEWIS, JASON",
-      "booking_number": "1057860",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 12/8/1978 (search results)",
-      "charges": [
-        "THEFT PROP >=$100<$750"
-      ],
-      "booking_datetime": "12/25/2026",
-      "facility_housing": "Tarrant County Corrections Center",
-      "photo_url": "",
-      "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1057860",
-      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:26:26-06:00",
-      "fetched_at": "2026-12-26T02:26:26-06:00",
-      "cid": "1057860",
-      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
-      "booking_details": [
-        {
-          "Charge": "THEFT PROP >=$100<$750",
-          "BookInDate": "12/25/2026",
-          "Agency": "FORT WORTH PD",
-          "BondAmount": "$0.00",
-          "BondType": null,
-          "Hold": "",
-          "CaseNumber": null,
-          "BondSet": "No",
-          "Condition": "",
-          "BookingNumber": "4579439",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Tarrant County Active Bookings"
-        }
-      ],
-      "booking_numbers": [
-        "4579439"
-      ],
-      "age_status": "48 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/1057860.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
-    },
-    {
-      "full_name": "YOUNGALLUMS, JAKHEERA",
-      "booking_number": "0999877",
-      "race": "Black",
-      "sex": "Female",
-      "age_or_dob": "DOB 7/24/1995 (search results)",
-      "charges": [
-        "INJURY CHILD/ELDERLY/DISABLE W/INT BODILY INJ"
-      ],
-      "booking_datetime": "12/25/2026",
-      "facility_housing": "Lon Evans Corrections Center",
-      "photo_url": "",
-      "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=0999877",
-      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:26:44-06:00",
-      "fetched_at": "2026-12-26T02:26:44-06:00",
-      "cid": "0999877",
-      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
-      "booking_details": [
-        {
-          "Charge": "INJURY CHILD/ELDERLY/DISABLE W/INT BODILY INJ",
-          "BookInDate": "12/25/2026",
-          "Agency": "FORT WORTH PD",
-          "BondAmount": "$0.00",
-          "BondType": null,
-          "Hold": "",
-          "CaseNumber": null,
-          "BondSet": "No",
-          "Condition": "",
-          "BookingNumber": "4579386",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Tarrant County Active Bookings"
-        }
-      ],
-      "booking_numbers": [
-        "4579386"
-      ],
-      "age_status": "31 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/0999877.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
-    },
-    {
-      "full_name": "SCOTT, MARSHALL",
-      "booking_number": "0023686",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 8/3/1947 (search results)",
+      "age_or_dob": "DOB 1/23/2003 (search results)",
       "charges": [
         "BURGLARY OF HABITATION"
       ],
-      "booking_datetime": "12/25/2026",
+      "booking_datetime": "12/26/2026",
       "facility_housing": "Tarrant County Corrections Center",
       "photo_url": "",
       "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=0023686",
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1029183",
       "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:27:02-06:00",
-      "fetched_at": "2026-12-26T02:27:02-06:00",
-      "cid": "0023686",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:30:58-06:00",
+      "fetched_at": "2026-12-27T02:30:58-06:00",
+      "cid": "1029183",
       "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
       "booking_details": [
         {
           "Charge": "BURGLARY OF HABITATION",
-          "BookInDate": "12/25/2026",
-          "Agency": "D396",
+          "BookInDate": "12/26/2026",
+          "Agency": "D432",
           "BondAmount": "$0.00",
           "BondType": null,
           "Hold": "",
-          "CaseNumber": "1930493",
+          "CaseNumber": "1819439",
           "BondSet": "No",
           "Condition": "",
-          "BookingNumber": "4579505",
+          "BookingNumber": "4579705",
           "WarrantNumber": null,
           "NoBondAllowed": null,
           "_section": "Tarrant County Active Bookings"
         }
       ],
       "booking_numbers": [
-        "4579505"
+        "4579705"
       ],
-      "age_status": "79 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/0023686.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
+      "age_status": "23 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/1029183.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
     },
     {
-      "full_name": "NGUYEN, HAROLD",
-      "booking_number": "0868185",
-      "race": "Asian",
-      "sex": "Male",
-      "age_or_dob": "DOB 4/2/1985 (search results)",
-      "charges": [
-        "DRIVING WHILE INTOXICATED 2ND"
-      ],
-      "booking_datetime": "12/25/2026",
-      "facility_housing": "Tarrant County Corrections Center",
-      "photo_url": "",
-      "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=0868185",
-      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:27:11-06:00",
-      "fetched_at": "2026-12-26T02:27:11-06:00",
-      "cid": "0868185",
-      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
-      "booking_details": [
-        {
-          "Charge": "DRIVING WHILE INTOXICATED 2ND",
-          "BookInDate": "12/25/2026",
-          "Agency": "N RICHLAND HILLS",
-          "BondAmount": "$0.00",
-          "BondType": null,
-          "Hold": "",
-          "CaseNumber": null,
-          "BondSet": "No",
-          "Condition": "",
-          "BookingNumber": "4579395",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Tarrant County Active Bookings"
-        }
-      ],
-      "booking_numbers": [
-        "4579395"
-      ],
-      "age_status": "41 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/0868185.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
-    },
-    {
-      "full_name": "NELSON, DONTREL",
-      "booking_number": "1089414",
-      "race": "Black",
-      "sex": "Male",
-      "age_or_dob": "DOB 3/21/1989 (search results)",
-      "charges": [
-        "COLLISION INVOLVING DAMAGE TO VEHICLE>=$200",
-        "RECKLESS DRIVING",
-        "EVADING ARREST DET W/VEH",
-        "COLLISION INVOLVING DAMAGE TO VEHICLE>=$200"
-      ],
-      "booking_datetime": "12/25/2026",
-      "facility_housing": "Tarrant County Corrections Center",
-      "photo_url": "",
-      "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1089414",
-      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:27:20-06:00",
-      "fetched_at": "2026-12-26T02:27:20-06:00",
-      "cid": "1089414",
-      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
-      "booking_details": [
-        {
-          "Charge": "COLLISION INVOLVING DAMAGE TO VEHICLE>=$200",
-          "BookInDate": "12/25/2026",
-          "Agency": "FORT WORTH PD",
-          "BondAmount": "$0.00",
-          "BondType": null,
-          "Hold": "",
-          "CaseNumber": null,
-          "BondSet": "No",
-          "Condition": "",
-          "BookingNumber": "4579511",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Tarrant County Active Bookings"
-        },
-        {
-          "Charge": "RECKLESS DRIVING",
-          "BookInDate": "12/25/2026",
-          "Agency": "FORT WORTH PD",
-          "BondAmount": "$0.00",
-          "BondType": null,
-          "Hold": "",
-          "CaseNumber": null,
-          "BondSet": "No",
-          "Condition": "",
-          "BookingNumber": "4579512",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Tarrant County Active Bookings"
-        },
-        {
-          "Charge": "EVADING ARREST DET W/VEH",
-          "BookInDate": "12/25/2026",
-          "Agency": "FORT WORTH PD",
-          "BondAmount": "$0.00",
-          "BondType": null,
-          "Hold": "",
-          "CaseNumber": null,
-          "BondSet": "No",
-          "Condition": "",
-          "BookingNumber": "4579513",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Tarrant County Active Bookings"
-        },
-        {
-          "Charge": "COLLISION INVOLVING DAMAGE TO VEHICLE>=$200",
-          "BookInDate": "12/25/2026",
-          "Agency": "FORT WORTH PD",
-          "BondAmount": "$0.00",
-          "BondType": null,
-          "Hold": "",
-          "CaseNumber": null,
-          "BondSet": "No",
-          "Condition": "",
-          "BookingNumber": "4579516",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Tarrant County Active Bookings"
-        }
-      ],
-      "booking_numbers": [
-        "4579511",
-        "4579512",
-        "4579513",
-        "4579516"
-      ],
-      "age_status": "37 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/1089414.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
-    },
-    {
-      "full_name": "HALL, BARBARA",
-      "booking_number": "0616788",
-      "race": "Black",
-      "sex": "Female",
-      "age_or_dob": "DOB 10/19/1983 (search results)",
-      "charges": [
-        "DRIVING WHILE INTOXICATED/OPEN ALCH CONTAINER"
-      ],
-      "booking_datetime": "12/25/2026",
-      "facility_housing": "Tarrant County Corrections Center",
-      "photo_url": "",
-      "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=0616788",
-      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:27:38-06:00",
-      "fetched_at": "2026-12-26T02:27:38-06:00",
-      "cid": "0616788",
-      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
-      "booking_details": [
-        {
-          "Charge": "DRIVING WHILE INTOXICATED/OPEN ALCH CONTAINER",
-          "BookInDate": "12/25/2026",
-          "Agency": "HURST PD",
-          "BondAmount": "$0.00",
-          "BondType": null,
-          "Hold": "",
-          "CaseNumber": null,
-          "BondSet": "No",
-          "Condition": "",
-          "BookingNumber": "4579463",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Tarrant County Active Bookings"
-        }
-      ],
-      "booking_numbers": [
-        "4579463"
-      ],
-      "age_status": "43 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/0616788.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
-    },
-    {
-      "full_name": "CAMPBELL, AMERRAH",
-      "booking_number": "1089400",
-      "race": "Black",
-      "sex": "Female",
-      "age_or_dob": "DOB 5/18/2004 (search results)",
-      "charges": [
-        "POSS CS PG 2 < 1G"
-      ],
-      "booking_datetime": "12/25/2026",
-      "facility_housing": "Tarrant County Corrections Center",
-      "photo_url": "",
-      "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1089400",
-      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:27:47-06:00",
-      "fetched_at": "2026-12-26T02:27:47-06:00",
-      "cid": "1089400",
-      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
-      "booking_details": [
-        {
-          "Charge": "POSS CS PG 2 < 1G",
-          "BookInDate": "12/25/2026",
-          "Agency": "MANSFIELD PD",
-          "BondAmount": "$0.00",
-          "BondType": null,
-          "Hold": "",
-          "CaseNumber": null,
-          "BondSet": "No",
-          "Condition": "",
-          "BookingNumber": "4579437",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Tarrant County Active Bookings"
-        }
-      ],
-      "booking_numbers": [
-        "4579437"
-      ],
-      "age_status": "22 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/1089400.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
-    },
-    {
-      "full_name": "REYES, ANTHONY",
-      "booking_number": "0886182",
+      "full_name": "KIMBLE, MARCUS",
+      "booking_number": "0813557",
       "race": "White",
       "sex": "Male",
-      "age_or_dob": "DOB 12/29/1995 (search results)",
+      "age_or_dob": "DOB 3/12/1994 (search results)",
       "charges": [
-        "ASSAULT CAUSES BODILY INJURY FAMILY VIOLENCE",
-        "ASSAULT CAUSES BODILY INJURY FAMILY VIOLENCE"
+        "POSS CS PG 1/1-B >=1G<4G"
       ],
-      "booking_datetime": "12/25/2026",
+      "booking_datetime": "12/26/2026",
       "facility_housing": "Tarrant County Corrections Center",
       "photo_url": "",
       "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=0886182",
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=0813557",
       "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:28:05-06:00",
-      "fetched_at": "2026-12-26T02:28:05-06:00",
-      "cid": "0886182",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:31:16-06:00",
+      "fetched_at": "2026-12-27T02:31:16-06:00",
+      "cid": "0813557",
       "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
       "booking_details": [
         {
-          "Charge": "ASSAULT CAUSES BODILY INJURY FAMILY VIOLENCE",
-          "BookInDate": "12/25/2026",
-          "Agency": "FORT WORTH PD",
-          "BondAmount": "$0.00",
-          "BondType": null,
+          "Charge": "POSS CS PG 1/1-B >=1G<4G",
+          "BookInDate": "12/26/2026",
+          "Agency": "AZLE PD",
+          "BondAmount": "$5,000.00",
+          "BondType": "Surety",
           "Hold": "",
           "CaseNumber": null,
-          "BondSet": "No",
+          "BondSet": "Yes",
           "Condition": "",
-          "BookingNumber": "4579519",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Tarrant County Active Bookings"
-        },
-        {
-          "Charge": "ASSAULT CAUSES BODILY INJURY FAMILY VIOLENCE",
-          "BookInDate": "12/25/2026",
-          "Agency": "FORT WORTH PD",
-          "BondAmount": "$0.00",
-          "BondType": null,
-          "Hold": "",
-          "CaseNumber": null,
-          "BondSet": "No",
-          "Condition": "",
-          "BookingNumber": "4579520",
+          "BookingNumber": "4579608",
           "WarrantNumber": null,
           "NoBondAllowed": null,
           "_section": "Tarrant County Active Bookings"
         }
       ],
       "booking_numbers": [
-        "4579519",
-        "4579520"
+        "4579608"
       ],
-      "age_status": "30 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/0886182.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
+      "age_status": "32 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/0813557.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
     },
     {
-      "full_name": "BROOKS, KELLY",
-      "booking_number": "1089381",
-      "race": "White",
-      "sex": "Female",
-      "age_or_dob": "DOB 5/20/1958 (search results)",
-      "charges": [
-        "DRIVING WHILE INTOXICATED W/CHILD UNDER 15 YOA",
-        "POSS CS PG 2 < 1G"
-      ],
-      "booking_datetime": "12/25/2026",
-      "facility_housing": "Tarrant County Corrections Center",
-      "photo_url": "",
-      "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1089381",
-      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:28:32-06:00",
-      "fetched_at": "2026-12-26T02:28:32-06:00",
-      "cid": "1089381",
-      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
-      "booking_details": [
-        {
-          "Charge": "DRIVING WHILE INTOXICATED W/CHILD UNDER 15 YOA",
-          "BookInDate": "12/25/2026",
-          "Agency": "GRAPEVINE PD",
-          "BondAmount": "$0.00",
-          "BondType": null,
-          "Hold": "",
-          "CaseNumber": null,
-          "BondSet": "No",
-          "Condition": "",
-          "BookingNumber": "4579407",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Tarrant County Active Bookings"
-        },
-        {
-          "Charge": "POSS CS PG 2 < 1G",
-          "BookInDate": "12/25/2026",
-          "Agency": "GRAPEVINE PD",
-          "BondAmount": "$0.00",
-          "BondType": null,
-          "Hold": "",
-          "CaseNumber": null,
-          "BondSet": "No",
-          "Condition": "",
-          "BookingNumber": "4579409",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Tarrant County Active Bookings"
-        }
-      ],
-      "booking_numbers": [
-        "4579407",
-        "4579409"
-      ],
-      "age_status": "68 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/1089381.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
-    },
-    {
-      "full_name": "HENDERSON, MARWAN",
-      "booking_number": "1089396",
+      "full_name": "ROSS, PRENTISS",
+      "booking_number": "0932523",
       "race": "Black",
       "sex": "Male",
-      "age_or_dob": "DOB 12/6/1999 (search results)",
+      "age_or_dob": "DOB 12/21/1992 (search results)",
       "charges": [
-        "DRIVING WHILE INTOXICATED 2ND"
+        "THEFT PROP <$100 W/PREV CONVIC"
       ],
-      "booking_datetime": "12/25/2026",
+      "booking_datetime": "12/26/2026",
       "facility_housing": "Tarrant County Corrections Center",
       "photo_url": "",
       "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1089396",
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=0932523",
       "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:29:08-06:00",
-      "fetched_at": "2026-12-26T02:29:08-06:00",
-      "cid": "1089396",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:31:52-06:00",
+      "fetched_at": "2026-12-27T02:31:52-06:00",
+      "cid": "0932523",
       "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
       "booking_details": [
         {
-          "Charge": "DRIVING WHILE INTOXICATED 2ND",
-          "BookInDate": "12/25/2026",
-          "Agency": "GRAPEVINE PD",
-          "BondAmount": "$0.00",
+          "Charge": "THEFT PROP <$100 W/PREV CONVIC",
+          "BookInDate": "12/26/2026",
+          "Agency": "FORT WORTH PD",
+          "BondAmount": "$1,500.00",
           "BondType": null,
           "Hold": "",
           "CaseNumber": null,
           "BondSet": "No",
           "Condition": "",
-          "BookingNumber": "4579431",
+          "BookingNumber": "4579517",
           "WarrantNumber": null,
           "NoBondAllowed": null,
           "_section": "Tarrant County Active Bookings"
         }
       ],
       "booking_numbers": [
-        "4579431"
+        "4579517"
       ],
-      "age_status": "27 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/1089396.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
+      "age_status": "34 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/0932523.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
     },
     {
-      "full_name": "MEDINA, STEVEN",
-      "booking_number": "1044883",
+      "full_name": "VASQUEZ, JOSE",
+      "booking_number": "1056061",
       "race": "White",
       "sex": "Male",
-      "age_or_dob": "DOB 11/27/1998 (search results)",
+      "age_or_dob": "DOB 11/2/2002 (search results)",
       "charges": [
         "DRIVING WHILE INTOXICATED BAC >= 0.15"
       ],
-      "booking_datetime": "12/25/2026",
+      "booking_datetime": "12/26/2026",
       "facility_housing": "Tarrant County Corrections Center",
       "photo_url": "",
       "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1044883",
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1056061",
       "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:29:35-06:00",
-      "fetched_at": "2026-12-26T02:29:35-06:00",
-      "cid": "1044883",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:32:19-06:00",
+      "fetched_at": "2026-12-27T02:32:19-06:00",
+      "cid": "1056061",
       "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
       "booking_details": [
         {
           "Charge": "DRIVING WHILE INTOXICATED BAC >= 0.15",
-          "BookInDate": "12/25/2026",
+          "BookInDate": "12/26/2026",
           "Agency": "CCC7",
           "BondAmount": "$0.00",
           "BondType": null,
           "Hold": "",
-          "CaseNumber": "1865896",
+          "CaseNumber": "1883348",
           "BondSet": "No",
           "Condition": "",
-          "BookingNumber": "4579490",
+          "BookingNumber": "4579677",
           "WarrantNumber": null,
           "NoBondAllowed": null,
           "_section": "Tarrant County Active Bookings"
         }
       ],
       "booking_numbers": [
-        "4579490"
+        "4579677"
       ],
-      "age_status": "28 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/1044883.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
+      "age_status": "24 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/1056061.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
     },
     {
-      "full_name": "AGUILARCIENFUEGOS, CESAR",
-      "booking_number": "1089378",
+      "full_name": "GRAHAM, TAYLOR",
+      "booking_number": "0721909",
       "race": "White",
       "sex": "Male",
-      "age_or_dob": "DOB 12/21/1999 (search results)",
+      "age_or_dob": "DOB 10/30/1989 (search results)",
       "charges": [
-        "DRIVING WHILE INTOXICATED/OPEN ALCH CONTAINER"
+        "CRIMINAL TRESPASS"
       ],
-      "booking_datetime": "12/25/2026",
+      "booking_datetime": "12/26/2026",
       "facility_housing": "Tarrant County Corrections Center",
       "photo_url": "",
       "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1089378",
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=0721909",
       "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:29:44-06:00",
-      "fetched_at": "2026-12-26T02:29:44-06:00",
-      "cid": "1089378",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:32:37-06:00",
+      "fetched_at": "2026-12-27T02:32:37-06:00",
+      "cid": "0721909",
       "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
       "booking_details": [
         {
-          "Charge": "DRIVING WHILE INTOXICATED/OPEN ALCH CONTAINER",
-          "BookInDate": "12/25/2026",
-          "Agency": "SOUTHLAKE PD",
-          "BondAmount": "$0.00",
+          "Charge": "CRIMINAL TRESPASS",
+          "BookInDate": "12/26/2026",
+          "Agency": "TARRANT CO HOSPITAL DISTRICT PD",
+          "BondAmount": "$500.00",
           "BondType": null,
           "Hold": "",
           "CaseNumber": null,
           "BondSet": "No",
           "Condition": "",
-          "BookingNumber": "4579405",
+          "BookingNumber": "4579610",
           "WarrantNumber": null,
           "NoBondAllowed": null,
           "_section": "Tarrant County Active Bookings"
         }
       ],
       "booking_numbers": [
-        "4579405"
+        "4579610"
       ],
-      "age_status": "27 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/1089378.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
+      "age_status": "37 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/0721909.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
     },
     {
-      "full_name": "HENRY, DAMIKEAL",
-      "booking_number": "1089377",
-      "race": "Black",
-      "sex": "Male",
-      "age_or_dob": "DOB 9/20/1994 (search results)",
-      "charges": [
-        "COLLISION INVOLVING DAMAGE TO VEHICLE>=$200",
-        "IRVING PD X3",
-        "ASSAULT CONTACT FAMILY VIOLENCE",
-        "ASSAULT FAMILY VIOLENCE OFF CONTACT"
-      ],
-      "booking_datetime": "12/25/2026",
-      "facility_housing": "Tarrant County Corrections Center",
-      "photo_url": "",
-      "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1089377",
-      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:30:02-06:00",
-      "fetched_at": "2026-12-26T02:30:02-06:00",
-      "cid": "1089377",
-      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
-      "booking_details": [
-        {
-          "Charge": "COLLISION INVOLVING DAMAGE TO VEHICLE>=$200",
-          "BookInDate": "12/25/2026",
-          "Agency": "N RICHLAND HILLS PD",
-          "BondAmount": "$0.00",
-          "BondType": null,
-          "Hold": "",
-          "CaseNumber": null,
-          "BondSet": "No",
-          "Condition": "",
-          "BookingNumber": "4579399",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Tarrant County Active Bookings"
-        },
-        {
-          "Charge": "IRVING PD X3",
-          "BookInDate": "12/25/2026",
-          "Agency": "IRVING PD",
-          "BondAmount": " ",
-          "BondType": null,
-          "Hold": " ",
-          "CaseNumber": null,
-          "BondSet": "No",
-          "Condition": " ",
-          "BookingNumber": "4579401",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Other Agency Active Bookings"
-        },
-        {
-          "Charge": "ASSAULT CONTACT FAMILY VIOLENCE",
-          "BookInDate": "12/25/2026",
-          "Agency": "DALLAS PD",
-          "BondAmount": " ",
-          "BondType": null,
-          "Hold": " ",
-          "CaseNumber": null,
-          "BondSet": "No",
-          "Condition": " ",
-          "BookingNumber": "4579403",
-          "WarrantNumber": "J24010852-01",
-          "NoBondAllowed": null,
-          "_section": "Other Agency Active Bookings"
-        },
-        {
-          "Charge": "ASSAULT FAMILY VIOLENCE OFF CONTACT",
-          "BookInDate": "12/25/2026",
-          "Agency": "CEDAR HILL PD",
-          "BondAmount": " ",
-          "BondType": null,
-          "Hold": " ",
-          "CaseNumber": null,
-          "BondSet": "No",
-          "Condition": " ",
-          "BookingNumber": "4579404",
-          "WarrantNumber": "2005080-4212",
-          "NoBondAllowed": null,
-          "_section": "Other Agency Active Bookings"
-        }
-      ],
-      "booking_numbers": [
-        "4579399",
-        "4579401",
-        "4579403",
-        "4579404"
-      ],
-      "age_status": "32 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/1089377.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
-    },
-    {
-      "full_name": "MUNOZ, EDUARDO",
-      "booking_number": "1089406",
+      "full_name": "MORENO, DANIEL",
+      "booking_number": "0390852",
       "race": "White",
       "sex": "Male",
-      "age_or_dob": "DOB 4/24/2003 (search results)",
-      "charges": [
-        "DRIVING WHILE INTOXICATED BAC >= 0.15"
-      ],
-      "booking_datetime": "12/25/2026",
-      "facility_housing": "Tarrant County Corrections Center",
-      "photo_url": "",
-      "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1089406",
-      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:30:11-06:00",
-      "fetched_at": "2026-12-26T02:30:11-06:00",
-      "cid": "1089406",
-      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
-      "booking_details": [
-        {
-          "Charge": "DRIVING WHILE INTOXICATED BAC >= 0.15",
-          "BookInDate": "12/25/2026",
-          "Agency": "EULESS PD",
-          "BondAmount": "$0.00",
-          "BondType": null,
-          "Hold": "",
-          "CaseNumber": null,
-          "BondSet": "No",
-          "Condition": "",
-          "BookingNumber": "4579462",
-          "WarrantNumber": null,
-          "NoBondAllowed": null,
-          "_section": "Tarrant County Active Bookings"
-        }
-      ],
-      "booking_numbers": [
-        "4579462"
-      ],
-      "age_status": "23 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/1089406.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
-    },
-    {
-      "full_name": "HICKS, DANNY",
-      "booking_number": "0382109",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "DOB 9/20/1971 (search results)",
+      "age_or_dob": "DOB 4/26/1976 (search results)",
       "charges": [
         "PAROLE VIOLATION"
       ],
-      "booking_datetime": "12/25/2026",
+      "booking_datetime": "12/26/2026",
       "facility_housing": "Tarrant County Corrections Center",
       "photo_url": "",
       "prior_bookings": [],
-      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=0382109",
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=0390852",
       "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:30:20-06:00",
-      "fetched_at": "2026-12-26T02:30:20-06:00",
-      "cid": "0382109",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:32:46-06:00",
+      "fetched_at": "2026-12-27T02:32:46-06:00",
+      "cid": "0390852",
       "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
       "booking_details": [
         {
           "Charge": "PAROLE VIOLATION",
-          "BookInDate": "12/25/2026",
+          "BookInDate": "12/26/2026",
           "Agency": "TDCJ",
           "BondAmount": " ",
           "BondType": null,
@@ -1569,19 +1173,185 @@
           "CaseNumber": null,
           "BondSet": "No",
           "Condition": " ",
-          "BookingNumber": "4579506",
-          "WarrantNumber": "04142026-04277329",
+          "BookingNumber": "4579648",
+          "WarrantNumber": "12262026-05312352",
           "NoBondAllowed": null,
           "_section": "Other Agency Active Bookings"
         }
       ],
       "booking_numbers": [
-        "4579506"
+        "4579648"
       ],
-      "age_status": "55 as of 2026-12-26 (from DOB)",
-      "photo_file": "photos/tarrant_county_tx/0382109.jpg",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
+      "age_status": "50 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/0390852.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
+    },
+    {
+      "full_name": "MORENOMEJIA, JOSE",
+      "booking_number": "1089458",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 7/9/1979 (search results)",
+      "charges": [
+        "DRIVING WHILE INTOXICATED"
+      ],
+      "booking_datetime": "12/26/2026",
+      "facility_housing": "Tarrant County Corrections Center",
+      "photo_url": "",
+      "prior_bookings": [],
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1089458",
+      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:32:55-06:00",
+      "fetched_at": "2026-12-27T02:32:55-06:00",
+      "cid": "1089458",
+      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
+      "booking_details": [
+        {
+          "Charge": "DRIVING WHILE INTOXICATED",
+          "BookInDate": "12/26/2026",
+          "Agency": "ARLINGTON PD",
+          "BondAmount": "$500.00",
+          "BondType": null,
+          "Hold": "",
+          "CaseNumber": null,
+          "BondSet": "No",
+          "Condition": "",
+          "BookingNumber": "4579674",
+          "WarrantNumber": null,
+          "NoBondAllowed": null,
+          "_section": "Tarrant County Active Bookings"
+        }
+      ],
+      "booking_numbers": [
+        "4579674"
+      ],
+      "age_status": "47 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/1089458.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
+    },
+    {
+      "full_name": "PORTER, AUTUMN",
+      "booking_number": "0885391",
+      "race": "Black",
+      "sex": "Female",
+      "age_or_dob": "DOB 10/23/1997 (search results)",
+      "charges": [
+        "INJURY CHILD/ELDERLY/DISABLE W/INT BODILY INJ",
+        "INJURY CHILD/ELDERLY/DISABLE W/INT BODILY INJ",
+        "ARLINGTON PD X5"
+      ],
+      "booking_datetime": "12/26/2026",
+      "facility_housing": "Tarrant County Corrections Center",
+      "photo_url": "",
+      "prior_bookings": [],
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=0885391",
+      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:33:13-06:00",
+      "fetched_at": "2026-12-27T02:33:13-06:00",
+      "cid": "0885391",
+      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
+      "booking_details": [
+        {
+          "Charge": "INJURY CHILD/ELDERLY/DISABLE W/INT BODILY INJ",
+          "BookInDate": "12/26/2026",
+          "Agency": "D297",
+          "BondAmount": "$25,000.00",
+          "BondType": null,
+          "Hold": "",
+          "CaseNumber": "1457472",
+          "BondSet": "No",
+          "Condition": "",
+          "BookingNumber": "4579621",
+          "WarrantNumber": null,
+          "NoBondAllowed": null,
+          "_section": "Tarrant County Active Bookings"
+        },
+        {
+          "Charge": "INJURY CHILD/ELDERLY/DISABLE W/INT BODILY INJ",
+          "BookInDate": "12/26/2026",
+          "Agency": "D297",
+          "BondAmount": "$25,000.00",
+          "BondType": null,
+          "Hold": "",
+          "CaseNumber": "1465720",
+          "BondSet": "No",
+          "Condition": "",
+          "BookingNumber": "4579623",
+          "WarrantNumber": null,
+          "NoBondAllowed": null,
+          "_section": "Tarrant County Active Bookings"
+        },
+        {
+          "Charge": "ARLINGTON PD X5",
+          "BookInDate": "12/26/2026",
+          "Agency": "ARLINGTON PD",
+          "BondAmount": " ",
+          "BondType": null,
+          "Hold": " ",
+          "CaseNumber": null,
+          "BondSet": "No",
+          "Condition": " ",
+          "BookingNumber": "4579625",
+          "WarrantNumber": null,
+          "NoBondAllowed": null,
+          "_section": "Other Agency Active Bookings"
+        }
+      ],
+      "booking_numbers": [
+        "4579621",
+        "4579623",
+        "4579625"
+      ],
+      "age_status": "29 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/0885391.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
+    },
+    {
+      "full_name": "MUNOZ, RICARDO",
+      "booking_number": "1050111",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 3/23/2000 (search results)",
+      "charges": [
+        "DRIVING WHILE INTOXICATED BAC >= 0.15"
+      ],
+      "booking_datetime": "12/26/2026",
+      "facility_housing": "Tarrant County Corrections Center",
+      "photo_url": "",
+      "prior_bookings": [],
+      "record_url": "https://inmatesearch.tarrantcounty.com/Home/Details?CID=1050111",
+      "source_agency": "Tarrant County Sheriff's Office (TX) - Inmate Search",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:33:22-06:00",
+      "fetched_at": "2026-12-27T02:33:22-06:00",
+      "cid": "1050111",
+      "photo_note": "photo embedded inline on the official page; one compressed JPEG stored in this repo",
+      "booking_details": [
+        {
+          "Charge": "DRIVING WHILE INTOXICATED BAC >= 0.15",
+          "BookInDate": "12/26/2026",
+          "Agency": "CC10",
+          "BondAmount": "$0.00",
+          "BondType": null,
+          "Hold": "",
+          "CaseNumber": "1883530",
+          "BondSet": "No",
+          "Condition": "",
+          "BookingNumber": "4579729",
+          "WarrantNumber": null,
+          "NoBondAllowed": null,
+          "_section": "Tarrant County Active Bookings"
+        }
+      ],
+      "booking_numbers": [
+        "4579729"
+      ],
+      "age_status": "26 as of 2026-12-27 (from DOB)",
+      "photo_file": "photos/tarrant_county_tx/1050111.jpg",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
     }
   ]
 }

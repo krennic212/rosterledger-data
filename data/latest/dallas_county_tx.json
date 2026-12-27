@@ -6,32 +6,60 @@
     "method": "targeted surname search (Census 2010 top surnames), incomplete by design",
     "queries_made": 200,
     "robots_note": "robots.txt 200 at https://www.dallascounty.org/robots.txt; path allowed for *",
-    "photo_url_sample_checks": {},
+    "photo_url_sample_checks": {
+      "https://www.dallascounty.org/jaillookup/api/image/1901e3b4-d8e0-13f0-7442-5d41f0499e85": "ok image/jpeg 824780 bytes",
+      "https://www.dallascounty.org/jaillookup/api/image/690025b5-2125-c522-fc1f-46b8984daf60": "ok image/jpeg 466623 bytes",
+      "https://www.dallascounty.org/jaillookup/api/image/470132a6-45be-5f42-586e-a36d864fa6c7": "ok image/jpeg 354603 bytes"
+    },
     "stop_reason": "",
     "note": "Pointer copy: the records collected in the newest run (no photo copies). The full accumulated set is in master_shards.",
-    "run_date": "2026-12-26",
-    "record_count": 0,
+    "run_date": "2026-12-27",
+    "record_count": 1,
     "dropped_missing_photo_or_race": 0,
     "minor_filter": {
-      "input": 0,
-      "kept": 0,
-      "dropped_minor_as_of_run_date": 0,
+      "input": 3,
+      "kept": 1,
+      "dropped_minor_as_of_run_date": 2,
       "dropped_marked_juvenile_or_expunged": 0,
       "kept_no_age_or_dob": 0,
       "kept_only_because_of_as_of_rule": 0
     },
     "dropped_placeholder_photo": 0,
-    "generated_at": "2026-12-26T02:25:45-06:00",
+    "generated_at": "2026-12-27T02:28:34-06:00",
     "dropped_photo_not_loading": 0,
-    "all_photos_verified_at": "2026-12-26T06:33:41-06:00",
-    "records_in_this_run": 0,
-    "master_record_count": 171,
+    "all_photos_verified_at": "2026-12-27T06:58:36-06:00",
+    "records_in_this_run": 1,
+    "master_record_count": 172,
     "master_shards": [
       "data/records/dallas_county_tx/dallas_county_tx_0001.json"
     ],
     "part": 1,
     "parts": 1,
-    "part_record_count": 0
+    "part_record_count": 1
   },
-  "records": []
+  "records": [
+    {
+      "full_name": "JOHNSON, ANTWUAN",
+      "booking_number": "26059122",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1998-10-31",
+      "charges": [],
+      "booking_datetime": "2026-12-27",
+      "facility_housing": "",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/470132a6-45be-5f42-586e-a36d864fa6c7",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26059122",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-27T08:28:23Z (UTC, as stated); fetched 2026-12-27T02:28:23-06:00",
+      "fetched_at": "2026-12-27T02:28:23-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [],
+      "holds": [],
+      "total_bond_amount": 0,
+      "age_status": "28 as of 2026-12-27 (from DOB)",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
+    }
+  ]
 }

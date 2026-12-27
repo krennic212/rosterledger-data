@@ -5,35 +5,35 @@
     "source_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100?InCustody=True",
     "method": "full public in-custody roster + official detail pages (plain HTTP)",
     "robots_note": "no robots.txt (404) at https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com; path allowed for *",
-    "roster_people_listed": 580,
+    "roster_people_listed": 582,
     "photo_url_sample_checks": {
-      "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Photo/1CS2PFWG?type=Full": "ok image/jpeg 21864 bytes",
-      "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Photo/1CS2NEXQ?type=Full": "ok image/jpeg 23711 bytes",
-      "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Photo/1CS2OF10?type=Full": "ok image/jpeg 28697 bytes"
+      "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Photo/1CS2P4PC?type=Full": "ok image/jpeg 24259 bytes",
+      "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Photo/1CS2FXIV?type=Full": "ok image/jpeg 25993 bytes",
+      "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Photo/1CS2PFWG?type=Full": "ok image/jpeg 21864 bytes"
     },
     "stop_reason": "",
-    "run_date": "2026-12-26",
-    "record_count": 573,
-    "dropped_missing_photo_or_race": 7,
+    "run_date": "2026-12-27",
+    "record_count": 577,
+    "dropped_missing_photo_or_race": 5,
     "minor_filter": {
-      "input": 573,
-      "kept": 573,
+      "input": 577,
+      "kept": 577,
       "dropped_minor_as_of_run_date": 0,
       "dropped_marked_juvenile_or_expunged": 0,
       "kept_no_age_or_dob": 0,
       "kept_only_because_of_as_of_rule": 0
     },
     "dropped_placeholder_photo": 0,
-    "generated_at": "2026-12-26T02:37:01-06:00",
-    "records_in_this_run": 573,
-    "master_record_count": 775,
+    "generated_at": "2026-12-27T02:39:35-06:00",
+    "records_in_this_run": 577,
+    "master_record_count": 782,
     "master_shards": [
       "data/records/chesapeake_va/chesapeake_va_0001.json"
     ],
     "note": "Pointer copy: the records collected in the newest run (no photo copies). The full accumulated set is in master_shards.",
     "part": 1,
     "parts": 1,
-    "part_record_count": 573
+    "part_record_count": 577
   },
   "records": [
     {
@@ -61,7 +61,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Abreu, Nataniel",
@@ -88,7 +88,7 @@
       "classification": "",
       "age_status": "24 as of 2026-12-25 (age shown on page, treated as current)",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Adams, Mario Devon",
@@ -115,7 +115,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Aguiar, Michael",
@@ -142,7 +142,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Aguilar Amaya, Miguel Angel",
@@ -169,7 +169,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Allen, Patrick Lee",
@@ -196,7 +196,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Allen, Wayne Anthony",
@@ -224,7 +224,7 @@
       "classification": "",
       "age_status": "43 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "ALLISON, JACQUAN DAMEYON",
@@ -257,7 +257,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Alston, Ezra Rockem",
@@ -286,7 +286,7 @@
       "classification": "",
       "age_status": "28 as of 2026-12-25 (age shown on page, treated as current)",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Alvares-Reyes, Luis Armando",
@@ -327,7 +327,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Alvarez, Zaqeuo Santiz",
@@ -354,7 +354,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Alverez-Gomez, Salomon",
@@ -382,7 +382,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Alvich, Peter Joseph Second",
@@ -414,7 +414,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Amstutz, Keashun Rontel",
@@ -453,7 +453,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Andrews, James Edward Third",
@@ -480,7 +480,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Ange, Michael Bernard Third",
@@ -513,7 +513,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Ansell, Jarrett Leeton",
@@ -555,7 +555,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Arnold, Gregory Brandon",
@@ -587,7 +587,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Austin, Kyle Thomas",
@@ -616,7 +616,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Axtell, Deborah Putnam",
@@ -648,7 +648,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Baker, Amanda Elizabeth",
@@ -684,7 +684,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Baker, Christopher James",
@@ -715,7 +715,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Banks, Manuel Marvin Antonio",
@@ -743,7 +743,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Banks, Roderick",
@@ -772,7 +772,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Barnes, Pamela Jane",
@@ -800,7 +800,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Barnes, Ronnie Jerome",
@@ -829,7 +829,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Barnett, Richard Andrew",
@@ -863,7 +863,7 @@
       "classification": "",
       "age_status": "49 as of 2026-12-11 (age shown on page, treated as current)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Barzey, Paget Jeremiah",
@@ -893,7 +893,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Battle, Travon Terrell",
@@ -920,7 +920,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Bauman, Lijuah Lamar",
@@ -956,7 +956,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Bautista Gomez, Miguel",
@@ -983,7 +983,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Baxter, Donyea Morrell",
@@ -1010,7 +1010,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Bazemore, Marvin Eli Junior",
@@ -1037,7 +1037,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Beach, Crystal Denise",
@@ -1067,7 +1067,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Beale, James Leroy Junior",
@@ -1096,7 +1096,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Beaman, Darrell Keith",
@@ -1126,7 +1126,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Beamon, Issac Damont",
@@ -1155,7 +1155,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Beamon, Russell Woodrow",
@@ -1183,7 +1183,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Bell, Dexter Deshawn",
@@ -1212,7 +1212,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Bell, Travon",
@@ -1239,7 +1239,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Bell, Zyshon Riakeem",
@@ -1266,7 +1266,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Benjamin, Jasmine Tydreya",
@@ -1293,7 +1293,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "BENTON-HOUSTON, MIKAI ANTONIO",
@@ -1325,7 +1325,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Billingsley, Ukiah GAGE",
@@ -1352,7 +1352,7 @@
       "classification": "",
       "age_status": "37 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Billups, Kyng Sun Jedidiah",
@@ -1396,7 +1396,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Bingham, Derek Randall",
@@ -1423,7 +1423,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Bishop, Melvinto Bernard",
@@ -1452,7 +1452,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Blake, Christopher Tracy",
@@ -1484,7 +1484,7 @@
       "classification": "",
       "age_status": "40 as of 2026-12-24 (age shown on page, treated as current)",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Blaufus, Melissa Ann",
@@ -1512,7 +1512,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Blow, Irving Conrad Senior",
@@ -1541,7 +1541,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Boley, Brianna Nicole",
@@ -1569,7 +1569,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Bone, David Christopher",
@@ -1628,7 +1628,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Boone, Michael Lamont",
@@ -1660,7 +1660,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Boothe, Charles Amos Third",
@@ -1695,7 +1695,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Borden, Quatavious Lapatrick",
@@ -1722,7 +1722,7 @@
       "classification": "",
       "age_status": "36 as of 2026-12-26 (age shown on page, treated as current)",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Bostain, Jason Edwin",
@@ -1761,7 +1761,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Boswell, Sedrick Dontae",
@@ -1788,7 +1788,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Bourgeois, Vincent Alexander",
@@ -1817,7 +1817,7 @@
       "classification": "",
       "age_status": "34 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Bowden, Justin",
@@ -1851,7 +1851,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Bowman, Jasma Nicole",
@@ -1881,7 +1881,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Boyd, Travis Lee",
@@ -1912,7 +1912,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Brafman, Bernard",
@@ -1948,7 +1948,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Branch, Tyler Vaughn",
@@ -1975,7 +1975,7 @@
       "classification": "",
       "age_status": "30 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Brannick, Daniel John",
@@ -2004,7 +2004,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Braye, Vernon  Junior",
@@ -2031,7 +2031,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Britt, Maurice Ray Third",
@@ -2058,7 +2058,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Britt, Michael Wayne",
@@ -2087,7 +2087,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Brooks, Antoine Degerald Second",
@@ -2114,7 +2114,7 @@
       "classification": "",
       "age_status": "37 as of 2026-12-12 (age shown on page, treated as current)",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Brooks, Marlon Demetris",
@@ -2147,7 +2147,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "BROOKS, STEPHEN QUINCY",
@@ -2174,7 +2174,7 @@
       "classification": "",
       "age_status": "46 as of 2026-12-15 (age shown on page, treated as current)",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Brougher, Nicholas David",
@@ -2201,7 +2201,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Brown, Andrea Monique",
@@ -2228,7 +2228,7 @@
       "classification": "",
       "age_status": "49 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Brown, Corri",
@@ -2269,7 +2269,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Brown, Duane Darnell",
@@ -2296,7 +2296,7 @@
       "classification": "",
       "age_status": "49 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Brown, Khadduri Trevan",
@@ -2325,7 +2325,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Brown, Lauren Janette",
@@ -2354,7 +2354,7 @@
       "classification": "",
       "age_status": "29 as of 2026-12-26 (age shown on page, treated as current)",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Browning, Brandon Christopher",
@@ -2384,7 +2384,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Bulloch, Travis Vaughn",
@@ -2416,7 +2416,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Bullock, Henifa Angelo",
@@ -2458,7 +2458,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Bullock, Tyjohn Eugene",
@@ -2486,7 +2486,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "BURCH, PEYTON CUINN",
@@ -2521,7 +2521,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Burke, Jermaine Antwan",
@@ -2550,7 +2550,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Burke, Kiera Denise",
@@ -2578,7 +2578,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Burkhardt, Charles Robert Third",
@@ -2605,7 +2605,7 @@
       "classification": "",
       "age_status": "28 as of 2026-12-12 (age shown on page, treated as current)",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Butler, Marshall Thomas Junior",
@@ -2672,7 +2672,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Butts, Maurice Eugene",
@@ -2701,7 +2701,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Byrd, Richard Henry",
@@ -2743,7 +2743,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Byrum, Brian Keith",
@@ -2787,7 +2787,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Caffee, Dornice FRANCINE",
@@ -2815,7 +2815,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Calvert, Samuel Wayne Junior",
@@ -2846,7 +2846,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Cannon, Sherrod Marquis",
@@ -2880,7 +2880,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Cano Rodriguez, Ervin Ariel",
@@ -2910,7 +2910,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Cardin, Timothy Paul",
@@ -2940,7 +2940,7 @@
       "classification": "",
       "age_status": "45 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Carlin, Marcus Cruz",
@@ -2973,7 +2973,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Carr, Javone Eugene",
@@ -3009,7 +3009,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Carranza Mejia, Gaby Mariela",
@@ -3036,7 +3036,7 @@
       "classification": "",
       "age_status": "26 as of 2026-12-26 (age shown on page, treated as current)",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Chen, Regina Sade",
@@ -3063,7 +3063,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Chesson, Timothy Angelo",
@@ -3096,7 +3096,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Childs, Shamika Nicole",
@@ -3129,7 +3129,7 @@
       "classification": "",
       "age_status": "40 as of 2026-12-23 (age shown on page, treated as current)",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "CHURCH, MARCUS ANTHONY",
@@ -3160,7 +3160,7 @@
       "classification": "",
       "age_status": "33 as of 2026-12-15 (age shown on page, treated as current)",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Cieniewicz, Michael William",
@@ -3187,7 +3187,7 @@
       "classification": "",
       "age_status": "34 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Claiborne, Jaquan Rahshawn",
@@ -3220,7 +3220,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Clark, Isaiah Kealynn",
@@ -3249,7 +3249,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Cleveland, Matthew Anthony",
@@ -3280,7 +3280,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Cobb, William Tyler Senior",
@@ -3311,7 +3311,35 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
+    },
+    {
+      "full_name": "Cockrill, Kenneth Ray",
+      "booking_number": "2026-00007942",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "Age 46",
+      "charges": [
+        "Strangulation resulting in wounding or bodily injury (Felony)",
+        "Simple assault, assault and battery (Misdemeanor)"
+      ],
+      "booking_datetime": "12/26/2026 10:40 PM",
+      "facility_housing": "",
+      "photo_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Photo/1CS2PYC0?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Detail/-3272113",
+      "source_agency": "City of Chesapeake (VA) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:19:40-06:00",
+      "fetched_at": "2026-12-27T02:19:40-06:00",
+      "subject_number": "62615",
+      "photo_date": "12/26/2026 11:43 PM",
+      "arresting_or_origin_agency": "CHESAPEAKE POLICE DEPARTMENT",
+      "total_bond": "$0.00",
+      "prisoner_type": "",
+      "classification": "",
+      "age_status": "46 as of 2026-12-27 (age shown on page, treated as current)",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Coggins, Curtis Earl",
@@ -3344,7 +3372,7 @@
       "classification": "",
       "age_status": "52 as of 2026-12-11 (age shown on page, treated as current)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Coley, Bobby Mitchell",
@@ -3373,7 +3401,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Collins, Daniel James Junior",
@@ -3412,7 +3440,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Collins, Jason Andrews",
@@ -3444,7 +3472,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Collins, William Theodore",
@@ -3473,7 +3501,7 @@
       "classification": "",
       "age_status": "32 as of 2026-12-24 (age shown on page, treated as current)",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Combs, Terry Paul Junior",
@@ -3503,7 +3531,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Compton, Robert Wayne Junior",
@@ -3534,7 +3562,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Conley, Darius Mikiel",
@@ -3566,7 +3594,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Conn, David William",
@@ -3599,7 +3627,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Copeland, Shaquan Jacoby",
@@ -3646,7 +3674,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Costello, Matthew Edward",
@@ -3677,7 +3705,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Cota Rivas, Emerson Balmore",
@@ -3710,7 +3738,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Courtney, Randell Deshawn",
@@ -3739,7 +3767,7 @@
       "classification": "",
       "age_status": "57 as of 2026-12-23 (age shown on page, treated as current)",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Couther, Ayshuan Treyvon Lee",
@@ -3770,7 +3798,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Cross, Adrian Nicole",
@@ -3797,7 +3825,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Cross, Herschell Teeshawn Third",
@@ -3824,7 +3852,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Crutcher, Day'jun Tyrell",
@@ -3863,7 +3891,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Cuffee, Anthony Leon",
@@ -3893,7 +3921,7 @@
       "classification": "",
       "age_status": "56 as of 2026-12-22 (age shown on page, treated as current)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Cuffee, Lashell Michon",
@@ -3920,7 +3948,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Custis, Johnny Major",
@@ -3948,7 +3976,7 @@
       "classification": "",
       "age_status": "56 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Dancy, Courtney Mari Adrenor",
@@ -3982,7 +4010,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Darcus, Levetta Shevetta",
@@ -4010,7 +4038,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Darling, Jonathan STEWART",
@@ -4037,7 +4065,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Davis, Brianna Nicole",
@@ -4066,7 +4094,7 @@
       "classification": "",
       "age_status": "36 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Davis, Camonte Marquez",
@@ -4097,7 +4125,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Davis, David Charles",
@@ -4137,7 +4165,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Davis, David Macarthur",
@@ -4166,7 +4194,7 @@
       "classification": "",
       "age_status": "51 as of 2026-12-24 (age shown on page, treated as current)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Davis, Dreon Jaquel",
@@ -4200,7 +4228,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Davis, Tamika Michelle",
@@ -4229,7 +4257,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Davis, Zavier Mcstraphils",
@@ -4256,7 +4284,7 @@
       "classification": "",
       "age_status": "22 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Davis-Holley, Tyjhae Jaikel",
@@ -4285,7 +4313,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Daye, Keith Gerrod",
@@ -4314,7 +4342,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Demiel, Decorelle Jermaine",
@@ -4351,7 +4379,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Dennis, Rachel Lynn",
@@ -4380,7 +4408,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Denson, Weldon Robert Third",
@@ -4408,7 +4436,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Diggs, John Sherman Junior",
@@ -4441,7 +4469,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Doane, Alton Jessie",
@@ -4475,7 +4503,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Dowson, Jeremy Raymond Junior",
@@ -4503,7 +4531,7 @@
       "classification": "",
       "age_status": "25 as of 2026-12-26 (age shown on page, treated as current)",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Dozier, John Levy Junior",
@@ -4544,7 +4572,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Drew, Lazhon Nathaniel",
@@ -4574,7 +4602,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Driver, Barron Deshawn",
@@ -4606,7 +4634,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Drury, Justin Neal",
@@ -4638,7 +4666,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Dulgarian, Randy Allen",
@@ -4669,7 +4697,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Duren, Mason Zachary",
@@ -4699,7 +4727,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Dutton, Amanda Leah",
@@ -4726,7 +4754,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Dyer, Donald Patrick",
@@ -4754,34 +4782,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
-    },
-    {
-      "full_name": "Ealey, Marcus Maurice",
-      "booking_number": "2026-00007813",
-      "race": "African American",
-      "sex": "Male",
-      "age_or_dob": "Age 36",
-      "charges": [
-        "Second conviction within 5 to 10 years (Misdemeanor)"
-      ],
-      "booking_datetime": "12/19/2026 8:32 AM",
-      "facility_housing": "",
-      "photo_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Photo/1CS2PT4S?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Detail/-3275442",
-      "source_agency": "City of Chesapeake (VA) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-20T02:14:28-06:00",
-      "fetched_at": "2026-12-20T02:14:28-06:00",
-      "subject_number": "97720",
-      "photo_date": "12/19/2026 10:11 AM",
-      "arresting_or_origin_agency": "Chesapeake Sheriff's Office",
-      "total_bond": "$0.00",
-      "prisoner_type": "",
-      "classification": "",
-      "age_status": "36 as of 2026-12-20 (age shown on page, treated as current)",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Eason, John  Junior",
@@ -4809,7 +4810,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Ecklin, Gregory  Senior",
@@ -4836,7 +4837,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Elkins, April Melissa",
@@ -4863,7 +4864,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Ellis, Shawn Lamar",
@@ -4892,7 +4893,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "English, Ciara Meshae",
@@ -4936,7 +4937,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Eshun, Gilbert Adjei Junior",
@@ -4970,7 +4971,7 @@
       "classification": "",
       "age_status": "38 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Etheridge, Christopher Lamont",
@@ -5003,7 +5004,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Eubanks, Aaron Ryan",
@@ -5038,7 +5039,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Evans, Cory Terrell",
@@ -5067,7 +5068,7 @@
       "classification": "",
       "age_status": "35 as of 2026-12-15 (age shown on page, treated as current)",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Ferebee, Robert Taylor Third",
@@ -5094,7 +5095,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Ferguson, Deandre Lamar",
@@ -5131,7 +5132,7 @@
       "classification": "",
       "age_status": "26 as of 2026-12-14 (age shown on page, treated as current)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Ferrell, Winfred Walker Junior",
@@ -5164,7 +5165,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "FIELDS, TAKAREE ALEXANDER",
@@ -5191,7 +5192,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Figueroa, Leo Fernando",
@@ -5220,7 +5221,34 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
+    },
+    {
+      "full_name": "Figueroa, Teofilo",
+      "booking_number": "2026-00007943",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "Age 49",
+      "charges": [
+        "Temporary hold (Misdemeanor)"
+      ],
+      "booking_datetime": "12/26/2026 11:06 PM",
+      "facility_housing": "",
+      "photo_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Photo/1CS2PY9X?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Detail/-3808390",
+      "source_agency": "City of Chesapeake (VA) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:22:13-06:00",
+      "fetched_at": "2026-12-27T02:22:13-06:00",
+      "subject_number": "84406",
+      "photo_date": "12/26/2026 9:02 PM",
+      "arresting_or_origin_agency": "Chesapeake Sheriff's Office",
+      "total_bond": "$0.00",
+      "prisoner_type": "",
+      "classification": "",
+      "age_status": "49 as of 2026-12-27 (age shown on page, treated as current)",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "FINDLAY, MEDHANYE AMEDEO",
@@ -5247,7 +5275,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Finesilver, Brandon Allen",
@@ -5275,7 +5303,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Fisher, Jonah Junior Third",
@@ -5302,7 +5330,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Fletcher, Matthew Cory",
@@ -5330,7 +5358,7 @@
       "classification": "",
       "age_status": "34 as of 2026-12-24 (age shown on page, treated as current)",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Foreman, Brittney Angel Dianeek",
@@ -5363,7 +5391,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Foreman, Tanya Shabrentay",
@@ -5396,14 +5424,14 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Forrest, John Ba'ray",
       "booking_number": "2026-00006783",
       "race": "African American",
       "sex": "Male",
-      "age_or_dob": "Age 31",
+      "age_or_dob": "Age 32",
       "charges": [
         "Contempt Of Court - Fail To Appear-Fel/Misd/Summons (Misdemeanor)",
         "Fail to comply with support obligation, payroll deduction (Misdemeanor)",
@@ -5420,17 +5448,17 @@
       "prior_bookings": [],
       "record_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Detail/-3256780",
       "source_agency": "City of Chesapeake (VA) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:25:27-06:00",
-      "fetched_at": "2026-12-09T12:25:27-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:22:30-06:00",
+      "fetched_at": "2026-12-27T02:22:30-06:00",
       "subject_number": "15269",
       "photo_date": "10/31/2026 11:50 AM",
       "arresting_or_origin_agency": "CHESAPEAKE POLICE DEPARTMENT",
       "total_bond": "$3,500.00",
-      "age_status": "31 as of 2026-12-09 (age shown on page, treated as current)",
+      "age_status": "32 as of 2026-12-27 (age shown on page, treated as current)",
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Freeman, Kelvin David",
@@ -5458,7 +5486,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Gadsden, Khiry Malik",
@@ -5485,7 +5513,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Gale, Chad Allen",
@@ -5513,7 +5541,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Gallagher, Dawn Marie",
@@ -5552,7 +5580,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Garner, Bronson Tores",
@@ -5580,7 +5608,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Gauvin, Dale Edward",
@@ -5615,7 +5643,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Gauvin, Joshua Adam",
@@ -5644,7 +5672,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Gilchrist, Preston Craig",
@@ -5672,7 +5700,7 @@
       "classification": "",
       "age_status": "67 as of 2026-12-24 (age shown on page, treated as current)",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Giles, Jaron Lamont",
@@ -5702,7 +5730,7 @@
       "classification": "",
       "age_status": "43 as of 2026-12-12 (age shown on page, treated as current)",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Gillikin, Charles Cicero Junior",
@@ -5732,7 +5760,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Glover, John Roger",
@@ -5763,7 +5791,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Godfrey, Laura Ann",
@@ -5793,7 +5821,7 @@
       "classification": "",
       "age_status": "43 as of 2026-12-23 (age shown on page, treated as current)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Godfrey, Micah Cortez",
@@ -5822,7 +5850,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Goldsberry, Stephen Joseph",
@@ -5849,7 +5877,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Gomer, Monte Lance",
@@ -5880,7 +5908,7 @@
       "classification": "",
       "age_status": "54 as of 2026-12-23 (age shown on page, treated as current)",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "GOMEZ VANEGAS, JAVIER JUAN",
@@ -5908,7 +5936,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Goodman, Lynwood Alphonzo",
@@ -5937,34 +5965,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
-    },
-    {
-      "full_name": "Grant, Jalen Lamont",
-      "booking_number": "2026-00006884",
-      "race": "African American",
-      "sex": "Male",
-      "age_or_dob": "Age 34",
-      "charges": [
-        "Probation violation - Felony (Felony)"
-      ],
-      "booking_datetime": "11/5/2026 11:28 AM",
-      "facility_housing": "",
-      "photo_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Photo/1CS2ONQX?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Detail/-3274170",
-      "source_agency": "City of Chesapeake (VA) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:26:19-06:00",
-      "fetched_at": "2026-12-09T12:26:19-06:00",
-      "subject_number": "96514",
-      "photo_date": "11/5/2026 12:18 PM",
-      "arresting_or_origin_agency": "Chesapeake Sheriff's Office",
-      "total_bond": "$0.00",
-      "age_status": "34 as of 2026-12-09 (age shown on page, treated as current)",
-      "first_seen": "2026-12-09",
-      "prisoner_type": "",
-      "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Gray, Corvette",
@@ -5992,7 +5993,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Gray, Kyheem",
@@ -6024,7 +6025,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Green, Anthony Bernard",
@@ -6054,7 +6055,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Green, Demetrius Antonio Junior",
@@ -6086,7 +6087,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Green, Matthew Scott",
@@ -6147,7 +6148,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Greene, Matthew Hiram",
@@ -6184,7 +6185,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Greenspan, Bryan Marc",
@@ -6219,7 +6220,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Greggs, Donte Jamuel",
@@ -6246,7 +6247,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Griffith, Akeya Quantasha",
@@ -6280,7 +6281,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Grimes, Chad Denard",
@@ -6311,7 +6312,7 @@
       "classification": "",
       "age_status": "37 as of 2026-12-23 (age shown on page, treated as current)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Grimes, Raymond Alfonzo",
@@ -6338,7 +6339,7 @@
       "classification": "",
       "age_status": "37 as of 2026-12-24 (age shown on page, treated as current)",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Gumbs, Jaquan Demoi",
@@ -6385,7 +6386,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Gurney-Proctor, Malulani Glen",
@@ -6416,7 +6417,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hales, Harold Junior",
@@ -6448,7 +6449,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Haley, Michael David",
@@ -6497,7 +6498,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hall, Kevin Mark",
@@ -6530,7 +6531,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hamlin, Herman Lenell Junior",
@@ -6558,7 +6559,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hamlin, William Antonio Junior",
@@ -6587,7 +6588,7 @@
       "classification": "",
       "age_status": "38 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hammond, Cedric Jamar",
@@ -6620,7 +6621,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hanson, Julie Anne",
@@ -6648,7 +6649,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hardy, Henry Thomas Junior",
@@ -6678,7 +6679,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hardy, Yuma",
@@ -6705,7 +6706,7 @@
       "classification": "",
       "age_status": "24 as of 2026-12-23 (age shown on page, treated as current)",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hare, Curtis Lamont",
@@ -6744,7 +6745,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hargrave, Deleon Juan Junior",
@@ -6771,7 +6772,7 @@
       "classification": "",
       "age_status": "28 as of 2026-12-21 (age shown on page, treated as current)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "HARMON, MARKIECE O' BRYANT",
@@ -6798,7 +6799,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Harmon, Rickie Kenyata",
@@ -6829,7 +6830,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Harper, Demontray Lamont",
@@ -6859,7 +6860,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Harris, Aric Antonio",
@@ -6887,7 +6888,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Harris, Jonathan Devar Junior",
@@ -6922,7 +6923,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Harris, Reginald",
@@ -6949,7 +6950,7 @@
       "classification": "",
       "age_status": "64 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Harrison, Dashaun Jamal",
@@ -6986,7 +6987,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hash, Ross Love Howard Junior",
@@ -7017,7 +7018,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "HASKINS, DAVID WILEY Junior",
@@ -7046,7 +7047,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hassell, Tatyana Marie",
@@ -7073,7 +7074,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hatcher, Paul Douglas Junior",
@@ -7127,14 +7128,14 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hawkins, Christopher Santiago",
       "booking_number": "2026-00002066",
       "race": "White",
       "sex": "Male",
-      "age_or_dob": "Age 28",
+      "age_or_dob": "Age 29",
       "charges": [
         "Force, threat, intimidation with serious injury (Felony)",
         "By force, threat, intim. or via mental incap/helpless of victim (Felony)",
@@ -7147,17 +7148,17 @@
       "prior_bookings": [],
       "record_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Detail/-3762000",
       "source_agency": "City of Chesapeake (VA) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:27:44-06:00",
-      "fetched_at": "2026-12-09T12:27:44-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:24:45-06:00",
+      "fetched_at": "2026-12-27T02:24:45-06:00",
       "subject_number": "72185",
       "photo_date": "4/10/2026 11:57 AM",
       "arresting_or_origin_agency": "CHESAPEAKE POLICE DEPARTMENT",
       "total_bond": "$0.00",
-      "age_status": "28 as of 2026-12-09 (age shown on page, treated as current)",
+      "age_status": "29 as of 2026-12-27 (age shown on page, treated as current)",
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hayes, Brian Richard",
@@ -7187,7 +7188,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hayes, Justin Brooks",
@@ -7220,7 +7221,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hayes, Shakema Evelyn",
@@ -7257,7 +7258,7 @@
       "classification": "",
       "age_status": "44 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hayward, Evion Kamore",
@@ -7285,7 +7286,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Herrera-Smith, Richmond Aubrey Wayne",
@@ -7313,7 +7314,7 @@
       "classification": "",
       "age_status": "21 as of 2026-12-26 (age shown on page, treated as current)",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Herring, Tyler Lee",
@@ -7340,7 +7341,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hickey, Raven Christopher",
@@ -7367,7 +7368,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hicks, Bryson Joshua",
@@ -7396,7 +7397,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Higgins, Brandon Chase",
@@ -7441,7 +7442,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hill, Cedric Lemont Junior",
@@ -7468,7 +7469,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hill, James Alfred",
@@ -7495,7 +7496,7 @@
       "classification": "",
       "age_status": "46 as of 2026-12-25 (age shown on page, treated as current)",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hill, Jasper  Junior",
@@ -7525,7 +7526,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hill, Jerone Amontia",
@@ -7556,7 +7557,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hines, Steven Lamont",
@@ -7588,7 +7589,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hitt, Robert Eugene",
@@ -7615,7 +7616,7 @@
       "classification": "",
       "age_status": "59 as of 2026-12-25 (age shown on page, treated as current)",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hodege, Stefan Xazier",
@@ -7644,7 +7645,7 @@
       "classification": "",
       "age_status": "28 as of 2026-12-26 (age shown on page, treated as current)",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hodges, Mark Anthony Second",
@@ -7676,7 +7677,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Holmes, William Rondell",
@@ -7703,7 +7704,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Houmita, Omar",
@@ -7736,7 +7737,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Howard, Shearton Lewis Junior",
@@ -7764,7 +7765,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Howard, Tyshawn Malik",
@@ -7791,7 +7792,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hudnell, Shawn Lamar",
@@ -7818,7 +7819,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Huffman, William Brantley",
@@ -7847,7 +7848,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Humphries, Michael William",
@@ -7880,7 +7881,7 @@
       "classification": "",
       "age_status": "24 as of 2026-12-10 (age shown on page, treated as current)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hunt, Larry Tyrell",
@@ -7907,7 +7908,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hunter, Thomas Lewis",
@@ -7941,7 +7942,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Hypes, Noah Harrison",
@@ -7981,7 +7982,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Ingram, Jalonta Monqual",
@@ -8009,7 +8010,7 @@
       "classification": "",
       "age_status": "35 as of 2026-12-23 (age shown on page, treated as current)",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Inscoe, Anthony Dionta",
@@ -8037,7 +8038,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Jackson, Wayne Bruce Junior",
@@ -8064,7 +8065,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "James, Craig Anthony",
@@ -8095,7 +8096,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Jennings, Aaron Michael",
@@ -8128,7 +8129,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Jennings, Garrett Ray",
@@ -8158,7 +8159,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Jimenez Blanco, Jose Eduardo",
@@ -8186,7 +8187,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Johnson, Alvin Charles",
@@ -8215,7 +8216,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Johnson, Antwann Lavail",
@@ -8247,7 +8248,7 @@
       "classification": "",
       "age_status": "47 as of 2026-12-25 (age shown on page, treated as current)",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Johnson, Benni-Jo Deshaun Alexander",
@@ -8281,7 +8282,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Johnson, Dareon-Ta Deshawn",
@@ -8313,7 +8314,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Johnson, James Edward Third",
@@ -8342,7 +8343,7 @@
       "classification": "",
       "age_status": "65 as of 2026-12-11 (age shown on page, treated as current)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Johnson, Kavion Deontre",
@@ -8369,7 +8370,7 @@
       "classification": "",
       "age_status": "30 as of 2026-12-26 (age shown on page, treated as current)",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Johnson, Kentrell Deshaun",
@@ -8398,7 +8399,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Johnson, Morgan Kathlene",
@@ -8425,7 +8426,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Johnson, Rodney Kennith Junior",
@@ -8454,7 +8455,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Johnson, Taquan Latrell",
@@ -8488,7 +8489,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Johnson, Travis Michael",
@@ -8516,7 +8517,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Jones, Geosha Reshada",
@@ -8545,7 +8546,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "JONES, JAMEL RAIQUON",
@@ -8575,7 +8576,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Jones, Robert Antwan",
@@ -8617,7 +8618,36 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
+    },
+    {
+      "full_name": "Jones-Wiggins, Jada",
+      "booking_number": "2026-00007937",
+      "race": "African American",
+      "sex": "Female",
+      "age_or_dob": "Age 20",
+      "charges": [
+        "ROBBERY: USING FORCE (Felony)",
+        "Victim injured - driver fails to stop, report or assist (Felony)",
+        "Parking lots - drive in endangering life or limb (Misdemeanor)"
+      ],
+      "booking_datetime": "12/26/2026 7:17 PM",
+      "facility_housing": "",
+      "photo_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Photo/1CS2PY9E?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Detail/-3808386",
+      "source_agency": "City of Chesapeake (VA) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:26:48-06:00",
+      "fetched_at": "2026-12-27T02:26:48-06:00",
+      "subject_number": "84402",
+      "photo_date": "12/26/2026 8:30 PM",
+      "arresting_or_origin_agency": "CHESAPEAKE POLICE DEPARTMENT",
+      "total_bond": "$0.00",
+      "prisoner_type": "",
+      "classification": "",
+      "age_status": "20 as of 2026-12-27 (age shown on page, treated as current)",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Jordan, Brandon Domonique",
@@ -8656,7 +8686,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Jordan, Saiqhon U'nek",
@@ -8688,7 +8718,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Joyner, Justin Antonio",
@@ -8717,7 +8747,7 @@
       "classification": "",
       "age_status": "22 as of 2026-12-25 (age shown on page, treated as current)",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Joyner, Willie Robert Third",
@@ -8730,21 +8760,21 @@
       ],
       "booking_datetime": "12/26/2026 1:37 AM",
       "facility_housing": "",
-      "photo_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Photo/1CS2MRI4?type=Full",
+      "photo_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Photo/1CS2PXXU?type=Full",
       "prior_bookings": [],
       "record_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Detail/-2834151",
       "source_agency": "City of Chesapeake (VA) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:24:29-06:00",
-      "fetched_at": "2026-12-26T02:24:29-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:26:58-06:00",
+      "fetched_at": "2026-12-27T02:26:58-06:00",
       "subject_number": "1124",
-      "photo_date": "8/27/2026 9:43 PM",
+      "photo_date": "12/26/2026 6:00 AM",
       "arresting_or_origin_agency": "CHESAPEAKE POLICE DEPARTMENT",
       "total_bond": "$0.00",
       "prisoner_type": "",
       "classification": "",
-      "age_status": "46 as of 2026-12-26 (age shown on page, treated as current)",
+      "age_status": "46 as of 2026-12-27 (age shown on page, treated as current)",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Kane, Michael Travis Junior",
@@ -8772,7 +8802,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Kearney, Jhirmaine Sterlyn Second",
@@ -8812,7 +8842,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Keeling, Jamari Tykel",
@@ -8845,7 +8875,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Kemp, Dylan Christopher",
@@ -8877,7 +8907,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Kennedy, Rashed Mekel",
@@ -8916,7 +8946,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "King, Christopher Adam",
@@ -8945,7 +8975,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "King, Robert Earl Third",
@@ -8981,7 +9011,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "King, Robert Warren Junior",
@@ -9008,7 +9038,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Kittle, Bailey Sharynn",
@@ -9037,7 +9067,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Klaus, Edward Stanley Third",
@@ -9069,7 +9099,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Knight, Monet Lanell",
@@ -9118,7 +9148,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Krieger, Jhonea",
@@ -9166,7 +9196,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Kuzminski, Michael Robert",
@@ -9202,7 +9232,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Kymmell, Hannah Nicole",
@@ -9237,7 +9267,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Lacy-Romero, Crystal Marie",
@@ -9264,7 +9294,7 @@
       "classification": "",
       "age_status": "38 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Laliberte, Aaron Joshua",
@@ -9308,7 +9338,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Lancaster, Adrienne Carol",
@@ -9335,7 +9365,34 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
+    },
+    {
+      "full_name": "Lane, Richard Lee",
+      "booking_number": "2026-00007932",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "Age 42",
+      "charges": [
+        "Possession Schedule I or II drug (Felony)"
+      ],
+      "booking_datetime": "12/26/2026 3:32 AM",
+      "facility_housing": "",
+      "photo_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Photo/1CS2PXXW?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Detail/-3735962",
+      "source_agency": "City of Chesapeake (VA) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:27:43-06:00",
+      "fetched_at": "2026-12-27T02:27:43-06:00",
+      "subject_number": "64368",
+      "photo_date": "12/26/2026 6:05 AM",
+      "arresting_or_origin_agency": "CHESAPEAKE POLICE DEPARTMENT",
+      "total_bond": "$0.00",
+      "prisoner_type": "",
+      "classification": "",
+      "age_status": "42 as of 2026-12-27 (age shown on page, treated as current)",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Lane, Timothy Eugene Junior",
@@ -9375,7 +9432,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Lang, Amir Tysheem",
@@ -9406,7 +9463,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Lavender, Trenton Bays",
@@ -9436,7 +9493,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Lawlis, Chasity Lekaye",
@@ -9473,7 +9530,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Lawrence, Antonio",
@@ -9508,7 +9565,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Lawrence, Jaemal Tyrell",
@@ -9536,7 +9593,7 @@
       "classification": "",
       "age_status": "26 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Lawrence, Jamari",
@@ -9568,7 +9625,7 @@
       "classification": "",
       "age_status": "23 as of 2026-12-24 (age shown on page, treated as current)",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Lawrence-Davis, Marcellis Nasir",
@@ -9596,7 +9653,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Leffel, Jeffrey Curtis",
@@ -9625,7 +9682,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Legrand, Dangelo",
@@ -9681,7 +9738,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Lewis, Brandon Earle",
@@ -9716,7 +9773,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Lewis, Deshawn Ranier",
@@ -9746,7 +9803,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Lewis, Rahmeek Jalil-Jospeh",
@@ -9776,7 +9833,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Licona Bonilla, Jan Carlos",
@@ -9803,7 +9860,7 @@
       "classification": "",
       "age_status": "31 as of 2026-12-26 (age shown on page, treated as current)",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Lincoln, Edward Thomas Junior",
@@ -9854,7 +9911,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "LIPOLI, DEREK LOUIS",
@@ -9881,7 +9938,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Lockamy, Aaron David",
@@ -9910,7 +9967,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Logan, Adam Cole",
@@ -9962,7 +10019,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Long, Andrew Christian",
@@ -9989,7 +10046,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Long, Shelly Lea",
@@ -10017,7 +10074,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Lovell, Mumina Jamilya",
@@ -10050,7 +10107,35 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
+    },
+    {
+      "full_name": "Lozada, Daniel",
+      "booking_number": "2026-00007941",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "Age 30",
+      "charges": [
+        "Strangulation resulting in wounding or bodily injury (Felony)",
+        "Simple assault, against family member (Misdemeanor)"
+      ],
+      "booking_datetime": "12/26/2026 9:35 PM",
+      "facility_housing": "",
+      "photo_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Photo/1CS2PYB0?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Detail/-3808393",
+      "source_agency": "City of Chesapeake (VA) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:28:38-06:00",
+      "fetched_at": "2026-12-27T02:28:38-06:00",
+      "subject_number": "84409",
+      "photo_date": "12/26/2026 10:33 PM",
+      "arresting_or_origin_agency": "CHESAPEAKE POLICE DEPARTMENT",
+      "total_bond": "$0.00",
+      "prisoner_type": "",
+      "classification": "",
+      "age_status": "30 as of 2026-12-27 (age shown on page, treated as current)",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Maccartney, Mitchell Adam",
@@ -10077,7 +10162,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Makris, Alexander",
@@ -10108,7 +10193,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Manatis, Justin Eli",
@@ -10140,7 +10225,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Manthey, Michael Gabriel",
@@ -10168,7 +10253,7 @@
       "classification": "",
       "age_status": "34 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Manuel, Jessie Duncan",
@@ -10200,7 +10285,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Marsh, Dominique Keiontray",
@@ -10243,7 +10328,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Martin, Richard Oley Second",
@@ -10276,7 +10361,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Martin, Ronald Reinaldo",
@@ -10308,7 +10393,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Martin, Walter",
@@ -10335,7 +10420,7 @@
       "classification": "",
       "age_status": "68 as of 2026-12-23 (age shown on page, treated as current)",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Martinez, Moises Cordova",
@@ -10364,7 +10449,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Massey, Richard Charles Second",
@@ -10394,7 +10479,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Mathias, Linwood Charles",
@@ -10425,7 +10510,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Mayfield, Donnell Bernard Second",
@@ -10462,7 +10547,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Mayol, Michele Renee",
@@ -10490,7 +10575,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "McClain, Joshua Abdull",
@@ -10520,7 +10605,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "McClennan, Christopher Paul",
@@ -10548,7 +10633,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "McClenny, Deangelo",
@@ -10579,7 +10664,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "McCollum, Nicholus Samuel",
@@ -10592,21 +10677,21 @@
       ],
       "booking_datetime": "12/26/2026 2:14 AM",
       "facility_housing": "",
-      "photo_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Photo/1CS2LD79?type=Full",
+      "photo_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Photo/1CS2PXX0?type=Full",
       "prior_bookings": [],
       "record_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Detail/-2919437",
       "source_agency": "City of Chesapeake (VA) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-26T02:26:51-06:00",
-      "fetched_at": "2026-12-26T02:26:51-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:29:25-06:00",
+      "fetched_at": "2026-12-27T02:29:25-06:00",
       "subject_number": "5518",
-      "photo_date": "7/5/2026 4:05 AM",
+      "photo_date": "12/26/2026 3:31 AM",
       "arresting_or_origin_agency": "CHESAPEAKE POLICE DEPARTMENT",
       "total_bond": "$3,000.00",
       "prisoner_type": "",
       "classification": "",
-      "age_status": "41 as of 2026-12-26 (age shown on page, treated as current)",
+      "age_status": "41 as of 2026-12-27 (age shown on page, treated as current)",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "McCoy, Rolando Miller",
@@ -10634,14 +10719,14 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Mcinnis, Mario Demetric",
       "booking_number": "2026-00006973",
       "race": "African American",
       "sex": "Male",
-      "age_or_dob": "Age 44",
+      "age_or_dob": "Age 45",
       "charges": [
         "Possession Schedule I or II drug (Felony)",
         "Possession Schedule I or II drug (Felony)"
@@ -10652,17 +10737,17 @@
       "prior_bookings": [],
       "record_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Detail/-3231296",
       "source_agency": "City of Chesapeake (VA) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:32:24-06:00",
-      "fetched_at": "2026-12-09T12:32:24-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:29:30-06:00",
+      "fetched_at": "2026-12-27T02:29:30-06:00",
       "subject_number": "14541",
       "photo_date": "11/9/2026 12:36 PM",
       "arresting_or_origin_agency": "CHESAPEAKE POLICE DEPARTMENT",
       "total_bond": "$0.00",
-      "age_status": "44 as of 2026-12-09 (age shown on page, treated as current)",
+      "age_status": "45 as of 2026-12-27 (age shown on page, treated as current)",
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Mckinney, Stuart J",
@@ -10690,7 +10775,7 @@
       "classification": "",
       "age_status": "60 as of 2026-12-10 (age shown on page, treated as current)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "McPeeks, Nicholas Shea Dylan",
@@ -10719,7 +10804,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Merritt, Adrienne Sydney",
@@ -10750,7 +10835,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Miles, Emily Rene",
@@ -10778,7 +10863,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Miller, Britney Moena",
@@ -10811,7 +10896,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Minor, Kayla Shenika",
@@ -10839,7 +10924,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Missera, Matthew Alan",
@@ -10866,7 +10951,7 @@
       "classification": "",
       "age_status": "57 as of 2026-12-22 (age shown on page, treated as current)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Mizell, Jerome Emmanuel",
@@ -10901,7 +10986,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Moon, Jonathan Lee",
@@ -10929,7 +11014,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Moore, Jake Perry",
@@ -10957,7 +11042,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Moore, Ricardo Carl",
@@ -10985,7 +11070,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Moore, Tracey Laquain",
@@ -11014,7 +11099,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Morgan, Jason Shawn",
@@ -11047,7 +11132,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Morgan, Seth Joshua",
@@ -11080,7 +11165,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Morin, Jason Allen",
@@ -11108,7 +11193,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Morris, Jarod Robert Senior",
@@ -11138,7 +11223,7 @@
       "classification": "",
       "age_status": "38 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Morris, Shawn Michael",
@@ -11172,7 +11257,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Moseley, Calvin De Angelo",
@@ -11201,7 +11286,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Moseley, Zaqwan Rashad",
@@ -11228,7 +11313,7 @@
       "classification": "",
       "age_status": "23 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Moses, Robert Percel Junior",
@@ -11255,7 +11340,7 @@
       "classification": "",
       "age_status": "29 as of 2026-12-11 (age shown on page, treated as current)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Mozelle, Tyshea Destiny",
@@ -11293,7 +11378,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Munday, Cole Bernard Willis",
@@ -11322,7 +11407,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Murphy, Hasan Salaam Junior",
@@ -11350,7 +11435,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Myers, Steven Paul Junior",
@@ -11379,7 +11464,7 @@
       "classification": "",
       "age_status": "48 as of 2026-12-24 (age shown on page, treated as current)",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Nave, Ira Jeffery",
@@ -11407,7 +11492,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Nelson, Jamari Demont",
@@ -11438,7 +11523,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Nelson, Steven Anthony",
@@ -11467,7 +11552,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Nevils, Jasmine Robin",
@@ -11499,7 +11584,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Newell, Timothy Alan",
@@ -11530,7 +11615,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Nixon, Carlos Wilson Junior",
@@ -11558,7 +11643,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Noe, Kaden Taylor",
@@ -11587,7 +11672,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Norman, Michael Andrew",
@@ -11620,7 +11705,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Norman, Taron Demionte",
@@ -11652,7 +11737,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Oleary, Mark Harley",
@@ -11694,7 +11779,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Olieberg, Kirsten Nicole",
@@ -11745,7 +11830,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Ortez, Christin Dawn",
@@ -11772,7 +11857,7 @@
       "classification": "",
       "age_status": "45 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Outland, DEVON Likel",
@@ -11802,7 +11887,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Overton, Junious Mcleo",
@@ -11833,7 +11918,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Owens, Ashley Marie",
@@ -11860,7 +11945,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Owens, Desmond Josiah",
@@ -11898,7 +11983,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Owens, Jason Allen",
@@ -11928,7 +12013,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Parham, Andre Maurice",
@@ -11956,7 +12041,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Parker, Dennis Casey",
@@ -11983,7 +12068,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Parker, Donte Lynell Senior",
@@ -12013,7 +12098,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Parker, Martisha Dashanay",
@@ -12044,7 +12129,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Parker, Rickie Lee",
@@ -12072,7 +12157,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Parson, Stephen Gary",
@@ -12099,7 +12184,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Payling, Filander Dato",
@@ -12128,7 +12213,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Pedigo, Kyle Edward",
@@ -12159,7 +12244,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "PENDLETON, JOHNATHAN GEORGE",
@@ -12189,7 +12274,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Pennington, Jeffery Dennis",
@@ -12216,7 +12301,34 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
+    },
+    {
+      "full_name": "Perez, Olivio Garcia",
+      "booking_number": "2026-00007934",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "Age 42",
+      "charges": [
+        "Temporary hold (Misdemeanor)"
+      ],
+      "booking_datetime": "12/26/2026 10:34 AM",
+      "facility_housing": "",
+      "photo_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Photo/1CS2PXYW?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Detail/-3808369",
+      "source_agency": "City of Chesapeake (VA) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:31:43-06:00",
+      "fetched_at": "2026-12-27T02:31:43-06:00",
+      "subject_number": "84391",
+      "photo_date": "12/26/2026 8:12 AM",
+      "arresting_or_origin_agency": "CHESAPEAKE POLICE DEPARTMENT",
+      "total_bond": "$0.00",
+      "prisoner_type": "",
+      "classification": "",
+      "age_status": "42 as of 2026-12-27 (age shown on page, treated as current)",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Person, Brian Alan",
@@ -12243,7 +12355,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Phelps, Robert William",
@@ -12275,7 +12387,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Phillips, Christopher Eugene",
@@ -12303,7 +12415,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Phipps, Kenneth Jarrod Junior",
@@ -12330,7 +12442,7 @@
       "classification": "",
       "age_status": "32 as of 2026-12-15 (age shown on page, treated as current)",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Pinckney, Samuel  Fourth",
@@ -12360,7 +12472,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Pittman, Clevelle Jonotey",
@@ -12391,7 +12503,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Plummer, Curtis Michael",
@@ -12427,7 +12539,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Porter, Sergio Antonio Senior",
@@ -12459,7 +12571,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Poteat, Anthony Jerome",
@@ -12492,7 +12604,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Price, Blayke Ashton",
@@ -12520,7 +12632,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Prince, Trueicy Leticia",
@@ -12547,7 +12659,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Ralph, Raymond Tyrone",
@@ -12587,7 +12699,7 @@
       "classification": "",
       "age_status": "49 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Ramirez, Ronald Gerardo",
@@ -12615,7 +12727,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Ramos, David",
@@ -12653,7 +12765,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Reese, Tiffany Rene",
@@ -12680,7 +12792,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Rhodes, Michael  Junior",
@@ -12708,7 +12820,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Richards, Ayinde Rukiya",
@@ -12735,7 +12847,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Richardson, Deamon Dashawn",
@@ -12762,7 +12874,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Ricks, Carlton Howie",
@@ -12794,7 +12906,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Ricks, Jermaine Jabar",
@@ -12823,7 +12935,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Rivera, Karla",
@@ -12850,7 +12962,7 @@
       "classification": "",
       "age_status": "29 as of 2026-12-26 (age shown on page, treated as current)",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Rivers, Aurelio Dave Junior",
@@ -12894,7 +13006,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Robertson, Marquis Isaiah",
@@ -12923,7 +13035,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Robins, Duvane",
@@ -12950,7 +13062,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Robinson, Andre",
@@ -12978,7 +13090,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Robinson, Keevin Dyshawn",
@@ -13013,7 +13125,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Rogers, Jermall Leroy",
@@ -13044,7 +13156,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Rogers, Najee Ardell",
@@ -13078,7 +13190,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Rogers, Steven Cornelius",
@@ -13109,7 +13221,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Rohde, Brittney Lynn",
@@ -13144,7 +13256,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Root, Melissa Anne",
@@ -13176,7 +13288,7 @@
       "classification": "",
       "age_status": "39 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Rose, James Eugene",
@@ -13205,7 +13317,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Ross, Randall Nelson",
@@ -13233,7 +13345,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Rowles-Madison, Hillary",
@@ -13261,7 +13373,7 @@
       "classification": "",
       "age_status": "45 as of 2026-12-24 (age shown on page, treated as current)",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Royal, Isaac Jerome",
@@ -13304,7 +13416,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Rubio, Eduardo Lopez Junior",
@@ -13387,7 +13499,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "RUIZ CANTORAL, HUGO",
@@ -13414,7 +13526,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Rumley, Ronald Emile",
@@ -13442,7 +13554,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Salupo, Ronald Anthony",
@@ -13477,14 +13589,14 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Sampson, Isaac Mantel",
       "booking_number": "2022-00003041",
       "race": "African American",
       "sex": "Male",
-      "age_or_dob": "Age 52",
+      "age_or_dob": "Age 53",
       "charges": [
         "Misbehavior in the presence of the court (Misdemeanor)",
         "Probation violation - Felony (Felony)",
@@ -13507,17 +13619,17 @@
       "prior_bookings": [],
       "record_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Detail/-3387972",
       "source_agency": "City of Chesapeake (VA) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:36:19-06:00",
-      "fetched_at": "2026-12-09T12:36:19-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:33:23-06:00",
+      "fetched_at": "2026-12-27T02:33:23-06:00",
       "subject_number": "18387",
       "photo_date": "6/1/2022 9:37 AM",
       "arresting_or_origin_agency": "",
       "total_bond": "$0.00",
-      "age_status": "52 as of 2026-12-09 (age shown on page, treated as current)",
+      "age_status": "53 as of 2026-12-27 (age shown on page, treated as current)",
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Sampson, John Junior",
@@ -13552,7 +13664,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "SANDERS, ERIC LAMARR Junior",
@@ -13589,7 +13701,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Sanderson, Dominique Ajuaria",
@@ -13618,7 +13730,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Santella, Kaelan Lee",
@@ -13648,7 +13760,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Santiago, Desmond Josiah",
@@ -13677,7 +13789,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Satterfield, Kevin Albert",
@@ -13704,7 +13816,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Saunders, Cameron Arvin",
@@ -13732,7 +13844,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Saunders, Santoine Sakarr",
@@ -13769,7 +13881,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Scharf, Thomas Henry",
@@ -13800,7 +13912,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Scott, Brandon Christopher",
@@ -13835,7 +13947,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Scott, Dolauntorious Alexander",
@@ -13865,7 +13977,7 @@
       "classification": "",
       "age_status": "28 as of 2026-12-24 (age shown on page, treated as current)",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Scott, Shaunte Patrice",
@@ -13895,7 +14007,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Seeds-Lee, Dannon",
@@ -13922,7 +14034,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Sellers, Ronald Craig",
@@ -13962,7 +14074,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Serrano, Michael Lorrenzo Junior",
@@ -13991,7 +14103,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Shariff, Nasir Ibn Shabazz",
@@ -14113,7 +14225,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Shelley, Kenneth Graham Junior",
@@ -14148,7 +14260,35 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
+    },
+    {
+      "full_name": "Silerio, Jamie Sean",
+      "booking_number": "2026-00007936",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "Age 39",
+      "charges": [
+        "Simple assault, against family member (Misdemeanor)",
+        "Possession Schedule I or II drug (Felony)"
+      ],
+      "booking_datetime": "12/26/2026 1:41 PM",
+      "facility_housing": "",
+      "photo_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Photo/1CS2PY41?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Detail/-3808372",
+      "source_agency": "City of Chesapeake (VA) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-27T02:34:08-06:00",
+      "fetched_at": "2026-12-27T02:34:08-06:00",
+      "subject_number": "84401",
+      "photo_date": "12/26/2026 2:14 PM",
+      "arresting_or_origin_agency": "CHESAPEAKE POLICE DEPARTMENT",
+      "total_bond": "$0.00",
+      "prisoner_type": "",
+      "classification": "",
+      "age_status": "39 as of 2026-12-27 (age shown on page, treated as current)",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Silver, Terrence",
@@ -14179,7 +14319,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Simpson, Stephen Royal",
@@ -14206,7 +14346,7 @@
       "classification": "",
       "age_status": "28 as of 2026-12-11 (age shown on page, treated as current)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Sims, Russell Maurice",
@@ -14236,7 +14376,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Sinclair, Christopher Maurice",
@@ -14263,34 +14403,7 @@
       "classification": "",
       "age_status": "46 as of 2026-12-20 (age shown on page, treated as current)",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-26"
-    },
-    {
-      "full_name": "SINGH, AFTABJIT",
-      "booking_number": "2026-00007893",
-      "race": "White",
-      "sex": "Male",
-      "age_or_dob": "Age 46",
-      "charges": [
-        "Temporary hold (Misdemeanor)"
-      ],
-      "booking_datetime": "12/24/2026 9:52 AM",
-      "facility_housing": "",
-      "photo_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Photo/1CS2PX76?type=Full",
-      "prior_bookings": [],
-      "record_url": "https://cityofchesapeakepdva-wcm.publicsafety.tylerapp.com/NewWorld.InmateInquiry/VA1030100/Inmate/Detail/-3808306",
-      "source_agency": "City of Chesapeake (VA) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-25T02:33:13-06:00",
-      "fetched_at": "2026-12-25T02:33:13-06:00",
-      "subject_number": "84345",
-      "photo_date": "12/24/2026 10:55 AM",
-      "arresting_or_origin_agency": "Immigration (ICE)",
-      "total_bond": "$0.00",
-      "prisoner_type": "",
-      "classification": "",
-      "age_status": "46 as of 2026-12-25 (age shown on page, treated as current)",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Skeens, Matthew Aaron",
@@ -14324,7 +14437,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Skinner, Ja'kil Cameron",
@@ -14359,7 +14472,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Slight, Charles Edward Junior",
@@ -14389,7 +14502,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Sloan, Anthony Lee Junior",
@@ -14419,7 +14532,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Smith, Ashanti Lakeysha",
@@ -14452,7 +14565,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Smith, Barry Napoleon",
@@ -14482,7 +14595,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Smith, Brian Jamel",
@@ -14525,7 +14638,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Smith, Curtis Gerard",
@@ -14560,7 +14673,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Smith, Dajuan Zyon",
@@ -14588,7 +14701,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Smith, Dennis Keith Junior",
@@ -14619,7 +14732,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Smith, Dennis Ray",
@@ -14646,7 +14759,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Smith, Divine Marcellus Junior",
@@ -14676,7 +14789,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "SMITH, JAMES EDISON",
@@ -14709,7 +14822,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Smith, Jayden Tashawn",
@@ -14741,7 +14854,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Smith, Thomas Andrew",
@@ -14771,7 +14884,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Snow, Justin Williams",
@@ -14798,7 +14911,7 @@
       "classification": "",
       "age_status": "40 as of 2026-12-10 (age shown on page, treated as current)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Sorto, Erik Christian",
@@ -15042,7 +15155,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Speller, Nathaniel  Junior",
@@ -15070,7 +15183,7 @@
       "classification": "",
       "age_status": "55 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Spellman, Louis Edward",
@@ -15098,7 +15211,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Spelman, Robin Clark",
@@ -15126,7 +15239,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Spence, Dominique Lee",
@@ -15154,7 +15267,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Spiers, Monkeitus Deshawn Junior",
@@ -15199,7 +15312,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Spratley, Loretta Denise",
@@ -15226,7 +15339,7 @@
       "classification": "",
       "age_status": "65 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Stanko, Frank E",
@@ -15255,7 +15368,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Stanley, Ira Donald Junior",
@@ -15288,7 +15401,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Starks, Toris Lenard",
@@ -15315,7 +15428,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Steeps, Zquan Leon",
@@ -15342,7 +15455,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Stephenson, Mecca Ja han",
@@ -15372,7 +15485,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Stewart, Amanda Lynn",
@@ -15404,7 +15517,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Stewart, Nathanies Eugene",
@@ -15433,7 +15546,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Stokes, Anthony Allen",
@@ -15470,7 +15583,7 @@
       "classification": "",
       "age_status": "35 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Stokes, Michael Maurice",
@@ -15521,7 +15634,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Stone, Justin Vann",
@@ -15550,7 +15663,7 @@
       "classification": "",
       "age_status": "43 as of 2026-12-23 (age shown on page, treated as current)",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Strong, Morgan Juliana",
@@ -15577,7 +15690,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Strykowski, Brittany Anne",
@@ -15616,7 +15729,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Sumblin, Charles Albert",
@@ -15644,7 +15757,7 @@
       "classification": "",
       "age_status": "49 as of 2026-12-23 (age shown on page, treated as current)",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Summerville, Trevonte Jamal",
@@ -15674,7 +15787,7 @@
       "classification": "",
       "age_status": "34 as of 2026-12-23 (age shown on page, treated as current)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Sutton, Ivan Terrell",
@@ -15702,7 +15815,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Sutton, Tyrell Maurice",
@@ -15736,7 +15849,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Swain, Tammy Dee",
@@ -15763,7 +15876,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Sweet, Jason Allen",
@@ -15794,7 +15907,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "SWIFT, ROBERT ALEXANDER Junior",
@@ -15825,7 +15938,7 @@
       "classification": "",
       "age_status": "57 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Sykes, Kevon Malik",
@@ -15855,7 +15968,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Taitano, Cole Michael",
@@ -15900,7 +16013,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Taite, Olana Destiny",
@@ -15929,7 +16042,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Taschner, Alexander Jonathan",
@@ -15956,7 +16069,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Taylor, Arthur Leroy",
@@ -15987,7 +16100,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Taylor, Collin Michael",
@@ -16016,7 +16129,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Taylor, Preston Guy Third",
@@ -16051,7 +16164,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Taylor, Yohance Jahsake",
@@ -16089,7 +16202,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Teall, Zachary McCoy",
@@ -16145,7 +16258,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Tew, Shane Matthew",
@@ -16172,7 +16285,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Tharpe-Bush, Heather Lindsay",
@@ -16214,7 +16327,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Thomas, Secorie Rashee",
@@ -16245,7 +16358,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Thompson, Deshawn Lorenzo",
@@ -16273,7 +16386,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Thompson, Kari Neshaira",
@@ -16300,7 +16413,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Thornton, Kyle Edward Jamal",
@@ -16332,7 +16445,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Thorpe, Melvin",
@@ -16359,7 +16472,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Threatt, Derrilyn Shaun Junior",
@@ -16421,7 +16534,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Tice, Martin Ray Junior",
@@ -16469,7 +16582,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Tillett, Shamar Marquis",
@@ -16500,7 +16613,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Tisdale, David Thomas Junior",
@@ -16529,7 +16642,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Torres, Luis Alberto",
@@ -16558,7 +16671,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Totty, Heather Allen",
@@ -16587,7 +16700,7 @@
       "classification": "",
       "age_status": "40 as of 2026-12-13 (age shown on page, treated as current)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Toussaint, Chevon Marie",
@@ -16617,7 +16730,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Treacy, David Austin",
@@ -16648,7 +16761,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Trent, Daniel Eugene",
@@ -16679,7 +16792,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Triplett, Brian Roberdeau",
@@ -16710,7 +16823,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Trotter, Antoine Lamar",
@@ -16738,7 +16851,7 @@
       "classification": "",
       "age_status": "37 as of 2026-12-11 (age shown on page, treated as current)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Turnbull, Renaldo Enrique Junior",
@@ -16769,7 +16882,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Turner, Jovaughn Emon",
@@ -16800,7 +16913,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Tynes, Colby Thaddeus Junior",
@@ -16827,7 +16940,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Valenzuela, Isaiah Michael",
@@ -16855,7 +16968,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Vassar, Shimri Jedaiah",
@@ -16885,7 +16998,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Vaughan, Dominique Trent",
@@ -16926,7 +17039,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Vaughan, Markese Tyeshon",
@@ -16953,7 +17066,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Ververelli, Dimitri John-alllen",
@@ -16984,7 +17097,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Vick, Delanio Maurice",
@@ -17033,7 +17146,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Vines, Davon Lee",
@@ -17065,7 +17178,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Walker, Angela Marie",
@@ -17098,7 +17211,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Walker, Melissa Dawn",
@@ -17137,7 +17250,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Walkup, Henry Christopher Junior",
@@ -17171,7 +17284,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Walston, Brinte Lamont",
@@ -17198,7 +17311,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Walton, Reginald Lorenzo",
@@ -17229,7 +17342,7 @@
       "classification": "",
       "age_status": "59 as of 2026-12-14 (age shown on page, treated as current)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Warren, Amonta Shiquan",
@@ -17263,7 +17376,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Washington, Patricia",
@@ -17290,7 +17403,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Washington, Roland Cordell",
@@ -17317,7 +17430,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Watson, Elliott Jevon",
@@ -17344,7 +17457,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Webb, Kevin Wayne",
@@ -17373,7 +17486,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Webster, Jason Patrick",
@@ -17401,7 +17514,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Wells, Jacob Alexander",
@@ -17431,7 +17544,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Wesselman, Jon Stephen",
@@ -17458,7 +17571,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Wetherington, Christopher Jean",
@@ -17492,7 +17605,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Wheeler, Lee Fairn",
@@ -17520,7 +17633,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Whetstone, James DANIEL",
@@ -17548,7 +17661,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "WHITE, AZERA TEMIA",
@@ -17575,7 +17688,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "WHITE, DARRYLE DARNELL",
@@ -17608,7 +17721,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "White, Marquis Vashaw",
@@ -17645,7 +17758,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Whitehead, Linwood Shawntay",
@@ -17672,7 +17785,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Whitfield, Ashanti Monique",
@@ -17703,7 +17816,7 @@
       "classification": "",
       "age_status": "26 as of 2026-12-24 (age shown on page, treated as current)",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Wiechman, Michael Clayton",
@@ -17732,7 +17845,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Wiggins, Donte Lemar",
@@ -17760,7 +17873,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Wiggins, Lamonte Morgan",
@@ -17800,7 +17913,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Wiggins, Reginald Allen Junior",
@@ -17828,7 +17941,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Wiley, Michael Lin",
@@ -17855,7 +17968,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Wilkins, Michael Travis",
@@ -17882,7 +17995,7 @@
       "classification": "",
       "age_status": "40 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Williams, Dominique Lashad",
@@ -17937,7 +18050,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Williams, Eric Lawrence",
@@ -17968,7 +18081,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "WILLIAMS, IRIEL ELIZABETH",
@@ -17995,7 +18108,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Williams, Quin'shayla Shada",
@@ -18029,7 +18142,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Willoughby, Jermario Delonte",
@@ -18058,7 +18171,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Wilson, Johnathan",
@@ -18091,7 +18204,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Wilson, Justin Reenard",
@@ -18125,7 +18238,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Wilson, Shawn Mantonio",
@@ -18154,7 +18267,7 @@
       "classification": "",
       "age_status": "51 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Wirt, Christopher Robert",
@@ -18181,7 +18294,7 @@
       "classification": "",
       "age_status": "57 as of 2026-12-24 (age shown on page, treated as current)",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Wolfe, James Darrel",
@@ -18209,7 +18322,7 @@
       "classification": "",
       "age_status": "34 as of 2026-12-19 (age shown on page, treated as current)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Woodhouse, Sherina Darlishia",
@@ -18237,7 +18350,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Worthington, Bonnie Ann",
@@ -18278,7 +18391,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Wyatt, Danny Washington",
@@ -18306,7 +18419,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Wyne, Brandon Louis",
@@ -18335,7 +18448,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Zacarias-Gonzalez, Jorge Luis",
@@ -18365,7 +18478,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Zachary, Phillip Lee",
@@ -18397,7 +18510,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "full_name": "Zollars, Taylor Scott",
@@ -18430,7 +18543,7 @@
       "first_seen": "2026-12-09",
       "prisoner_type": "",
       "classification": "",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     }
   ]
 }
