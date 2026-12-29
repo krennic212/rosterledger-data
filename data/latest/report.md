@@ -1,12 +1,12 @@
-# Roster Ledger run report - 2026-12-28
+# Roster Ledger run report - 2026-12-29
 
-Generated 2026-12-28T06:49:06-06:00 (America/Chicago). Only official agency pages were used. Every record kept shows both a booking photo and a race value on the official page itself; race is copied exactly as shown and never inferred.
+Generated 2026-12-29T04:41:13-06:00 (America/Chicago). Only official agency pages were used. Every record kept shows both a booking photo and a race value on the official page itself; race is copied exactly as shown and never inferred.
 
-- Records collected this run: **2155** (new to the master store: **192**)
-- Total unique records in master store: **12015**
-- Dropped as under 18 as of the run date: **19** (never written to disk, counted only)
+- Records collected this run: **2143** (new to the master store: **207**)
+- Total unique records in master store: **12234**
+- Dropped as under 18 as of the run date: **18** (never written to disk, counted only)
 - Dropped because the page marks the record juvenile/expunged/sealed: **6**
-- Kept with no age or DOB shown: **110** this run, 143 in the master store
+- Kept with no age or DOB shown: **112** this run, 147 in the master store
 - Kept only because of the as-of-run-date rule (under 18 when booked, 18+ now): **1** this run, 36 in the master store
 
 Age rule: age is judged as of the run date, using DOB when shown; if only an age is shown it is treated as the current age at fetch. Under-18s are dropped and re-checked on every run, so someone held out is added on the first run where they are 18+ and still listed.
@@ -15,18 +15,17 @@ Age rule: age is judged as of the run date, using DOB when shown; if only an age
 
 | Jurisdiction | Collected | New | Master total | Minors dropped | Juvenile/expunged dropped | No age | Method |
 |---|---|---|---|---|---|---|---|
-| allen_county_oh | 177 | 6 | 286 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| birmingham_al | 140 | 12 | 296 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| chesapeake_va | 577 | 3 | 785 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| crawford_county_ks | 110 | 3 | 143 | 0 | 0 | 110 | 1: full public roster (plain HTTP) |
-| dallas_county_tx | 3 | 3 | 175 | 0 | 0 | 0 | 2: targeted surname search (plain HTTP), incomplete by design |
-| hancock_county_oh | 97 | 3 | 160 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| lorain_county_oh | 307 | 15 | 556 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| madison_county_in_regional | 372 | 8 | 509 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| mecklenburg_county_nc | 79 | 41 | 1206 | 0 | 0 | 0 | 1: official recent-arrests list by arrest date (plain HTTP) |
-| muskingum_county_oh | 195 | 0 | 262 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| orange_county_fl | 74 | 74 | 3776 | 6 | 6 | 0 | 1: full in-custody list via A-Z prefix search (plain HTTP) |
-| tarrant_county_tx | 24 | 24 | 2118 | 13 | 0 | 0 | 2: targeted surname search (plain HTTP), incomplete by design |
+| allen_county_oh | 176 | 5 | 291 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| birmingham_al | 134 | 6 | 302 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| chesapeake_va | 574 | 7 | 792 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| crawford_county_ks | 112 | 4 | 147 | 0 | 0 | 112 | 1: full public roster (plain HTTP) |
+| hancock_county_oh | 93 | 4 | 164 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| lorain_county_oh | 292 | 14 | 570 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| madison_county_in_regional | 365 | 9 | 518 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| mecklenburg_county_nc | 98 | 48 | 1254 | 0 | 0 | 0 | 1: official recent-arrests list by arrest date (plain HTTP) |
+| muskingum_county_oh | 194 | 5 | 267 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| orange_county_fl | 72 | 72 | 3848 | 6 | 6 | 0 | 1: full in-custody list via A-Z prefix search (plain HTTP) |
+| tarrant_county_tx | 33 | 33 | 2151 | 12 | 0 | 0 | 2: targeted surname search (plain HTTP), incomplete by design |
 
 Name-search sites (Dallas, Tarrant) are **incomplete by design**: each run queries a rotating slice of the Census 2010 top-200 surnames (about 40 queries per site), so coverage grows run over run.
 
@@ -34,6 +33,7 @@ Name-search sites (Dallas, Tarrant) are **incomplete by design**: each run queri
 
 | Jurisdiction | Reason | robots.txt |
 |---|---|---|
+| dallas_county_tx | no qualifying records; every photo URL checked, 0 dropped (no image) | robots.txt 200 at https://www.dallascounty.org/robots.txt; path allowed for * |
 | los_angeles_county_ca | Inmate Information Center search page loads Google reCAPTCHA (captcha barrier) | lasd.org robots: Disallow /wplasd only; app5.lasd.org has no robots.txt (404) |
 | harris_county_tx | Find Someone in Jail uses reCAPTCHA v3 (siteKey + grecaptcha.execute 'findsomeoneinjail'); no captcha-free roster found | www.harriscountyso.org has no robots.txt (404) |
 | maricopa_county_az | Public Mugshots page shows photo, booking #, name, charges, agency but NO race; inmate search needs name+exact DOB or booking # and its detail template has no race field | www.mcso.org robots: User-agent * Allow / (Content-Signal search=yes, ai-train=no, use=reference) |

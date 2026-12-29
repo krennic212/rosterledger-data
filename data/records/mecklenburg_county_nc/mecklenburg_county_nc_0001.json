@@ -2,8 +2,8 @@
   "meta": {
     "jurisdiction": "mecklenburg_county_nc",
     "shard": 1,
-    "record_count": 1206,
-    "updated_at": "2026-12-28T06:49:05-06:00"
+    "record_count": 1254,
+    "updated_at": "2026-12-29T04:41:12-06:00"
   },
   "records": [
     {
@@ -48280,26 +48280,27 @@
       "first_seen": "2026-12-23"
     },
     {
-      "full_name": "BYRD, ELEX RAZON",
+      "full_name": "COLEMAN, MATTHEW S",
       "booking_number": "1972654",
       "race": "B",
       "sex": "M",
-      "age_or_dob": "DOB 3/14/1984",
+      "age_or_dob": "DOB 2/21/1971",
       "charges": [
         "SIMPLE ASSAULT",
+        "SECOND DEGREE TRESPASS   ",
         "ASSAULT GOVT OFFICIAL/EMPLY",
         "RESISTING PUBLIC OFFICER",
         "INTOXICATED AND DISRUPTIVE"
       ],
-      "booking_datetime": "12/24/2026",
+      "booking_datetime": "12/28/2026",
       "facility_housing": "",
       "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972654&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
       "prior_bookings": [],
-      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjY1NCw0MTM3MjIsLCxGYWxzZSwxMi8yNC8yMDI2LDEwMCwx",
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjY1NCwxODQ1NDEsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
       "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-24T02:08:37-06:00",
-      "fetched_at": "2026-12-24T02:08:37-06:00",
-      "pid": "413722",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:12:22-06:00",
+      "fetched_at": "2026-12-29T02:12:22-06:00",
+      "pid": "184541",
       "ethnicity": "B",
       "charge_details": [
         {
@@ -48308,6 +48309,14 @@
           "CaseNumber": "26CR481608-1",
           "BondType": "SEC",
           "BondAmount": "5000",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "SECOND DEGREE TRESPASS   ",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR484243",
+          "BondType": "SEC",
+          "BondAmount": "1000",
           "Process": "ORDER"
         },
         {
@@ -48336,7 +48345,7 @@
         }
       ],
       "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972654&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
-      "age_status": "42 as of 2026-12-24 (from DOB)",
+      "age_status": "55 as of 2026-12-29 (from DOB)",
       "first_seen": "2026-12-24"
     },
     {
@@ -55027,8 +55036,8 @@
       "prior_bookings": [],
       "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3Mjc1Miw1MzE1NTMsLCxGYWxzZSwxMi8yNy8yMDI2LDEwMCwx",
       "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-27T02:15:32-06:00",
-      "fetched_at": "2026-12-27T02:15:32-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:17:04-06:00",
+      "fetched_at": "2026-12-29T02:17:04-06:00",
       "pid": "531553",
       "ethnicity": "B",
       "charge_details": [
@@ -55036,13 +55045,13 @@
           "Description": "SECOND DEGREE TRESPASS   ",
           "ArrestType": "MISDEMEANOR",
           "CaseNumber": "26CR483095",
-          "BondType": "NONE",
-          "BondAmount": "0",
+          "BondType": "UNS",
+          "BondAmount": "1000",
           "Process": "ORDER"
         }
       ],
       "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972752&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
-      "age_status": "31 as of 2026-12-27 (from DOB)",
+      "age_status": "31 as of 2026-12-29 (from DOB)",
       "first_seen": "2026-12-27"
     },
     {
@@ -56830,8 +56839,8 @@
       "prior_bookings": [],
       "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3Mjc3MSw0Nzc5NzAsLCxGYWxzZSwxMi8yNy8yMDI2LDEwMCwx",
       "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-28T02:10:34-06:00",
-      "fetched_at": "2026-12-28T02:10:34-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:15:40-06:00",
+      "fetched_at": "2026-12-29T02:15:40-06:00",
       "pid": "477970",
       "ethnicity": "B",
       "charge_details": [
@@ -56839,13 +56848,13 @@
           "Description": "DRIVING WHILE IMPAIRED",
           "ArrestType": "TRAFFIC",
           "CaseNumber": "26CR483258",
-          "BondType": "NONE",
-          "BondAmount": "0",
+          "BondType": "UNS",
+          "BondAmount": "2500",
           "Process": "ORDER"
         }
       ],
       "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972771&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
-      "age_status": "24 as of 2026-12-28 (from DOB)",
+      "age_status": "24 as of 2026-12-29 (from DOB)",
       "first_seen": "2026-12-28"
     },
     {
@@ -57157,11 +57166,11 @@
       "facility_housing": "",
       "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972780&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
       "prior_bookings": [],
-      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3Mjc4MCw5OTI5OTAsLCxGYWxzZSwxMi8yNy8yMDI2LDEwMCwx",
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3Mjc4MCw1MzE1ODMsLCxGYWxzZSwxMi8yNy8yMDI2LDEwMCwx",
       "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-28T02:11:18-06:00",
-      "fetched_at": "2026-12-28T02:11:18-06:00",
-      "pid": "992990",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:16:24-06:00",
+      "fetched_at": "2026-12-29T02:16:24-06:00",
+      "pid": "531583",
       "ethnicity": "B",
       "charge_details": [
         {
@@ -57182,7 +57191,7 @@
         }
       ],
       "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972780&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
-      "age_status": "20 as of 2026-12-28 (from DOB)",
+      "age_status": "20 as of 2026-12-29 (from DOB)",
       "first_seen": "2026-12-28"
     },
     {
@@ -57205,8 +57214,8 @@
       "prior_bookings": [],
       "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3Mjc2OCw0MzUwMzAsLCxGYWxzZSwxMi8yNy8yMDI2LDEwMCwx",
       "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-28T02:11:22-06:00",
-      "fetched_at": "2026-12-28T02:11:22-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:16:28-06:00",
+      "fetched_at": "2026-12-29T02:16:28-06:00",
       "pid": "435030",
       "ethnicity": "B",
       "charge_details": [
@@ -57214,8 +57223,8 @@
           "Description": "PWISD COCAINE",
           "ArrestType": "FELONY",
           "CaseNumber": "26CR483332-1",
-          "BondType": "NONE",
-          "BondAmount": "0",
+          "BondType": "SEC",
+          "BondAmount": "18000",
           "Process": "ORDER"
         },
         {
@@ -57260,7 +57269,7 @@
         }
       ],
       "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972768&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
-      "age_status": "28 as of 2026-12-28 (from DOB)",
+      "age_status": "28 as of 2026-12-29 (from DOB)",
       "first_seen": "2026-12-28"
     },
     {
@@ -57636,11 +57645,11 @@
       "facility_housing": "",
       "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972789&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
       "prior_bookings": [],
-      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3Mjc4OSw5OTk4MjIsLCxGYWxzZSwxMi8yNy8yMDI2LDEwMCwx",
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3Mjc4OSwzNjUwNzYsLCxGYWxzZSwxMi8yNy8yMDI2LDEwMCwx",
       "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-28T02:12:18-06:00",
-      "fetched_at": "2026-12-28T02:12:18-06:00",
-      "pid": "999822",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:17:24-06:00",
+      "fetched_at": "2026-12-29T02:17:24-06:00",
+      "pid": "365076",
       "ethnicity": "B",
       "charge_details": [
         {
@@ -57701,7 +57710,7 @@
         }
       ],
       "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972789&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
-      "age_status": "33 as of 2026-12-28 (from DOB)",
+      "age_status": "33 as of 2026-12-29 (from DOB)",
       "first_seen": "2026-12-28"
     },
     {
@@ -57865,8 +57874,8 @@
       "prior_bookings": [],
       "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3Mjc2NywzMDQ5NjYsLCxGYWxzZSwxMi8yNy8yMDI2LDEwMCwx",
       "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-28T02:12:34-06:00",
-      "fetched_at": "2026-12-28T02:12:34-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:17:40-06:00",
+      "fetched_at": "2026-12-29T02:17:40-06:00",
       "pid": "304966",
       "ethnicity": "CAU",
       "charge_details": [
@@ -57874,8 +57883,8 @@
           "Description": "SEE PAPERWORK FOR CHARGE",
           "ArrestType": null,
           "CaseNumber": "26CR483321-1",
-          "BondType": "NONE",
-          "BondAmount": null,
+          "BondType": "SEC",
+          "BondAmount": "10000",
           "Process": "ORDER"
         },
         {
@@ -57896,7 +57905,7 @@
         }
       ],
       "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972767&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
-      "age_status": "41 as of 2026-12-28 (from DOB)",
+      "age_status": "41 as of 2026-12-29 (from DOB)",
       "first_seen": "2026-12-28"
     },
     {
@@ -57948,8 +57957,8 @@
       "prior_bookings": [],
       "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3Mjc2Miw1MzE1NTUsLCxGYWxzZSwxMi8yNy8yMDI2LDEwMCwx",
       "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-28T02:12:50-06:00",
-      "fetched_at": "2026-12-28T02:12:50-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:17:56-06:00",
+      "fetched_at": "2026-12-29T02:17:56-06:00",
       "pid": "531555",
       "ethnicity": "B",
       "charge_details": [
@@ -57957,8 +57966,8 @@
           "Description": "MISD CRIME OF DOM VIOLENCE",
           "ArrestType": "MISDEMEANOR",
           "CaseNumber": "26CR390293-1",
-          "BondType": "NONE",
-          "BondAmount": "0",
+          "BondType": "UNS",
+          "BondAmount": "2500",
           "Process": "ORDER"
         },
         {
@@ -57971,7 +57980,7 @@
         }
       ],
       "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972762&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
-      "age_status": "29 as of 2026-12-28 (from DOB)",
+      "age_status": "29 as of 2026-12-29 (from DOB)",
       "first_seen": "2026-12-28"
     },
     {
@@ -58213,6 +58222,2428 @@
       "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972793&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
       "age_status": "37 as of 2026-12-28 (from DOB)",
       "first_seen": "2026-12-28"
+    },
+    {
+      "full_name": "CARTER, SHERMAN JERNALE",
+      "booking_number": "1972859",
+      "race": "B",
+      "sex": "M",
+      "age_or_dob": "DOB 5/3/1977",
+      "charges": [
+        "SECOND DEGREE TRESPASS   ",
+        "MISDEMEANOR LARCENY"
+      ],
+      "booking_datetime": "12/29/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972859&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3Mjg1OSwxODA5OTAsLCxGYWxzZSwxMi8yOS8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:11:39-06:00",
+      "fetched_at": "2026-12-29T02:11:39-06:00",
+      "pid": "180990",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "SECOND DEGREE TRESPASS   ",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR484208-1",
+          "BondType": "SEC",
+          "BondAmount": "5000",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "MISDEMEANOR LARCENY",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR484208-2",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972859&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "49 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "HUNTER, KEON MALIK",
+      "booking_number": "1972855",
+      "race": "B",
+      "sex": "M",
+      "age_or_dob": "DOB 4/6/1997",
+      "charges": [
+        "SECOND DEGREE TRESPASS   ",
+        "DISORDERLY CONDUCT PUBLIC BLDG"
+      ],
+      "booking_datetime": "12/29/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972855&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [
+        {
+          "ArrestNumber": "1905747"
+        },
+        {
+          "ArrestNumber": "1913874"
+        },
+        {
+          "ArrestNumber": "1952013"
+        }
+      ],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3Mjg1NSw0MzkxMjAsLCxGYWxzZSwxMi8yOS8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:11:44-06:00",
+      "fetched_at": "2026-12-29T02:11:44-06:00",
+      "pid": "439120",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "SECOND DEGREE TRESPASS   ",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR484176-1",
+          "BondType": "NONE",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "DISORDERLY CONDUCT PUBLIC BLDG",
+          "ArrestType": "MISDEMEANOR - CLASS 2",
+          "CaseNumber": "26CR484176-2",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972855&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "29 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "SANCHEZ-TREJO, FATIMA",
+      "booking_number": "1972860",
+      "race": "W",
+      "sex": "F",
+      "age_or_dob": "DOB 10/5/2002",
+      "charges": [
+        "HIT/RUN LEAVE SCENE PROP DAM"
+      ],
+      "booking_datetime": "12/29/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972860&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3Mjg2MCw1MzE1ODgsLCxGYWxzZSwxMi8yOS8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:11:47-06:00",
+      "fetched_at": "2026-12-29T02:11:47-06:00",
+      "pid": "531588",
+      "ethnicity": "H",
+      "charge_details": [
+        {
+          "Description": "HIT/RUN LEAVE SCENE PROP DAM",
+          "ArrestType": "MISDEMEANOR - CLASS 1",
+          "CaseNumber": "26CR484239-1",
+          "BondType": "SEC",
+          "BondAmount": "2000",
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972860&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "24 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "ARYA-SANCHEZ, DAISY",
+      "booking_number": "1972800",
+      "race": "W",
+      "sex": "F",
+      "age_or_dob": "DOB 10/25/2003",
+      "charges": [
+        "COMMUNICATING THREATS",
+        "SIMPLE ASSAULT",
+        "FALSE IMPRISONMENT"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972800&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgwMCw1MTM5NzcsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:11:51-06:00",
+      "fetched_at": "2026-12-29T02:11:51-06:00",
+      "pid": "513977",
+      "ethnicity": "H",
+      "charge_details": [
+        {
+          "Description": "COMMUNICATING THREATS",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR431520-1",
+          "BondType": "SEC",
+          "BondAmount": "1000",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "SIMPLE ASSAULT",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR431520-2",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "FALSE IMPRISONMENT",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR431520-3",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972800&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "23 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "ATWELL, JENNIFER LEE",
+      "booking_number": "1972827",
+      "race": "W",
+      "sex": "F",
+      "age_or_dob": "DOB 7/21/1976",
+      "charges": [
+        "PROBATION VIOLATION"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972827&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgyNywyNDIwMzgsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:11:55-06:00",
+      "fetched_at": "2026-12-29T02:11:55-06:00",
+      "pid": "242038",
+      "ethnicity": "CAU",
+      "charge_details": [
+        {
+          "Description": "PROBATION VIOLATION",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "15CRS000520",
+          "BondType": "SEC",
+          "BondAmount": "1000",
+          "Process": "ORDER FOR ARREST"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972827&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "50 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "BAKER, JASON GLENN",
+      "booking_number": "1972805",
+      "race": "W",
+      "sex": "M",
+      "age_or_dob": "DOB 8/30/1982",
+      "charges": [
+        "POSSESSION OF FIREARM BY FELON"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972805&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgwNSwyODkxMDQsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:11:59-06:00",
+      "fetched_at": "2026-12-29T02:11:59-06:00",
+      "pid": "289104",
+      "ethnicity": "CAU",
+      "charge_details": [
+        {
+          "Description": "POSSESSION OF FIREARM BY FELON",
+          "ArrestType": "FELONY",
+          "CaseNumber": "26CR483684",
+          "BondType": "NONE",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972805&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "44 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "BATTLE, SHENEIDRA MARIE",
+      "booking_number": "1972851",
+      "race": "B",
+      "sex": "F",
+      "age_or_dob": "DOB 9/15/1997",
+      "charges": [
+        "SIMPLE ASSAULT",
+        "MISD CRIME OF DOM VIOLENCE",
+        "INJURY TO PERSONAL PROPERTY",
+        "INJURY TO PERSONAL PROPERTY",
+        "MISDEMEANOR STALKING"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972851&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3Mjg1MSw1MzE1ODcsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:12:03-06:00",
+      "fetched_at": "2026-12-29T02:12:03-06:00",
+      "pid": "531587",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "SIMPLE ASSAULT",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR263915-1",
+          "BondType": "NONE",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "MISD CRIME OF DOM VIOLENCE",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR263915-2",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "INJURY TO PERSONAL PROPERTY",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR283422-1",
+          "BondType": "SEC",
+          "BondAmount": "2500",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "INJURY TO PERSONAL PROPERTY",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR283422-2",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "MISDEMEANOR STALKING",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR283422-3",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972851&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "29 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "BELL-MCKINNON, DANAJAH",
+      "booking_number": "1972843",
+      "race": "B",
+      "sex": "F",
+      "age_or_dob": "DOB 3/11/2008",
+      "charges": [
+        "SIMPLE ASSAULT"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972843&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3Mjg0Myw1MzE1ODQsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:12:07-06:00",
+      "fetched_at": "2026-12-29T02:12:07-06:00",
+      "pid": "531584",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "SIMPLE ASSAULT",
+          "ArrestType": null,
+          "CaseNumber": "26CR484093",
+          "BondType": "UNS",
+          "BondAmount": "5000",
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972843&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "18 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "BROWN, JACOB WESTLEY",
+      "booking_number": "1972830",
+      "race": "W",
+      "sex": "M",
+      "age_or_dob": "DOB 6/9/1972",
+      "charges": [
+        "MISDEMEANOR LARCENY",
+        "LAR REMOVE/DEST/DEACT COMPO",
+        "LAR REMOVE/DEST/DEACT COMPO",
+        "LAR REMOVE/DEST/DEACT COMPO",
+        "MISDEMEANOR LARCENY",
+        "MISDEMEANOR LARCENY",
+        "MISDEMEANOR LARCENY",
+        "MISDEMEANOR LARCENY"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972830&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgzMCw1MzE1NzksLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:12:11-06:00",
+      "fetched_at": "2026-12-29T02:12:11-06:00",
+      "pid": "531579",
+      "ethnicity": "CAU",
+      "charge_details": [
+        {
+          "Description": "MISDEMEANOR LARCENY",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR451978",
+          "BondType": "SEC",
+          "BondAmount": "500",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "LAR REMOVE/DEST/DEACT COMPO",
+          "ArrestType": "FELONY",
+          "CaseNumber": "26CR451964",
+          "BondType": "NONE",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "LAR REMOVE/DEST/DEACT COMPO",
+          "ArrestType": "FELONY",
+          "CaseNumber": "26CR451968",
+          "BondType": "SEC",
+          "BondAmount": "1000",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "LAR REMOVE/DEST/DEACT COMPO",
+          "ArrestType": "FELONY",
+          "CaseNumber": "26CR451967",
+          "BondType": "SEC",
+          "BondAmount": "1000",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "MISDEMEANOR LARCENY",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR45969",
+          "BondType": "SEC",
+          "BondAmount": "500",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "MISDEMEANOR LARCENY",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR451970",
+          "BondType": "SEC",
+          "BondAmount": "500",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "MISDEMEANOR LARCENY",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR451973",
+          "BondType": "SEC",
+          "BondAmount": "500",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "MISDEMEANOR LARCENY",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR451976",
+          "BondType": "NONE",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972830&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "54 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "DAVIS, NOAH LAMAR",
+      "booking_number": "1972825",
+      "race": "B",
+      "sex": "M",
+      "age_or_dob": "DOB 9/9/2003",
+      "charges": [
+        "RESISTING PUBLIC OFFICER",
+        "SIMPLE ASSAULT"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972825&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [
+        {
+          "ArrestNumber": "1956586"
+        }
+      ],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgyNSw1MjE0MjQsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:12:24-06:00",
+      "fetched_at": "2026-12-29T02:12:24-06:00",
+      "pid": "521424",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "RESISTING PUBLIC OFFICER",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR024717",
+          "BondType": "SEC",
+          "BondAmount": "3000",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "SIMPLE ASSAULT",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR214933",
+          "BondType": "SEC",
+          "BondAmount": "500",
+          "Process": "ORDER FOR ARREST"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972825&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "23 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "DENNY, DAMIAN ALEXANDER",
+      "booking_number": "1972849",
+      "race": "B",
+      "sex": "M",
+      "age_or_dob": "DOB 11/4/1999",
+      "charges": [
+        "ASSAULT WITH A DEADLY WEAPON",
+        "SECOND DEGREE TRESPASS   ",
+        "RESISTING PUBLIC OFFICER",
+        "SECOND DEGREE TRESPASS   "
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972849&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3Mjg0OSw0NjcyMDIsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:12:28-06:00",
+      "fetched_at": "2026-12-29T02:12:28-06:00",
+      "pid": "467202",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "ASSAULT WITH A DEADLY WEAPON",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "25CR373440-1",
+          "BondType": "SEC",
+          "BondAmount": "15000",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "SECOND DEGREE TRESPASS   ",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "25CR373440-2",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "RESISTING PUBLIC OFFICER",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "25CR373440-3",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "SECOND DEGREE TRESPASS   ",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR484131",
+          "BondType": "NONE",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972849&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "27 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "DIXON, DARRIAN LEDONTE",
+      "booking_number": "1972838",
+      "race": "B",
+      "sex": "M",
+      "age_or_dob": "DOB 8/3/1991",
+      "charges": [
+        "Assault on a pregnant woman",
+        "UNAUTHORIZED USE OF MOTOR VEHICLE",
+        "DV PROTECTIVE ORDER VIOLATION",
+        "INJURY TO PERSONAL PROPERTY",
+        "MISD CRIME OF DOM VIOLENCE"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972838&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgzOCw1MjkzNzcsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:12:32-06:00",
+      "fetched_at": "2026-12-29T02:12:32-06:00",
+      "pid": "529377",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "Assault on a pregnant woman",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR416239-1",
+          "BondType": "NONE",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "UNAUTHORIZED USE OF MOTOR VEHICLE",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR416239-2",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "DV PROTECTIVE ORDER VIOLATION",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR416239-3",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "INJURY TO PERSONAL PROPERTY",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR416239-4",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "MISD CRIME OF DOM VIOLENCE",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR416239-5",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972838&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "35 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "DRAKEFORD, ZACHARY DEMONTE",
+      "booking_number": "1972812",
+      "race": "B",
+      "sex": "M",
+      "age_or_dob": "DOB 3/12/2003",
+      "charges": [
+        "POSSESSION OF FIREARM BY FELON",
+        "CARRYING CONCEALED WEAPON - GUN (M)"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972812&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [
+        {
+          "ArrestNumber": "1909392"
+        }
+      ],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgxMiw0ODg5NDIsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:12:36-06:00",
+      "fetched_at": "2026-12-29T02:12:36-06:00",
+      "pid": "488942",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "POSSESSION OF FIREARM BY FELON",
+          "ArrestType": "FELONY",
+          "CaseNumber": "26CR483740-1",
+          "BondType": "NONE",
+          "BondAmount": null,
+          "Process": "ORDER"
+        },
+        {
+          "Description": "CARRYING CONCEALED WEAPON - GUN (M)",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR483740-2",
+          "BondType": "CONSOL",
+          "BondAmount": null,
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972812&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "23 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "EARLY, MOSES",
+      "booking_number": "1972852",
+      "race": "B",
+      "sex": "M",
+      "age_or_dob": "DOB 9/30/1995",
+      "charges": [
+        "SECOND DEGREE MURDER"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972852&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3Mjg1Miw1MTY3ODIsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:12:40-06:00",
+      "fetched_at": "2026-12-29T02:12:40-06:00",
+      "pid": "516782",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "SECOND DEGREE MURDER",
+          "ArrestType": "FELONY - CLASS B1",
+          "CaseNumber": "26CR484033",
+          "BondType": "NONE",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972852&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "31 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "FARMER, HARLEY MIKAYLA",
+      "booking_number": "1972816",
+      "race": "W",
+      "sex": "F",
+      "age_or_dob": "DOB 8/20/1994",
+      "charges": [
+        "MISDEMEANOR LARCENY"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972816&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgxNiw1MDEwMzMsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:12:44-06:00",
+      "fetched_at": "2026-12-29T02:12:44-06:00",
+      "pid": "501033",
+      "ethnicity": "CAU",
+      "charge_details": [
+        {
+          "Description": "MISDEMEANOR LARCENY",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR479580",
+          "BondType": "SEC",
+          "BondAmount": "1000",
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972816&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "32 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "FELTS, RUSSELL CLAUD",
+      "booking_number": "1972837",
+      "race": "W",
+      "sex": "M",
+      "age_or_dob": "DOB 12/19/1957",
+      "charges": [
+        "OPERATE VEH NO INS",
+        "DRIVE/ALLOW MV NO REGISTRATION",
+        "DWLR NOT IMPAIRED REV"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972837&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgzNyw1MzE1ODAsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:12:48-06:00",
+      "fetched_at": "2026-12-29T02:12:48-06:00",
+      "pid": "531580",
+      "ethnicity": "CAU",
+      "charge_details": [
+        {
+          "Description": "OPERATE VEH NO INS",
+          "ArrestType": "MISDEMEANOR - CLASS 1",
+          "CaseNumber": "26CR031464-1",
+          "BondType": "SEC",
+          "BondAmount": "1000",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "DRIVE/ALLOW MV NO REGISTRATION",
+          "ArrestType": "MISDEMEANOR - CLASS 2",
+          "CaseNumber": "26CR031464-2",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "DWLR NOT IMPAIRED REV",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR031464-3",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972837&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "69 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "GUZMAN, FEDERICO CRUZ",
+      "booking_number": "1972815",
+      "race": "W",
+      "sex": "M",
+      "age_or_dob": "DOB 1/4/1970",
+      "charges": [
+        "SECOND DEGREE TRESPASS   "
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972815&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgxNSwzMjYwOTYsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:12:56-06:00",
+      "fetched_at": "2026-12-29T02:12:56-06:00",
+      "pid": "326096",
+      "ethnicity": "H",
+      "charge_details": [
+        {
+          "Description": "SECOND DEGREE TRESPASS   ",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR483757",
+          "BondType": "NONE",
+          "BondAmount": null,
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972815&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "56 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "HAROLD, JARED JOSEPH",
+      "booking_number": "1972818",
+      "race": "W",
+      "sex": "M",
+      "age_or_dob": "DOB 1/29/1992",
+      "charges": [
+        "MISD CRIME OF DOM VIOLENCE",
+        "ASSAULT ON A FEMALE"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972818&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgxOCw1MzE1NzUsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:13:00-06:00",
+      "fetched_at": "2026-12-29T02:13:00-06:00",
+      "pid": "531575",
+      "ethnicity": "CAU",
+      "charge_details": [
+        {
+          "Description": "MISD CRIME OF DOM VIOLENCE",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR483789-1",
+          "BondType": "NONE",
+          "BondAmount": null,
+          "Process": "ORDER"
+        },
+        {
+          "Description": "ASSAULT ON A FEMALE",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR483789-2",
+          "BondType": "CONSOL",
+          "BondAmount": null,
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972818&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "34 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "JOHNSON, DANQUINTON LAMAR",
+      "booking_number": "1972848",
+      "race": "B",
+      "sex": "M",
+      "age_or_dob": "DOB 4/21/1991",
+      "charges": [
+        "ASSAULT ON A FEMALE"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972848&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3Mjg0OCw0MDA0NTAsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:13:08-06:00",
+      "fetched_at": "2026-12-29T02:13:08-06:00",
+      "pid": "400450",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "ASSAULT ON A FEMALE",
+          "ArrestType": null,
+          "CaseNumber": "18CR210285",
+          "BondType": "SEC",
+          "BondAmount": "1000",
+          "Process": "ORDER FOR ARREST"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972848&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "35 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "JOHNSON, LESHARAH TENNILE",
+      "booking_number": "1972813",
+      "race": "B",
+      "sex": "F",
+      "age_or_dob": "DOB 2/16/1981",
+      "charges": [
+        "SECOND DEGREE TRESPASS   "
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972813&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgxMyw5OTk5MjAsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:13:12-06:00",
+      "fetched_at": "2026-12-29T02:13:12-06:00",
+      "pid": "999920",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "SECOND DEGREE TRESPASS   ",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR483750",
+          "BondType": "SEC",
+          "BondAmount": "2500",
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972813&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "45 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "JOHNSON, MEGAN DANIELLE",
+      "booking_number": "1972819",
+      "race": "B",
+      "sex": "F",
+      "age_or_dob": "DOB 12/5/1991",
+      "charges": [
+        "ATTEMPTED FIRST DEGREE MURDER",
+        "DISCHARGE WEAPON OCC PROP-CONVEY IN OPER",
+        "DISCHARGE WEAPON OCC PROP-CONVEY IN OPER",
+        "DISCHARGE WEAPON OCC PROP-CONVEY IN OPER",
+        "DISCHARGE WEAPON OCC PROP-CONVEY IN OPER",
+        "DISCHARGE WEAPON OCC PROP-CONVEY IN OPER",
+        "DISCHARGE WEAPON OCC PROP-CONVEY IN OPER",
+        "DISCHARGE WEAPON OCC PROP-CONVEY IN OPER",
+        "FELONY CONSPIRACY",
+        "MISD CRIME OF DOM VIOLENCE"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972819&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgxOSw1MzE1NzcsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:13:16-06:00",
+      "fetched_at": "2026-12-29T02:13:16-06:00",
+      "pid": "531577",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "ATTEMPTED FIRST DEGREE MURDER",
+          "ArrestType": "FELONY",
+          "CaseNumber": "26CR482610-1",
+          "BondType": "NONE",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "DISCHARGE WEAPON OCC PROP-CONVEY IN OPER",
+          "ArrestType": "FELONY",
+          "CaseNumber": "26CR482610-2",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "DISCHARGE WEAPON OCC PROP-CONVEY IN OPER",
+          "ArrestType": "FELONY",
+          "CaseNumber": "26CR482610-3",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "DISCHARGE WEAPON OCC PROP-CONVEY IN OPER",
+          "ArrestType": "FELONY",
+          "CaseNumber": "26CR482610-4",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "DISCHARGE WEAPON OCC PROP-CONVEY IN OPER",
+          "ArrestType": "FELONY",
+          "CaseNumber": "26CR482610-5",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "DISCHARGE WEAPON OCC PROP-CONVEY IN OPER",
+          "ArrestType": "FELONY",
+          "CaseNumber": "26CR482610-6",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "DISCHARGE WEAPON OCC PROP-CONVEY IN OPER",
+          "ArrestType": "FELONY",
+          "CaseNumber": "26CR482610-7",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "DISCHARGE WEAPON OCC PROP-CONVEY IN OPER",
+          "ArrestType": "FELONY",
+          "CaseNumber": "26CR482610-8",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "FELONY CONSPIRACY",
+          "ArrestType": "FELONY",
+          "CaseNumber": "26CR482610-9",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "MISD CRIME OF DOM VIOLENCE",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR482610-10",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972819&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "35 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "LEWIS, ROBERT LEE",
+      "booking_number": "1972828",
+      "race": "B",
+      "sex": "M",
+      "age_or_dob": "DOB 10/5/1991",
+      "charges": [
+        "MISDEMEANOR LARCENY",
+        "INJURY TO PERSONAL PROPERTY",
+        "SECOND DEGREE TRESPASS   ",
+        "BREAKING OR ENTERING (M)",
+        "MISDEMEANOR LARCENY",
+        "MISDEMEANOR LARCENY"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972828&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgyOCw1MTg1MDYsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:13:20-06:00",
+      "fetched_at": "2026-12-29T02:13:20-06:00",
+      "pid": "518506",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "MISDEMEANOR LARCENY",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR218672-1",
+          "BondType": "SEC",
+          "BondAmount": "4000",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "INJURY TO PERSONAL PROPERTY",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR218672-2",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "SECOND DEGREE TRESPASS   ",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR218672-3",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "BREAKING OR ENTERING (M)",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "25CR438142-1",
+          "BondType": "SEC",
+          "BondAmount": "7500",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "MISDEMEANOR LARCENY",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR438142-2",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "MISDEMEANOR LARCENY",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "25CR404962",
+          "BondType": "SEC",
+          "BondAmount": "5000",
+          "Process": "ORDER FOR ARREST"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972828&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "35 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "LITTLE, KHADJIAH BRIANA",
+      "booking_number": "1972845",
+      "race": "B",
+      "sex": "F",
+      "age_or_dob": "DOB 1/19/1994",
+      "charges": [
+        "SHOPLIFTING CONCEALMENT GOODS",
+        "MISDEMEANOR CONSPIRACY"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972845&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3Mjg0NSw0MDc0MDEsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:13:24-06:00",
+      "fetched_at": "2026-12-29T02:13:24-06:00",
+      "pid": "407401",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "SHOPLIFTING CONCEALMENT GOODS",
+          "ArrestType": null,
+          "CaseNumber": "24CR036206-1",
+          "BondType": "SEC",
+          "BondAmount": "1000",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "MISDEMEANOR CONSPIRACY",
+          "ArrestType": null,
+          "CaseNumber": "24CR036206-2",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972845&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "32 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "MCCRAY, DARRYL ANTHONY",
+      "booking_number": "1972834",
+      "race": "B",
+      "sex": "M",
+      "age_or_dob": "DOB 6/10/1993",
+      "charges": [
+        "POSSESSION OF FIREARM BY FELON",
+        "ASSAULT WITH A DEADLY WEAPON",
+        "ASSAULT ON A FEMALE",
+        "COMMUNICATING THREATS",
+        "RESISTING PUBLIC OFFICER",
+        "POSSESSION OF FIREARM BY FELON",
+        "ASSAULT ON A FEMALE",
+        "RESISTING PUBLIC OFFICER",
+        "MISD CRIME OF DOM VIOLENCE",
+        "CARRYING CONCEALED WEAPON"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972834&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [
+        {
+          "ArrestNumber": "1906692"
+        }
+      ],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgzNCw0NjY2MDcsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:13:28-06:00",
+      "fetched_at": "2026-12-29T02:13:28-06:00",
+      "pid": "466607",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "POSSESSION OF FIREARM BY FELON",
+          "ArrestType": "FELONY",
+          "CaseNumber": "25CR328850-1",
+          "BondType": "NONE",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "ASSAULT WITH A DEADLY WEAPON",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "25CR328850-2",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "ASSAULT ON A FEMALE",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR483104-1",
+          "BondType": "NONE",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "COMMUNICATING THREATS",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR483104-2",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "RESISTING PUBLIC OFFICER",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR483104-3",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "POSSESSION OF FIREARM BY FELON",
+          "ArrestType": "FELONY",
+          "CaseNumber": "25CR349936-1",
+          "BondType": "NONE",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "ASSAULT ON A FEMALE",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "25CR349936-2",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "RESISTING PUBLIC OFFICER",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "25CR349936-3",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "MISD CRIME OF DOM VIOLENCE",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "25CR349936-4",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "CARRYING CONCEALED WEAPON",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "25CR349936-5",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972834&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "33 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "MCDUFFIE, RACHEL DANIELLE",
+      "booking_number": "1972840",
+      "race": "B",
+      "sex": "F",
+      "age_or_dob": "DOB 5/24/1990",
+      "charges": [
+        "MISDEMEANOR LARCENY",
+        "SECOND DEGREE TRESPASS   ",
+        "FELONY CONSPIRACY"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972840&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3Mjg0MCw0OTY3MjcsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:13:32-06:00",
+      "fetched_at": "2026-12-29T02:13:32-06:00",
+      "pid": "496727",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "MISDEMEANOR LARCENY",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR010920",
+          "BondType": "SEC",
+          "BondAmount": "2000",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "SECOND DEGREE TRESPASS   ",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR023822",
+          "BondType": "SEC",
+          "BondAmount": "3000",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "FELONY CONSPIRACY",
+          "ArrestType": "FELONY",
+          "CaseNumber": "26CR469979",
+          "BondType": "SEC",
+          "BondAmount": "1000",
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972840&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "36 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "MCENTYRE, DAH'GENIUS DARON",
+      "booking_number": "1972826",
+      "race": "B",
+      "sex": "M",
+      "age_or_dob": "DOB 8/28/1978",
+      "charges": [
+        "POSSESS MARIJUANA UP TO 1/2 OZ"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972826&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgyNiwyMTAzODMsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:13:36-06:00",
+      "fetched_at": "2026-12-29T02:13:36-06:00",
+      "pid": "210383",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "POSSESS MARIJUANA UP TO 1/2 OZ",
+          "ArrestType": null,
+          "CaseNumber": "26CR483881",
+          "BondType": "UNS",
+          "BondAmount": "500",
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972826&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "48 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "MOORE, TIFFANY SHAYNE",
+      "booking_number": "1972809",
+      "race": "W",
+      "sex": "F",
+      "age_or_dob": "DOB 4/7/1988",
+      "charges": [
+        "DRIVING WHILE IMPAIRED"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972809&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgwOSw0Mzk2MzgsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:13:44-06:00",
+      "fetched_at": "2026-12-29T02:13:44-06:00",
+      "pid": "439638",
+      "ethnicity": "CAU",
+      "charge_details": [
+        {
+          "Description": "DRIVING WHILE IMPAIRED",
+          "ArrestType": "TRAFFIC",
+          "CaseNumber": "26CR483721",
+          "BondType": "UNS",
+          "BondAmount": "1000",
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972809&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "38 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "MOREHEAD, JALEAH CHARNAE",
+      "booking_number": "1972824",
+      "race": "B",
+      "sex": "F",
+      "age_or_dob": "DOB 8/25/1997",
+      "charges": [
+        "SIMPLE ASSAULT",
+        "INJURY TO PERSONAL PROPERTY",
+        "RESISTING PUBLIC OFFICER",
+        "DISORDERLY CONDUCT"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972824&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgyNCw1MjY3NzEsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:13:48-06:00",
+      "fetched_at": "2026-12-29T02:13:48-06:00",
+      "pid": "526771",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "SIMPLE ASSAULT",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR483838-1",
+          "BondType": "SEC",
+          "BondAmount": "1000",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "INJURY TO PERSONAL PROPERTY",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR483838-2",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "RESISTING PUBLIC OFFICER",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR483838-3",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "DISORDERLY CONDUCT",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR483838-4",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972824&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "29 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "MOSES, AVERY LAMAR",
+      "booking_number": "1972841",
+      "race": "B",
+      "sex": "M",
+      "age_or_dob": "DOB 11/19/2002",
+      "charges": [
+        "DWLR NOT IMPAIRED REV",
+        "SEE PAPERWORK FOR CHARGE"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972841&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3Mjg0MSw1MzE1ODEsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:13:52-06:00",
+      "fetched_at": "2026-12-29T02:13:52-06:00",
+      "pid": "531581",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "DWLR NOT IMPAIRED REV",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "24CR702875-1",
+          "BondType": "SEC",
+          "BondAmount": "500",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "SEE PAPERWORK FOR CHARGE",
+          "ArrestType": null,
+          "CaseNumber": "24CR702875-2",
+          "BondType": "CONSOL",
+          "BondAmount": null,
+          "Process": "ORDER FOR ARREST"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972841&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "24 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "NESBIT, ERICA LASHAY",
+      "booking_number": "1972844",
+      "race": "B",
+      "sex": "F",
+      "age_or_dob": "DOB 6/26/1989",
+      "charges": [
+        "SIMPLE ASSAULT",
+        "MISD CRIME OF DOM VIOLENCE"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972844&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3Mjg0NCwzNDg3NTUsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:13:56-06:00",
+      "fetched_at": "2026-12-29T02:13:56-06:00",
+      "pid": "348755",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "SIMPLE ASSAULT",
+          "ArrestType": null,
+          "CaseNumber": "26CR484089-1",
+          "BondType": "NONE",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "MISD CRIME OF DOM VIOLENCE",
+          "ArrestType": null,
+          "CaseNumber": "26CR484089-2",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972844&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "37 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "PATTON, WAYNE BERNARD",
+      "booking_number": "1972853",
+      "race": "B",
+      "sex": "M",
+      "age_or_dob": "DOB 4/8/1979",
+      "charges": [
+        "NO OPERATORS LICENSE",
+        "OPERATE VEH NO INS",
+        "DRIVE/ALLOW MV NO REGISTRATION",
+        "FICT/ALT TITLE/REG CARD/TAG",
+        "SPEEDING",
+        "RECKLESS DRVG-WANTON DISREGARD",
+        "FAIL TO WEAR SEAT BELT-DRIVER  ",
+        "VEHICLE NOT REGISTERED/TITLED",
+        "FICT/ALT TITLE/REG CARD/TAG",
+        "EXPIRED INSPECTION STICKER",
+        "UNSAFE MOVEMENT",
+        "NO LIABILITY INSURANCE",
+        "DWLR NOT IMPAIRED REV"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972853&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3Mjg1MywyMDE5MjMsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:14:00-06:00",
+      "fetched_at": "2026-12-29T02:14:00-06:00",
+      "pid": "201923",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "NO OPERATORS LICENSE",
+          "ArrestType": "TRAFFIC",
+          "CaseNumber": "26CR013454-1",
+          "BondType": "SEC",
+          "BondAmount": "1000",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "OPERATE VEH NO INS",
+          "ArrestType": "MISDEMEANOR - CLASS 1",
+          "CaseNumber": "26CR013454-2",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "DRIVE/ALLOW MV NO REGISTRATION",
+          "ArrestType": "MISDEMEANOR - CLASS 2",
+          "CaseNumber": "26CR013454-3",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "FICT/ALT TITLE/REG CARD/TAG",
+          "ArrestType": "MISDEMEANOR - CLASS 2",
+          "CaseNumber": "26CR013454-4",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "SPEEDING",
+          "ArrestType": "TRAFFIC",
+          "CaseNumber": "26CR013454-5",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "RECKLESS DRVG-WANTON DISREGARD",
+          "ArrestType": "MISDEMEANOR - CLASS 2",
+          "CaseNumber": "26CR013454-6",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "FAIL TO WEAR SEAT BELT-DRIVER  ",
+          "ArrestType": "INFRACTION",
+          "CaseNumber": "26CR013454-7",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "VEHICLE NOT REGISTERED/TITLED",
+          "ArrestType": "TRAFFIC",
+          "CaseNumber": "`25CR001688-1",
+          "BondType": "SEC",
+          "BondAmount": "1000",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "FICT/ALT TITLE/REG CARD/TAG",
+          "ArrestType": "MISDEMEANOR - CLASS 2",
+          "CaseNumber": "25CR001688-2",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "EXPIRED INSPECTION STICKER",
+          "ArrestType": "INFRACTION",
+          "CaseNumber": "25CR001688-3",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "UNSAFE MOVEMENT",
+          "ArrestType": "INFRACTION",
+          "CaseNumber": "25CR001688-4",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "NO LIABILITY INSURANCE",
+          "ArrestType": "TRAFFIC",
+          "CaseNumber": "25CR001688-5",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "DWLR NOT IMPAIRED REV",
+          "ArrestType": "TRAFFIC",
+          "CaseNumber": "25CR001688-6",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972853&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "47 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "ROBERTS, DEVAN QUAZON",
+      "booking_number": "1972839",
+      "race": "B",
+      "sex": "M",
+      "age_or_dob": "DOB 3/29/1995",
+      "charges": [
+        "LARC MERCHANT EMERGENCY DOOR"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972839&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgzOSw1MDEyOTEsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:14:08-06:00",
+      "fetched_at": "2026-12-29T02:14:08-06:00",
+      "pid": "501291",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "LARC MERCHANT EMERGENCY DOOR",
+          "ArrestType": "FELONY - CLASS H",
+          "CaseNumber": "26CR469990",
+          "BondType": "SEC",
+          "BondAmount": "1000",
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972839&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "31 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "ROSS, MASSIAH SHANDEEK",
+      "booking_number": "1972846",
+      "race": "B",
+      "sex": "M",
+      "age_or_dob": "DOB 9/23/2000",
+      "charges": [
+        "DISCLOSE PRIVATE IMAGES/ADULT",
+        "COMMUNICATING THREATS"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972846&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3Mjg0Niw1MzE1ODUsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:14:12-06:00",
+      "fetched_at": "2026-12-29T02:14:12-06:00",
+      "pid": "531585",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "DISCLOSE PRIVATE IMAGES/ADULT",
+          "ArrestType": "FELONY - CLASS H",
+          "CaseNumber": "26CR246943-1",
+          "BondType": "UNS",
+          "BondAmount": "10000",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "COMMUNICATING THREATS",
+          "ArrestType": null,
+          "CaseNumber": "26CR246943-2",
+          "BondType": "CONSOL",
+          "BondAmount": null,
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972846&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "26 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "ROSS, MICHAEL JORDAN",
+      "booking_number": "1972810",
+      "race": "B",
+      "sex": "M",
+      "age_or_dob": "DOB 3/7/1996",
+      "charges": [
+        "BREAK/ENTER MOTOR VEH",
+        "TAMPERING WITH VEHICLE"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972810&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgxMCw0MzU3MjYsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:14:16-06:00",
+      "fetched_at": "2026-12-29T02:14:16-06:00",
+      "pid": "435726",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "BREAK/ENTER MOTOR VEH",
+          "ArrestType": "FELONY",
+          "CaseNumber": "26CR483673-1",
+          "BondType": "NONE",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "TAMPERING WITH VEHICLE",
+          "ArrestType": "TRAFFIC",
+          "CaseNumber": "26CR483673-2",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972810&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "30 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "SCHREY, PATRICK VANCE",
+      "booking_number": "1972847",
+      "race": "W",
+      "sex": "M",
+      "age_or_dob": "DOB 11/4/1983",
+      "charges": [
+        "TOXIC VAPORS - INHALING FUMES"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972847&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3Mjg0Nyw1MjA0MTksLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:14:20-06:00",
+      "fetched_at": "2026-12-29T02:14:20-06:00",
+      "pid": "520419",
+      "ethnicity": "CAU",
+      "charge_details": [
+        {
+          "Description": "TOXIC VAPORS - INHALING FUMES",
+          "ArrestType": null,
+          "CaseNumber": "26CR484100",
+          "BondType": "SEC",
+          "BondAmount": "500",
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972847&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "43 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "SIMMONS, ASYA CHARNA",
+      "booking_number": "1972857",
+      "race": "B",
+      "sex": "F",
+      "age_or_dob": "DOB 10/6/2001",
+      "charges": [
+        "DISCLOSE PRIVATE IMAGES/ADULT"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972857&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3Mjg1Nyw1MDk4MjQsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:14:24-06:00",
+      "fetched_at": "2026-12-29T02:14:24-06:00",
+      "pid": "509824",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "DISCLOSE PRIVATE IMAGES/ADULT",
+          "ArrestType": "FELONY - CLASS H",
+          "CaseNumber": "26CR453437",
+          "BondType": "SEC",
+          "BondAmount": "5000",
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972857&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "25 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "SMITH, KALELL SHAVES",
+      "booking_number": "1972807",
+      "race": "B",
+      "sex": "M",
+      "age_or_dob": "DOB 6/4/1997",
+      "charges": [
+        "RESISTING PUBLIC OFFICER",
+        "BREAKING OR ENTERING (M)",
+        "DEFRAUDING INNKEEPER"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972807&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgwNyw0NzMwNzgsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:14:28-06:00",
+      "fetched_at": "2026-12-29T02:14:28-06:00",
+      "pid": "473078",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "RESISTING PUBLIC OFFICER",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR344971-1",
+          "BondType": "SEC",
+          "BondAmount": "10000",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "BREAKING OR ENTERING (M)",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR344971-2",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "DEFRAUDING INNKEEPER",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR344971-3",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972807&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "29 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "STEELE, GODDESS ISIS",
+      "booking_number": "1972814",
+      "race": "B",
+      "sex": "F",
+      "age_or_dob": "DOB 7/5/1994",
+      "charges": [
+        "SIMPLE ASSAULT",
+        "MISD CRIME OF DOM VIOLENCE"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972814&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgxNCw1MDg5NTUsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:14:32-06:00",
+      "fetched_at": "2026-12-29T02:14:32-06:00",
+      "pid": "508955",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "SIMPLE ASSAULT",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR483780-2",
+          "BondType": "CONSOL",
+          "BondAmount": null,
+          "Process": "ORDER"
+        },
+        {
+          "Description": "MISD CRIME OF DOM VIOLENCE",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR483780-1",
+          "BondType": null,
+          "BondAmount": null,
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972814&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "32 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "STREET, MYKALIA OLANDRIS",
+      "booking_number": "1972842",
+      "race": "B",
+      "sex": "F",
+      "age_or_dob": "DOB 5/12/1995",
+      "charges": [
+        "ASSAULT WITH A DEADLY WEAPON",
+        "SIMPLE ASSAULT"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972842&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3Mjg0Miw1MzE1ODIsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:14:36-06:00",
+      "fetched_at": "2026-12-29T02:14:36-06:00",
+      "pid": "531582",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "ASSAULT WITH A DEADLY WEAPON",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "21CR223935",
+          "BondType": "UNS",
+          "BondAmount": "3500",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "SIMPLE ASSAULT",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "21CR223934",
+          "BondType": "UNS",
+          "BondAmount": "2500",
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972842&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "31 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "TAYLOR, JAKESE ARMAN",
+      "booking_number": "1972832",
+      "race": "B",
+      "sex": "M",
+      "age_or_dob": "DOB 10/28/2003",
+      "charges": [
+        "SECOND DEGREE TRESPASS   ",
+        "RESISTING PUBLIC OFFICER"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972832&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgzMiw1MTUwOTYsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:14:40-06:00",
+      "fetched_at": "2026-12-29T02:14:40-06:00",
+      "pid": "515096",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "SECOND DEGREE TRESPASS   ",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR483960-1",
+          "BondType": "SEC",
+          "BondAmount": "1000",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "RESISTING PUBLIC OFFICER",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR483960-2",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972832&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "23 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "VASQUEZ, MARIO PABLO",
+      "booking_number": "1972850",
+      "race": "W",
+      "sex": "M",
+      "age_or_dob": "DOB 6/29/1986",
+      "charges": [
+        "IV-D NON-SUPPORT OF CHILD"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972850&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [
+        {
+          "ArrestNumber": "1972850"
+        }
+      ],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3Mjg1MCwzNjgzMjIsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:14:44-06:00",
+      "fetched_at": "2026-12-29T02:14:44-06:00",
+      "pid": "368322",
+      "ethnicity": "H",
+      "charge_details": [
+        {
+          "Description": "IV-D NON-SUPPORT OF CHILD",
+          "ArrestType": null,
+          "CaseNumber": "NO FILE #",
+          "BondType": "COMP",
+          "BondAmount": "2000",
+          "Process": "ORDER FOR ARREST"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972850&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "40 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "WAGER, RICHARD ALLEN",
+      "booking_number": "1972829",
+      "race": "W",
+      "sex": "M",
+      "age_or_dob": "DOB 8/1/1961",
+      "charges": [
+        "SEE PAPERWORK FOR CHARGE",
+        "OPERATE VEH NO INS",
+        "DRIVE/ALLOW MV NO REGISTRATION",
+        "DWLR NOT IMPAIRED REV"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972829&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgyOSw1NDc2NSwsLEZhbHNlLDEyLzI4LzIwMjYsMTAwLDE%3D",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:14:48-06:00",
+      "fetched_at": "2026-12-29T02:14:48-06:00",
+      "pid": "54765",
+      "ethnicity": "CAU",
+      "charge_details": [
+        {
+          "Description": "SEE PAPERWORK FOR CHARGE",
+          "ArrestType": null,
+          "CaseNumber": "26CR046225-1",
+          "BondType": "SEC",
+          "BondAmount": "1000",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "OPERATE VEH NO INS",
+          "ArrestType": "MISDEMEANOR - CLASS 1",
+          "CaseNumber": "26CR046225-2",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "DRIVE/ALLOW MV NO REGISTRATION",
+          "ArrestType": "MISDEMEANOR - CLASS 2",
+          "CaseNumber": "26CR046225-3",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        },
+        {
+          "Description": "DWLR NOT IMPAIRED REV",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR046225-4",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER FOR ARREST"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972829&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "65 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "WALKER, ISAIAH",
+      "booking_number": "1972820",
+      "race": "W",
+      "sex": "M",
+      "age_or_dob": "DOB 9/18/2000",
+      "charges": [
+        "ASSAULT EMERG PRSNL IBI/WDW",
+        "ASSAULT PHY INJ EMERGENCY PRSN",
+        "INJURY TO PERSONAL PROPERTY"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972820&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgyMCw1MzE1NzgsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:14:52-06:00",
+      "fetched_at": "2026-12-29T02:14:52-06:00",
+      "pid": "531578",
+      "ethnicity": "CAU",
+      "charge_details": [
+        {
+          "Description": "ASSAULT EMERG PRSNL IBI/WDW",
+          "ArrestType": "FELONY",
+          "CaseNumber": "26CR483865-1",
+          "BondType": "NONE",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "ASSAULT PHY INJ EMERGENCY PRSN",
+          "ArrestType": "FELONY - CLASS I",
+          "CaseNumber": "26CR483865-2",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "INJURY TO PERSONAL PROPERTY",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR483865-3",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972820&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "26 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "WATKINS, CHAD EVERETT",
+      "booking_number": "1972836",
+      "race": "W",
+      "sex": "M",
+      "age_or_dob": "DOB 9/15/2005",
+      "charges": [
+        "FICT/ALT TITLE/REG CARD/TAG",
+        "RESISTING PUBLIC OFFICER",
+        "FELONY POSSESSION SCH II CS",
+        "MAINTN VEH/DWELL/PLACE CS (F)",
+        "PWIMSD SCH II CS",
+        "POSSESSION OF FIREARM BY FELON",
+        "TRAFFICKING, OPIUM OR HEROIN",
+        "POSSESS DRUG PARAPHERNALIA"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972836&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgzNiw1MzE1ODYsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:15:00-06:00",
+      "fetched_at": "2026-12-29T02:15:00-06:00",
+      "pid": "531586",
+      "ethnicity": "CAU",
+      "charge_details": [
+        {
+          "Description": "FICT/ALT TITLE/REG CARD/TAG",
+          "ArrestType": null,
+          "CaseNumber": "24CR301825-1",
+          "BondType": "SEC",
+          "BondAmount": "1000",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "RESISTING PUBLIC OFFICER",
+          "ArrestType": null,
+          "CaseNumber": "24CR301825-2",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "FELONY POSSESSION SCH II CS",
+          "ArrestType": null,
+          "CaseNumber": "26CR484097-1",
+          "BondType": "NONE",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "MAINTN VEH/DWELL/PLACE CS (F)",
+          "ArrestType": null,
+          "CaseNumber": "26CR484097-2",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "PWIMSD SCH II CS",
+          "ArrestType": null,
+          "CaseNumber": "26CR484097-3",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "POSSESSION OF FIREARM BY FELON",
+          "ArrestType": null,
+          "CaseNumber": "26CR484097-4",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "TRAFFICKING, OPIUM OR HEROIN",
+          "ArrestType": null,
+          "CaseNumber": "26CR484097-5",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        },
+        {
+          "Description": "POSSESS DRUG PARAPHERNALIA",
+          "ArrestType": null,
+          "CaseNumber": "26CR484097-6",
+          "BondType": "CONSOL",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972836&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "21 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "WATTS, KENNY",
+      "booking_number": "1972831",
+      "race": "B",
+      "sex": "M",
+      "age_or_dob": "DOB 4/11/1989",
+      "charges": [
+        "CAMPING VIOLATIONS"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972831&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgzMSwzMzY3MzcsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:15:04-06:00",
+      "fetched_at": "2026-12-29T02:15:04-06:00",
+      "pid": "336737",
+      "ethnicity": "B",
+      "charge_details": [
+        {
+          "Description": "CAMPING VIOLATIONS",
+          "ArrestType": "MISDEMEANOR - CLASS 3",
+          "CaseNumber": "26CR054634",
+          "BondType": "SEC",
+          "BondAmount": "1000",
+          "Process": "ORDER FOR ARREST"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972831&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "37 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "BOBO, TERRANCE JERMAINE",
+      "booking_number": "1972822",
+      "race": "B",
+      "sex": "M",
+      "age_or_dob": "DOB 2/17/1999",
+      "charges": [
+        "Federal"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972822&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [
+        {
+          "ArrestNumber": "1969388"
+        },
+        {
+          "ArrestNumber": "1972822"
+        }
+      ],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgyMiw0NTU2NDgsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:15:08-06:00",
+      "fetched_at": "2026-12-29T02:15:08-06:00",
+      "pid": "455648",
+      "ethnicity": "N  ",
+      "charge_details": [
+        {
+          "Description": "Federal",
+          "ArrestType": "Non-Arrest",
+          "CaseNumber": "",
+          "BondType": "",
+          "BondAmount": "",
+          "Process": "Non-Arrest"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972822&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "27 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "LINDBERG, GREG",
+      "booking_number": "1972821",
+      "race": "W",
+      "sex": "M",
+      "age_or_dob": "DOB 7/2/1970",
+      "charges": [
+        "Federal"
+      ],
+      "booking_datetime": "12/28/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972821&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [
+        {
+          "ArrestNumber": "1972821"
+        }
+      ],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3MjgyMSw1MzE1NzYsLCxGYWxzZSwxMi8yOC8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:15:12-06:00",
+      "fetched_at": "2026-12-29T02:15:12-06:00",
+      "pid": "531576",
+      "ethnicity": "N  ",
+      "charge_details": [
+        {
+          "Description": "Federal",
+          "ArrestType": "Non-Arrest",
+          "CaseNumber": "",
+          "BondType": "",
+          "BondAmount": "",
+          "Process": "Non-Arrest"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972821&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "56 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "RODRIGUEZ, CHRISTINA",
+      "booking_number": "1972785",
+      "race": "W",
+      "sex": "F",
+      "age_or_dob": "DOB 6/19/1988",
+      "charges": [
+        "SECOND DEGREE TRESPASS   "
+      ],
+      "booking_datetime": "12/27/2026",
+      "facility_housing": "",
+      "photo_url": "https://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972785&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "prior_bookings": [],
+      "record_url": "https://mecksheriffweb.mecklenburgcountync.gov/Arrest/Details?t=MTk3Mjc4NSw0MjMyMjMsLCxGYWxzZSwxMi8yNy8yMDI2LDEwMCwx",
+      "source_agency": "Mecklenburg County Sheriff's Office (NC) - Arrest Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-29T02:17:44-06:00",
+      "fetched_at": "2026-12-29T02:17:44-06:00",
+      "pid": "423223",
+      "ethnicity": "H",
+      "charge_details": [
+        {
+          "Description": "SECOND DEGREE TRESPASS   ",
+          "ArrestType": "MISDEMEANOR",
+          "CaseNumber": "26CR483470",
+          "BondType": "NONE",
+          "BondAmount": "0",
+          "Process": "ORDER"
+        }
+      ],
+      "photo_url_as_listed": "http://mugshots.mecklenburgcountync.gov/GetItemAPI/api/GetImage/Get?id=1972785&imageType=NAMES&fieldName=LOCALBOOKINGNUMBER&imagesize",
+      "age_status": "38 as of 2026-12-29 (from DOB)",
+      "first_seen": "2026-12-29"
     }
   ]
 }
