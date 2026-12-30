@@ -5,35 +5,35 @@
     "source_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford?InCustody=True",
     "method": "full public in-custody roster + official detail pages (plain HTTP)",
     "robots_note": "no robots.txt (404) at https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com; path allowed for *",
-    "roster_people_listed": 113,
+    "roster_people_listed": 116,
     "photo_url_sample_checks": {
-      "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0SHM1?type=Full": "ok image/jpeg 18788 bytes",
-      "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0QVD6?type=Full": "ok image/jpeg 39056 bytes",
-      "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0QVZ8?type=Full": "ok image/jpeg 35114 bytes"
+      "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0S7L5?type=Full": "ok image/jpeg 17347 bytes",
+      "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0S7KT?type=Full": "ok image/jpeg 23127 bytes",
+      "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0SHM1?type=Full": "ok image/jpeg 18788 bytes"
     },
     "stop_reason": "",
-    "run_date": "2026-12-29",
-    "record_count": 112,
+    "run_date": "2026-12-30",
+    "record_count": 115,
     "dropped_missing_photo_or_race": 1,
     "minor_filter": {
-      "input": 112,
-      "kept": 112,
+      "input": 115,
+      "kept": 115,
       "dropped_minor_as_of_run_date": 0,
       "dropped_marked_juvenile_or_expunged": 0,
-      "kept_no_age_or_dob": 112,
+      "kept_no_age_or_dob": 115,
       "kept_only_because_of_as_of_rule": 0
     },
     "dropped_placeholder_photo": 0,
-    "generated_at": "2026-12-29T02:16:04-06:00",
-    "records_in_this_run": 112,
-    "master_record_count": 147,
+    "generated_at": "2026-12-30T02:17:00-06:00",
+    "records_in_this_run": 115,
+    "master_record_count": 152,
     "master_shards": [
       "data/records/crawford_county_ks/crawford_county_ks_0001.json"
     ],
     "note": "Pointer copy: the records collected in the newest run (no photo copies). The full accumulated set is in master_shards.",
     "part": 1,
     "parts": 1,
-    "part_record_count": 112
+    "part_record_count": 115
   },
   "records": [
     {
@@ -206,7 +206,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "ALLEN, COURTNEY JUANITA NICOLE",
@@ -266,7 +266,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "ASHBACHER, ZANE ALEXANDER",
@@ -313,7 +313,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "BEARD, AARON MICHEAL",
@@ -428,7 +428,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "BERGER, ERIC CORNELL",
@@ -497,7 +497,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "BLICK-DAVIS, TALIA BREE",
@@ -561,44 +561,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
-    },
-    {
-      "full_name": "BOSTWICK, SHAWN RENEE",
-      "booking_number": "2026-00001906",
-      "race": "White",
-      "sex": "Female",
-      "age_or_dob": "",
-      "charges": [
-        "Failure to appear"
-      ],
-      "booking_datetime": "12/28/2026 5:31 PM",
-      "facility_housing": "",
-      "photo_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0SHUO?type=Full",
-      "prior_bookings": [
-        {
-          "booking_number": "2026-00000511",
-          "booking_datetime": "4/5/2026 5:10 AM",
-          "release_date": "4/5/2026 7:46 AM",
-          "charges": [
-            "Possession of opiate, opium, narcotic or certain stimulant",
-            "Use/possess w/intent to use drug paraphernalia into human body"
-          ]
-        }
-      ],
-      "record_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Detail/-53366",
-      "source_agency": "Crawford County Sheriff's Office / Pittsburg (KS) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-29T02:11:31-06:00",
-      "fetched_at": "2026-12-29T02:11:31-06:00",
-      "subject_number": "16651",
-      "photo_date": "12/28/2026 5:41 PM",
-      "arresting_or_origin_agency": "",
-      "total_bond": "$1,500.00",
-      "prisoner_type": "Newly Charged",
-      "classification": "",
-      "age_status": "no age or DOB shown on page",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "BROOKS, CHRISTOPHER LEE",
@@ -634,7 +597,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "BROWN, JUSTIN DAVID",
@@ -756,7 +719,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "BURGESS, WESLEY SHAKIL",
@@ -813,7 +776,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "BURNS, RICKEY NMI Senior",
@@ -842,7 +805,130 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
+    },
+    {
+      "full_name": "BURTON, IRELLA LEE",
+      "booking_number": "2026-00001913",
+      "race": "Black",
+      "sex": "Female",
+      "age_or_dob": "",
+      "charges": [
+        "Probation Violation",
+        "Probation Violation"
+      ],
+      "booking_datetime": "12/29/2026 2:30 PM",
+      "facility_housing": "",
+      "photo_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0SI3R?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00000791",
+          "booking_datetime": "5/21/2026 3:17 PM",
+          "release_date": "10/21/2026 3:19 PM",
+          "charges": [
+            "Contempt of Court; Indirect",
+            "Contempt of Court; Indirect"
+          ]
+        },
+        {
+          "booking_number": "2025-00001857",
+          "booking_datetime": "12/23/2025 6:28 PM",
+          "release_date": "3/1/2026 4:06 PM",
+          "charges": [
+            "Contempt of Court; Indirect",
+            "Contempt of Court; Indirect"
+          ]
+        },
+        {
+          "booking_number": "2025-00001487",
+          "booking_datetime": "10/16/2025 11:36 PM",
+          "release_date": "12/4/2025 3:17 PM",
+          "charges": [
+            "Aggravated escape from custody; while being held for a felony",
+            "Failure to appear"
+          ]
+        },
+        {
+          "booking_number": "2025-00000902",
+          "booking_datetime": "6/24/2025 11:46 AM",
+          "release_date": "9/4/2025 1:55 PM",
+          "charges": [
+            "Contempt of Court; Indirect"
+          ]
+        },
+        {
+          "booking_number": "2025-00000822",
+          "booking_datetime": "6/12/2025 1:26 PM",
+          "release_date": "6/17/2025 3:24 PM",
+          "charges": [
+            "DISC - Possession of stolen property; Value $1,000 to $25,000",
+            "Criminal possession weapon by felon; firearm not used in crime",
+            "Possession of Marijuana",
+            "Possession of stolen property; Firearm with value less than $25,000",
+            "Use/possess w/intent to use drug paraphernalia into human body",
+            "Possession of opiate, opium, narcotic or certain stimulant"
+          ]
+        },
+        {
+          "booking_number": "2025-00000563",
+          "booking_datetime": "5/1/2025 11:56 PM",
+          "release_date": "5/2/2025 8:02 AM",
+          "charges": [
+            "Possession of para w/intent to manufacture controlled substance",
+            "Possession of opiate, opium, narcotic or certain stimulant",
+            "Failure to appear"
+          ]
+        },
+        {
+          "booking_number": "2025-00000280",
+          "booking_datetime": "3/12/2025 4:55 AM",
+          "release_date": "3/14/2025 5:01 AM",
+          "charges": [
+            "Use/possess w/intent to use drug paraphernalia into human body",
+            "Distribute certain stimulant; 3.5 - < 100 grams",
+            "Criminal trespass; Remain in defiance of order by owner"
+          ]
+        },
+        {
+          "booking_number": "2025-00000229",
+          "booking_datetime": "3/3/2025 1:15 PM",
+          "release_date": "3/3/2025 1:56 PM",
+          "charges": [
+            "Failure to appear"
+          ]
+        },
+        {
+          "booking_number": "2021-00001634",
+          "booking_datetime": "11/3/2021 4:16 PM",
+          "release_date": "11/5/2021 5:02 PM",
+          "charges": [
+            "Possession of opiate, opium, narcotic or certain stimulant",
+            "Use/possess w/intent to use drug paraphernalia into human body",
+            "Distribute opiate, opium, narcotic, certain stimulant; 3.5 - <100 grams"
+          ]
+        },
+        {
+          "booking_number": "2019-00002685",
+          "booking_datetime": "12/28/2019 12:00 AM",
+          "release_date": "1/2/2020 11:40 AM",
+          "charges": [
+            "Parole Violation, Corrections"
+          ]
+        }
+      ],
+      "record_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Detail/-15764",
+      "source_agency": "Crawford County Sheriff's Office / Pittsburg (KS) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:12:30-06:00",
+      "fetched_at": "2026-12-30T02:12:30-06:00",
+      "subject_number": "2968",
+      "photo_date": "12/29/2026 3:06 PM",
+      "arresting_or_origin_agency": "",
+      "total_bond": "$0.00",
+      "prisoner_type": "Newly Charged",
+      "classification": "",
+      "age_status": "no age or DOB shown on page",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "CARRIER, BENJAMIN CHARLES",
@@ -871,7 +957,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "CARROLL, SCOTT DALE",
@@ -918,7 +1004,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "CASSETT, LUCUS RAY",
@@ -1004,7 +1090,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "CLINTON, DEREK ARTHUR",
@@ -1090,7 +1176,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "COBARRUBIO, ALEXIS DOMANIQUE",
@@ -1179,7 +1265,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "COLEMAN, KENLI JEANE",
@@ -1234,7 +1320,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "COLLINS, JUSTIN JADE",
@@ -1295,7 +1381,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "CONNESS, RICHARD DUANE Junior",
@@ -1447,7 +1533,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "CORBITT, TONY VICKERS",
@@ -1588,7 +1674,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "CORREA, CHRISTINA JOY",
@@ -1615,7 +1701,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "CORRELL, JOHN DAVID",
@@ -1660,7 +1746,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "CUBIE, WILLIE LEE Junior",
@@ -1712,7 +1798,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "DAVIS, NIKKI KAKEIA",
@@ -1797,7 +1883,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "DENTON, JACOB LEE",
@@ -1851,7 +1937,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "DERRY, NATHAN EMANUEL",
@@ -1881,7 +1967,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "DEVORE, JEFFREY DWAYNE",
@@ -2030,7 +2116,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "DEWEES, RICHARD LEE",
@@ -2078,7 +2164,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "DOHLE, BARBARA JO",
@@ -2166,123 +2252,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
-    },
-    {
-      "full_name": "DOUGLAS, LISA MARIE",
-      "booking_number": "2026-00001746",
-      "race": "White",
-      "sex": "Female",
-      "age_or_dob": "",
-      "charges": [
-        "Contempt of Court; Indirect"
-      ],
-      "booking_datetime": "11/17/2026 2:17 PM",
-      "facility_housing": "",
-      "photo_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0S851?type=Full",
-      "prior_bookings": [
-        {
-          "booking_number": "2026-00001590",
-          "booking_datetime": "10/13/2026 10:29 AM",
-          "release_date": "10/19/2026 10:24 PM",
-          "charges": [
-            "Failure to appear"
-          ]
-        },
-        {
-          "booking_number": "2025-00001545",
-          "booking_datetime": "10/27/2025 11:52 AM",
-          "release_date": "10/27/2025 3:18 PM",
-          "charges": [
-            "Probation Violation"
-          ]
-        },
-        {
-          "booking_number": "2024-00001743",
-          "booking_datetime": "11/26/2024 2:57 PM",
-          "release_date": "1/14/2025 7:56 AM",
-          "charges": [
-            "Failure to appear",
-            "Failure to appear",
-            "Failure to appear"
-          ]
-        },
-        {
-          "booking_number": "2023-00001572",
-          "booking_datetime": "12/22/2023 3:53 AM",
-          "release_date": "2/27/2024 11:49 AM",
-          "charges": [
-            "Failure to appear",
-            "Failure to appear",
-            "Failure to appear"
-          ]
-        },
-        {
-          "booking_number": "2023-00000714",
-          "booking_datetime": "5/18/2023 12:06 AM",
-          "release_date": "5/19/2023 9:09 AM",
-          "charges": [
-            "Interference with LEO; Obstruct misd warrant service or execution",
-            "Domestic battery; Knowing or reckless bodily harm to family/person in dating relationship"
-          ]
-        },
-        {
-          "booking_number": "2023-00000005",
-          "booking_datetime": "1/1/2023 4:06 AM",
-          "release_date": "1/1/2023 4:49 AM",
-          "charges": [
-            "Failure to appear",
-            "Failure to appear",
-            "Failure to appear"
-          ]
-        },
-        {
-          "booking_number": "2022-00000511",
-          "booking_datetime": "4/12/2022 7:14 PM",
-          "release_date": "4/12/2022 10:28 PM",
-          "charges": [
-            "Failure to appear"
-          ]
-        },
-        {
-          "booking_number": "2021-00001961",
-          "booking_datetime": "12/29/2021 7:57 PM",
-          "release_date": "1/5/2022 12:12 PM",
-          "charges": [
-            "Parole Violation, Corrections",
-            "DISC - Aggravated battery; Recklessly cause great bodly harm/disfigurement"
-          ]
-        },
-        {
-          "booking_number": "2021-00000837",
-          "booking_datetime": "6/23/2021 11:27 PM",
-          "release_date": "6/25/2021 11:37 PM",
-          "charges": [
-            "Domestic battery; rude physical contact w/family member or dating relationship 2nd/5yrs"
-          ]
-        },
-        {
-          "booking_number": "2021-00000154",
-          "booking_datetime": "2/13/2021 10:53 PM",
-          "release_date": "2/15/2021 10:51 PM",
-          "charges": [
-            "Domestic battery; Knowing or reckless bodily harm to family/person in dating relationship"
-          ]
-        }
-      ],
-      "record_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Detail/-3760",
-      "source_agency": "Crawford County Sheriff's Office / Pittsburg (KS) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-19T02:14:40-06:00",
-      "fetched_at": "2026-12-19T02:14:40-06:00",
-      "subject_number": "366",
-      "photo_date": "11/17/2026 2:33 PM",
-      "arresting_or_origin_agency": "",
-      "total_bond": "$0.00",
-      "prisoner_type": "Newly Charged",
-      "classification": "",
-      "age_status": "no age or DOB shown on page",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "DUNN, SHANE CRUZ",
@@ -2464,7 +2434,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "DURDEN, DEMITRA ANN",
@@ -2520,7 +2490,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "FAIRBANKS, STEVEN CHASE",
@@ -2567,7 +2537,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "FOLLOWILL, CHET WAYNE",
@@ -2619,7 +2589,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "FORKNER, CHRISTOPHER DALE",
@@ -2685,7 +2655,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "FOUNTAIN, JAMES DEWAYNE Junior",
@@ -2821,7 +2791,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "FRYE, JESSE DEAN",
@@ -2896,7 +2866,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "FUQUA, WILLIAM ALLEN LEE",
@@ -3028,7 +2998,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "GALLOWAY, JOHN FREDRICK-LOUIS",
@@ -3112,7 +3082,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "GARCIA-SALAS, EDGAR MANUEL",
@@ -3296,7 +3266,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "GARRISON, JAMES FRANCIS",
@@ -3341,7 +3311,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "GIDEON, TAMMIE IRENE",
@@ -3377,7 +3347,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "GONZALEZ, SOPHEA HELEN",
@@ -3406,7 +3376,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "GREEN, JOSHUA MAX",
@@ -3452,7 +3422,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "GREGG, ATRAILE LEE",
@@ -3513,7 +3483,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "GREGG, DOUGLAS EDWARD",
@@ -3550,7 +3520,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "HAMEL, ROY WESLEY",
@@ -3585,17 +3555,17 @@
       ],
       "record_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Detail/-79854",
       "source_agency": "Crawford County Sheriff's Office / Pittsburg (KS) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-29T02:13:11-06:00",
-      "fetched_at": "2026-12-29T02:13:11-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:13:58-06:00",
+      "fetched_at": "2026-12-30T02:13:58-06:00",
       "subject_number": "26987",
       "photo_date": "12/28/2026 6:17 PM",
       "arresting_or_origin_agency": "",
-      "total_bond": "$2,500.00",
+      "total_bond": "$0.00",
       "prisoner_type": "Newly Charged",
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "HARRIS, CHARLES DANIEL",
@@ -3664,7 +3634,54 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
+    },
+    {
+      "full_name": "HARRIS, JACOB DANIEL",
+      "booking_number": "2026-00001914",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "",
+      "charges": [
+        "HOLD FOR OTHER"
+      ],
+      "booking_datetime": "12/29/2026 3:20 PM",
+      "facility_housing": "",
+      "photo_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0SI4A?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00001857",
+          "booking_datetime": "12/18/2026 4:15 PM",
+          "release_date": "12/23/2026 4:05 PM",
+          "charges": [
+            "SERVING TIME"
+          ]
+        },
+        {
+          "booking_number": "2025-00001398",
+          "booking_datetime": "9/26/2025 9:54 PM",
+          "release_date": "9/28/2025 10:10 PM",
+          "charges": [
+            "Ignition interlock device; Operate a car without a required device",
+            "Interference with LEO; unknown circumstance; misdemeanor",
+            "Operate a motor vehicle without a valid license",
+            "DUI of Alcohol or Drugs; Unknown Severity"
+          ]
+        }
+      ],
+      "record_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Detail/-22503",
+      "source_agency": "Crawford County Sheriff's Office / Pittsburg (KS) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:14:03-06:00",
+      "fetched_at": "2026-12-30T02:14:03-06:00",
+      "subject_number": "5123",
+      "photo_date": "12/29/2026 3:43 PM",
+      "arresting_or_origin_agency": "",
+      "total_bond": "$2,500.00",
+      "prisoner_type": "Newly Charged",
+      "classification": "",
+      "age_status": "no age or DOB shown on page",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "HELTON, JOSHUA DANIEL",
@@ -3700,7 +3717,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "HERNANDEZ-AGUILAR, WHITNEY DYAN",
@@ -3740,7 +3757,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "HOLLINGSWORTH, LUCAS EUGENE BLAINE",
@@ -3810,7 +3827,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "HUNTER, WILLIAM RAY",
@@ -3893,7 +3910,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "JOHNSON, MICHELLE DAWN",
@@ -3975,7 +3992,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "JOHNSON, PATTI ELIZABETH",
@@ -4075,7 +4092,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "JONES, JAMES PAUL",
@@ -4110,7 +4127,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "LALIMO, WALTER",
@@ -4176,7 +4193,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "LAMBERT, ROBERT ANTHONY",
@@ -4373,7 +4390,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "LASES, ZACHARY SPENCER",
@@ -4403,7 +4420,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "LAWYER, EGAN LEO",
@@ -4444,7 +4461,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "LEE, CHRISTOPHER EDWARD",
@@ -4500,7 +4517,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "LEE, DEDARIUS DECODIYA",
@@ -4539,7 +4556,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "LEGITT, AUSTEEN ELAINE",
@@ -4614,7 +4631,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "LEIGH, CHRISTOPHER TYLER",
@@ -4868,7 +4885,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "LEON, BRETT LOUIS",
@@ -5007,7 +5024,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "LEVY, MONTAE TIRAEL",
@@ -5038,7 +5055,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "LEWIS, JERAMIE DANIEL",
@@ -5221,7 +5238,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "LOPEZ LOPEZ, JUAN DE JESUS",
@@ -5253,7 +5270,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "LOPEZ-CRISTOBAL, FREDY NMI",
@@ -5286,7 +5303,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "LOVELAND, KAYCE MARIE",
@@ -5380,7 +5397,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "MASHEK, DANIEL JAMES",
@@ -5489,7 +5506,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "MASLEN, HUNTER ALLEN",
@@ -5517,7 +5534,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "MESSER, LATRISTA DAWN",
@@ -5648,7 +5665,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "MIZE, LISA RENEE",
@@ -5692,7 +5709,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "MULLOY, DESTRY WAYNE",
@@ -5731,7 +5748,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "NETHERTON, ARIEL JILL",
@@ -5786,7 +5803,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "NIMS, KENNEDI STAFFORD",
@@ -5948,7 +5965,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "PELICAN, JOHN LEE",
@@ -5997,7 +6014,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "PEPPER, TERRELL LEE",
@@ -6133,7 +6150,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "PHILLIPS, KENNETH RAY Junior",
@@ -6173,7 +6190,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "PORTER, KIMBERLY ANN",
@@ -6320,7 +6337,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "POWELL, CARL THOMAS Second",
@@ -6426,7 +6443,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "REED, KEATON XAVIER",
@@ -6461,7 +6478,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "ROBERTSON, JOHN DOUGLAS Junior",
@@ -6629,7 +6646,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "ROBERTSON, WESLEY ALLEN",
@@ -6823,7 +6840,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "ROWDEN/TOMLINSON, SAMANTHA JO",
@@ -6873,17 +6890,17 @@
       ],
       "record_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Detail/-87069",
       "source_agency": "Crawford County Sheriff's Office / Pittsburg (KS) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-27T02:18:28-06:00",
-      "fetched_at": "2026-12-27T02:18:28-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:15:38-06:00",
+      "fetched_at": "2026-12-30T02:15:38-06:00",
       "subject_number": "29413",
       "photo_date": "12/26/2026 11:41 PM",
       "arresting_or_origin_agency": "",
-      "total_bond": "$0.00",
+      "total_bond": "$2,000.00",
       "prisoner_type": "Newly Charged",
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "RUCKMAN, ALLEN JOSEPH",
@@ -6955,7 +6972,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "SHOEMAKER, WILLIS MAC",
@@ -7060,7 +7077,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "SHORT, IAN JOSEPH",
@@ -7188,7 +7205,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "SIGLIN, TIMOTHY FRANCIS",
@@ -7253,7 +7270,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "SIMPSON, MICHAEL CORTEZ",
@@ -7271,17 +7288,17 @@
       "prior_bookings": [],
       "record_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Detail/-102064",
       "source_agency": "Crawford County Sheriff's Office / Pittsburg (KS) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-09T12:22:17-06:00",
-      "fetched_at": "2026-12-09T12:22:17-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:15:50-06:00",
+      "fetched_at": "2026-12-30T02:15:50-06:00",
       "subject_number": "33770",
       "photo_date": "10/12/2024 3:21 PM",
       "arresting_or_origin_agency": "",
-      "total_bond": "$2,000,000.00",
+      "total_bond": "$0.00",
       "prisoner_type": "Newly Charged",
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "SMARDO, SHAWNA ROCHELLE",
@@ -7367,7 +7384,166 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
+    },
+    {
+      "full_name": "SMITH, AARON DEWAYNE",
+      "booking_number": "2026-00001912",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "",
+      "charges": [
+        "Unlawful acts: vehicle registration violation",
+        "No Proof Of Insurance",
+        "Use/possess w/intent to use drug paraphernalia into human body",
+        "Possession of Marijuana"
+      ],
+      "booking_datetime": "12/29/2026 12:55 PM",
+      "facility_housing": "",
+      "photo_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0SI2H?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00000126",
+          "booking_datetime": "1/28/2026 1:45 AM",
+          "release_date": "1/28/2026 10:52 AM",
+          "charges": [
+            "Transport Open Container of Liquor",
+            "Possession of Marijuana",
+            "Use/possess w/intent to use drug paraphernalia into human body",
+            "DUI of Alcohol or Drugs; Unknown Severity",
+            "Battery; Physical contact in rude, insulting, angry manner"
+          ]
+        },
+        {
+          "booking_number": "2025-00001264",
+          "booking_datetime": "8/31/2025 11:20 PM",
+          "release_date": "9/1/2025 10:21 AM",
+          "charges": [
+            "No Proof Of Insurance"
+          ]
+        },
+        {
+          "booking_number": "2024-00001287",
+          "booking_datetime": "8/24/2024 7:21 AM",
+          "release_date": "8/24/2024 7:54 AM",
+          "charges": [
+            "Domestic battery; Knowing or reckless bodily harm to family/person in dating relationship"
+          ]
+        },
+        {
+          "booking_number": "2024-00001155",
+          "booking_datetime": "7/27/2024 11:41 PM",
+          "release_date": "7/28/2024 1:19 AM",
+          "charges": [
+            "Domestic battery; Knowing or reckless bodily harm to family/person in dating relationship"
+          ]
+        },
+        {
+          "booking_number": "2022-00000789",
+          "booking_datetime": "5/27/2022 1:00 PM",
+          "release_date": "5/29/2022 12:56 PM",
+          "charges": [
+            "SERVING TIME"
+          ]
+        },
+        {
+          "booking_number": "2022-00000589",
+          "booking_datetime": "4/25/2022 10:52 PM",
+          "release_date": "4/26/2022 12:41 AM",
+          "charges": [
+            "Domestic battery; Knowing or reckless bodily harm to family/person in dating relationship"
+          ]
+        }
+      ],
+      "record_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Detail/-82917",
+      "source_agency": "Crawford County Sheriff's Office / Pittsburg (KS) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:15:55-06:00",
+      "fetched_at": "2026-12-30T02:15:55-06:00",
+      "subject_number": "28111",
+      "photo_date": "12/29/2026 1:14 PM",
+      "arresting_or_origin_agency": "",
+      "total_bond": "$500.00",
+      "prisoner_type": "Newly Charged",
+      "classification": "",
+      "age_status": "no age or DOB shown on page",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30"
+    },
+    {
+      "full_name": "SPENCER, KRIS DEWAYNE",
+      "booking_number": "2026-00001910",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "",
+      "charges": [
+        "HOLD FOR OTHER"
+      ],
+      "booking_datetime": "12/29/2026 9:10 AM",
+      "facility_housing": "",
+      "photo_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0SI0Z?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00001570",
+          "booking_datetime": "10/7/2026 6:44 PM",
+          "release_date": "10/8/2026 12:22 PM",
+          "charges": [
+            "HOLD FOR OTHER"
+          ]
+        },
+        {
+          "booking_number": "2026-00000160",
+          "booking_datetime": "2/2/2026 8:47 PM",
+          "release_date": "2/3/2026 11:32 AM",
+          "charges": [
+            "HOLD FOR OTHER"
+          ]
+        },
+        {
+          "booking_number": "2025-00001536",
+          "booking_datetime": "10/24/2025 9:51 PM",
+          "release_date": "10/28/2025 7:15 AM",
+          "charges": [
+            "HOLD FOR OTHER"
+          ]
+        },
+        {
+          "booking_number": "2023-00000268",
+          "booking_datetime": "2/16/2023 11:01 PM",
+          "release_date": "2/22/2023 2:49 PM",
+          "charges": [
+            "Failure to appear"
+          ]
+        },
+        {
+          "booking_number": "2022-00002042",
+          "booking_datetime": "12/24/2022 8:25 PM",
+          "release_date": "12/24/2022 8:44 PM",
+          "charges": [
+            "DISC - Battery; Knowing/recklessly causing bodily harm"
+          ]
+        },
+        {
+          "booking_number": "2022-00000862",
+          "booking_datetime": "6/10/2022 12:48 PM",
+          "release_date": "6/11/2022 10:52 PM",
+          "charges": [
+            "Criminal threat; Unknown circumstance"
+          ]
+        }
+      ],
+      "record_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Detail/-3570",
+      "source_agency": "Crawford County Sheriff's Office / Pittsburg (KS) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:15:58-06:00",
+      "fetched_at": "2026-12-30T02:15:58-06:00",
+      "subject_number": "340",
+      "photo_date": "12/29/2026 9:47 AM",
+      "arresting_or_origin_agency": "",
+      "total_bond": "$878.50",
+      "prisoner_type": "Newly Charged",
+      "classification": "",
+      "age_status": "no age or DOB shown on page",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "SPURLING, JESSIE RAY",
@@ -7399,7 +7575,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "STAMM, DMITRI ALEXANDER",
@@ -7467,7 +7643,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "STEFFEY, CHRISTOPHER LEE",
@@ -7635,7 +7811,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "STOCKWELL, MARK ANTHONY Junior",
@@ -7741,7 +7917,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "SULLIVAN, JANI MELISSA",
@@ -7785,7 +7961,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "SWAN, DEREK LEE",
@@ -7837,7 +8013,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "TAYLOR, CRYSTYL JEAN",
@@ -7864,7 +8040,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "TAYLOR, MICHAEL DUSTY JOE",
@@ -7978,7 +8154,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "THOMAS, MAKISHA ELAINE",
@@ -8005,7 +8181,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "THOMAS, MITCHELL LAVELL",
@@ -8032,7 +8208,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "TOMASI, GARY DEAN Junior",
@@ -8174,7 +8350,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "TUTWILER, TYREEK JARKEE",
@@ -8212,7 +8388,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "ULMER, SIDNEY WILLIAM Junior",
@@ -8324,7 +8500,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "VANDORN, CHANCE DOUGLAS",
@@ -8437,7 +8613,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "VILLATORO VILLATORO, WESLIN YOVELIS",
@@ -8483,7 +8659,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "WEAVER, TIMOTHY WEBSTER",
@@ -8510,7 +8686,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "WILLARD, SAHAUN TIMOGEN",
@@ -8643,7 +8819,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "WRIGHT, JERRY MICHAEL",
@@ -8684,7 +8860,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "YATES, STEVEN JAMES",
@@ -8759,7 +8935,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "YOUNG, KERRY DEAN",
@@ -8787,7 +8963,7 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "full_name": "YUILLE-OAKMAN, AUSTIN EUGENE",
@@ -8833,7 +9009,74 @@
       "classification": "",
       "age_status": "no age or DOB shown on page",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
+    },
+    {
+      "full_name": "ZORNES, BRANDON LEE",
+      "booking_number": "2026-00001911",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "",
+      "charges": [
+        "SERVING TIME"
+      ],
+      "booking_datetime": "12/29/2026 10:57 AM",
+      "facility_housing": "",
+      "photo_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Photo/1CU0SI1S?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00001606",
+          "booking_datetime": "10/16/2026 8:34 AM",
+          "release_date": "10/18/2026 9:20 AM",
+          "charges": [
+            "SERVING TIME"
+          ]
+        },
+        {
+          "booking_number": "2026-00000389",
+          "booking_datetime": "3/13/2026 10:02 AM",
+          "release_date": "3/16/2026 10:34 AM",
+          "charges": [
+            "SERVING TIME"
+          ]
+        },
+        {
+          "booking_number": "2026-00000027",
+          "booking_datetime": "1/8/2026 1:28 AM",
+          "release_date": "1/8/2026 5:35 PM",
+          "charges": [
+            "Probation Violation"
+          ]
+        },
+        {
+          "booking_number": "2025-00000942",
+          "booking_datetime": "7/1/2025 10:08 AM",
+          "release_date": "9/24/2025 3:34 PM",
+          "charges": [
+            "Reckless Driving",
+            "Aggravated endangering a child; Reckless situation to child <18; Bodily harm",
+            "Aggravated endangering a child; Reckless situation to child <18; Bodily harm",
+            "Criminal damage to property; Without consent; < $1,000",
+            "Criminal damage to property; Without consent; < $1,000",
+            "Criminal damage to property; Without consent; < $1,000",
+            "Flee or attempt to elude; five or more moving violations",
+            "DISC - Possession of stolen property; Value $1,000 to $25,000"
+          ]
+        }
+      ],
+      "record_url": "https://pittsburgcrawfordks-wii.publicsafety.tylerapp.com/Crawford/Inmate/Detail/-107403",
+      "source_agency": "Crawford County Sheriff's Office / Pittsburg (KS) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:16:53-06:00",
+      "fetched_at": "2026-12-30T02:16:53-06:00",
+      "subject_number": "35237",
+      "photo_date": "12/29/2026 11:10 AM",
+      "arresting_or_origin_agency": "",
+      "total_bond": "$0.00",
+      "prisoner_type": "Newly Charged",
+      "classification": "",
+      "age_status": "no age or DOB shown on page",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30"
     }
   ]
 }

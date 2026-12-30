@@ -2,8 +2,8 @@
   "meta": {
     "jurisdiction": "lorain_county_oh",
     "shard": 1,
-    "record_count": 570,
-    "updated_at": "2026-12-29T04:41:12-06:00"
+    "record_count": 590,
+    "updated_at": "2026-12-30T06:55:20-06:00"
   },
   "records": [
     {
@@ -13895,11 +13895,11 @@
       "sex": "Male",
       "age_or_dob": "DOB 12/12/2003; Age 23",
       "charges": [
-        "Open Container",
-        "Traffic Control Signal Terms and Lights",
-        "DRIVING UNDER OVI SUSPENSION (Misdemeanor 1)",
-        "OVI - CURRENT REFUSAL - PREVIOUS OVI WITHIN 20 YEARS",
-        "OVI - UNDER THE INFLUENCE"
+        "Open Container (Personal)",
+        "Traffic Control Signal Terms and Lights (Personal)",
+        "DRIVING UNDER OVI SUSPENSION (Misdemeanor 1; Personal)",
+        "OVI - CURRENT REFUSAL - PREVIOUS OVI WITHIN 20 YEARS (Personal)",
+        "OVI - UNDER THE INFLUENCE (Personal)"
       ],
       "booking_datetime": "12/3/2026 9:11 PM",
       "facility_housing": "Lorain County Jail",
@@ -13929,13 +13929,13 @@
       ],
       "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1588062",
       "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-19T02:19:37-06:00",
-      "fetched_at": "2026-12-19T02:19:37-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:17:56-06:00",
+      "fetched_at": "2026-12-30T02:17:56-06:00",
       "subject_number": "551992",
       "photo_date": "12/3/2026 9:07 PM",
       "arresting_or_origin_agency": "OSP ELYRIA",
-      "total_bond": "$460,000.00",
-      "age_status": "23 as of 2026-12-19 (from DOB)",
+      "total_bond": "$0.00",
+      "age_status": "23 as of 2026-12-30 (from DOB)",
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MEDIUM"
@@ -15121,9 +15121,9 @@
       "sex": "Male",
       "age_or_dob": "DOB 02/20/1986; Age 40",
       "charges": [
-        "Acts in contempt of court (Bench Warrant)",
-        "Acts in contempt of court (Bench Warrant)",
-        "OVI",
+        "Acts in contempt of court (Bench Warrant; Court ordered release)",
+        "Acts in contempt of court (Bench Warrant; Court ordered release)",
+        "OVI (Court ordered release)",
         "Attempt to Commit Murder",
         "Felonious Assault"
       ],
@@ -15176,13 +15176,13 @@
       ],
       "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1310740",
       "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-29T02:18:14-06:00",
-      "fetched_at": "2026-12-29T02:18:14-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:18:45-06:00",
+      "fetched_at": "2026-12-30T02:18:45-06:00",
       "subject_number": "529963",
       "photo_date": "12/9/2026 12:11 PM",
       "arresting_or_origin_agency": "Lorain Police Department",
-      "total_bond": "$251,000.00",
-      "age_status": "40 as of 2026-12-29 (from DOB)",
+      "total_bond": "$250,000.00",
+      "age_status": "40 as of 2026-12-30 (from DOB)",
       "first_seen": "2026-12-09",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM"
@@ -41096,7 +41096,7 @@
       "sex": "Female",
       "age_or_dob": "DOB 03/31/1971; Age 55",
       "charges": [
-        "Acts in contempt of court (Bench Warrant)",
+        "Acts in contempt of court (Bench Warrant; Court ordered release)",
         "Acts in contempt of court (Bench Warrant)",
         "Burglary"
       ],
@@ -41221,15 +41221,15 @@
       ],
       "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-651367",
       "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-29T02:11:56-06:00",
-      "fetched_at": "2026-12-29T02:11:56-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:12:47-06:00",
+      "fetched_at": "2026-12-30T02:12:47-06:00",
       "subject_number": "30884",
       "photo_date": "12/23/2026 8:23 PM",
       "arresting_or_origin_agency": "Lorain County Sheriff's Office",
-      "total_bond": "$101,000.00",
+      "total_bond": "$100,000.00",
       "prisoner_type": "Warrant",
       "classification": "MAXIMUM",
-      "age_status": "55 as of 2026-12-29 (from DOB)",
+      "age_status": "55 as of 2026-12-30 (from DOB)",
       "first_seen": "2026-12-24"
     },
     {
@@ -43168,13 +43168,13 @@
       "sex": "Male",
       "age_or_dob": "DOB 06/30/1967; Age 59",
       "charges": [
-        "Theft - Pick Pocket",
-        "Menacing by Stalking (Misdemeanor 1)",
-        "Criminal Damaging",
-        "Domestic Violence",
-        "Breaking and Entering",
-        "Telecommunications Harassment",
-        "Burglary"
+        "Theft - Pick Pocket (Personal)",
+        "Menacing by Stalking (Misdemeanor 1; Personal)",
+        "Criminal Damaging (Personal)",
+        "Domestic Violence (Personal)",
+        "Breaking and Entering (Personal)",
+        "Telecommunications Harassment (Personal)",
+        "Burglary (Personal)"
       ],
       "booking_datetime": "12/26/2026 4:24 PM",
       "facility_housing": "Lorain County Jail",
@@ -43199,15 +43199,15 @@
       ],
       "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-627186",
       "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-29T02:20:19-06:00",
-      "fetched_at": "2026-12-29T02:20:19-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:20:50-06:00",
+      "fetched_at": "2026-12-30T02:20:50-06:00",
       "subject_number": "486",
       "photo_date": "12/26/2026 4:54 PM",
       "arresting_or_origin_agency": "Elyria Police Department",
       "total_bond": "$0.00",
       "prisoner_type": "New Arrest",
       "classification": "MEDIUM",
-      "age_status": "59 as of 2026-12-29 (from DOB)",
+      "age_status": "59 as of 2026-12-30 (from DOB)",
       "first_seen": "2026-12-27"
     },
     {
@@ -44848,15 +44848,15 @@
       ],
       "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1602453",
       "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-29T02:15:49-06:00",
-      "fetched_at": "2026-12-29T02:15:49-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:16:22-06:00",
+      "fetched_at": "2026-12-30T02:16:22-06:00",
       "subject_number": "553150",
       "photo_date": "12/28/2026 4:40 PM",
       "arresting_or_origin_agency": "Elyria Police Department",
-      "total_bond": "$2,000.00",
+      "total_bond": "$5,000.00",
       "prisoner_type": "Warrant",
       "classification": "MINIMUM",
-      "age_status": "19 as of 2026-12-29 (from DOB)",
+      "age_status": "19 as of 2026-12-30 (from DOB)",
       "first_seen": "2026-12-29"
     },
     {
@@ -45035,7 +45035,13 @@
       "sex": "Male",
       "age_or_dob": "DOB 01/14/1999; Age 27",
       "charges": [
-        "Acts in contempt of court (Bench Warrant)"
+        "Disorderly Conduct",
+        "Obstructing Official Business",
+        "CHILD RESTRAINT SYSTEM USAGE",
+        "DUS-FRA CANCELLATION OR NON PAYMENT OF JUDGMENT SUSPENSION",
+        "Acts in contempt of court (Bench Warrant)",
+        "Acts in contempt of court (Bench Warrant)",
+        "Acts in contempt of court (Bench Warrant; Court ordered release)"
       ],
       "booking_datetime": "12/28/2026 6:41 PM",
       "facility_housing": "Lorain County Jail",
@@ -45057,15 +45063,15 @@
       ],
       "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1549434",
       "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-29T02:16:16-06:00",
-      "fetched_at": "2026-12-29T02:16:16-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:16:47-06:00",
+      "fetched_at": "2026-12-30T02:16:47-06:00",
       "subject_number": "549104",
       "photo_date": "12/28/2026 6:35 PM",
       "arresting_or_origin_agency": "OSP ELYRIA",
-      "total_bond": "$250.00",
+      "total_bond": "$10,000.00",
       "prisoner_type": "Warrant",
       "classification": "MINIMUM",
-      "age_status": "27 as of 2026-12-29 (from DOB)",
+      "age_status": "27 as of 2026-12-30 (from DOB)",
       "first_seen": "2026-12-29"
     },
     {
@@ -45344,6 +45350,7 @@
       "sex": "Male",
       "age_or_dob": "DOB 04/21/1981; Age 45",
       "charges": [
+        "PROBATION VIOLATION",
         "Domestic Violence"
       ],
       "booking_datetime": "12/28/2026 4:13 PM",
@@ -45445,15 +45452,15 @@
       ],
       "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-638911",
       "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-29T02:22:44-06:00",
-      "fetched_at": "2026-12-29T02:22:44-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:23:30-06:00",
+      "fetched_at": "2026-12-30T02:23:30-06:00",
       "subject_number": "16651",
       "photo_date": "12/28/2026 4:51 PM",
       "arresting_or_origin_agency": "Lorain Police Department",
-      "total_bond": "$0.00",
+      "total_bond": "$5,000.00",
       "prisoner_type": "New Arrest",
       "classification": "MEDIUM",
-      "age_status": "45 as of 2026-12-29 (from DOB)",
+      "age_status": "45 as of 2026-12-30 (from DOB)",
       "first_seen": "2026-12-29"
     },
     {
@@ -45507,6 +45514,7 @@
       "sex": "Male",
       "age_or_dob": "DOB 05/16/1988; Age 38",
       "charges": [
+        "Criminal Trespass",
         "Resisting Arrest",
         "Obstructing Official Business",
         "Theft-All Other"
@@ -45708,16 +45716,1226 @@
       ],
       "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-708209",
       "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
-      "source_last_updated": "not stated on page; fetched 2026-12-29T02:23:51-06:00",
-      "fetched_at": "2026-12-29T02:23:51-06:00",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:24:37-06:00",
+      "fetched_at": "2026-12-30T02:24:37-06:00",
       "subject_number": "94305",
       "photo_date": "12/28/2026 11:44 PM",
       "arresting_or_origin_agency": "Lorain Police Department",
-      "total_bond": "$1,500.00",
+      "total_bond": "$5,000.00",
       "prisoner_type": "New Arrest",
       "classification": "MAXIMUM",
-      "age_status": "38 as of 2026-12-29 (from DOB)",
+      "age_status": "38 as of 2026-12-30 (from DOB)",
       "first_seen": "2026-12-29"
+    },
+    {
+      "full_name": "BAKER, STEVEN R",
+      "booking_number": "2026-00213520",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 07/01/2004; Age 22",
+      "charges": [
+        "Acts in contempt of court (Bench Warrant)",
+        "Acts in contempt of court (Bench Warrant)"
+      ],
+      "booking_datetime": "12/29/2026 11:41 PM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SESZ?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00210479",
+          "booking_datetime": "7/30/2026 9:44 AM",
+          "release_date": "11/17/2026 4:51 AM",
+          "charges": [
+            "Kidnapping (Felony 1; Court ordered release)",
+            "Kidnapping (Felony 1; Court ordered release)",
+            "Kidnapping (Felony 1; Court ordered release)",
+            "Aggravated Burglary (Court ordered release)",
+            "Acts in contempt of court (Bench Warrant; Shipped/Returned to ODRC)",
+            "PROBATION VIOLATION (Court ordered release)",
+            "Discharge of Firearm on Prohibited Premises (Court ordered release)",
+            "Felonious Assault (Court ordered release)",
+            "Felonious Assault (Court ordered release)"
+          ]
+        },
+        {
+          "booking_number": "2025-00199000",
+          "booking_datetime": "2/5/2025 7:27 PM",
+          "release_date": "2/28/2025 3:54 PM",
+          "charges": [
+            "Unlawfull Possession Dangerous Ordnance (Bond Posted)",
+            "Having Weapons under Disability (Bond Posted)",
+            "Carrying Concealed Weapon (Bond Posted)",
+            "Improper Handling Firearms in Vehicle (Bond Posted)",
+            "Probation Violation (Court ordered release)"
+          ]
+        },
+        {
+          "booking_number": "2024-00197189",
+          "booking_datetime": "11/9/2024 12:22 AM",
+          "release_date": "1/26/2025 8:07 AM",
+          "charges": [
+            "Parole Violation (Time Served)"
+          ]
+        },
+        {
+          "booking_number": "2024-00196462",
+          "booking_datetime": "10/6/2024 4:56 PM",
+          "release_date": "10/6/2024 6:22 PM",
+          "charges": [
+            "Obstructing Official Business (Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2024-00196042",
+          "booking_datetime": "9/18/2024 9:19 PM",
+          "release_date": "9/18/2024 9:42 PM",
+          "charges": [
+            "Obstructing Official Business (Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2023-00189668",
+          "booking_datetime": "12/8/2023 8:22 PM",
+          "release_date": "12/11/2023 5:37 PM",
+          "charges": [
+            "Resisting Arrest (Bond Posted)",
+            "Obstructing Official Business (Bond Posted)",
+            "Drug Paraphernalia (Bond Posted)",
+            "Stopping After Accident - Public Roadway (Misdemeanor; Bond Posted)",
+            "Possession of Controlled Substance (Felony 5; Bond Posted)"
+          ]
+        }
+      ],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1449770",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:12:45-06:00",
+      "fetched_at": "2026-12-30T02:12:45-06:00",
+      "subject_number": "541132",
+      "photo_date": "12/30/2026 12:14 AM",
+      "arresting_or_origin_agency": "Lorain County Sheriff's Office",
+      "total_bond": "$0.00",
+      "prisoner_type": "Borrowed Inmate",
+      "classification": "CLASS CONTROL",
+      "age_status": "22 as of 2026-12-30 (from DOB)",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "full_name": "HARVEY, JERRY",
+      "booking_number": "2026-00213502",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 10/16/1977; Age 49",
+      "charges": [
+        "Forcible rape (Felony 1)",
+        "Domestic Violence"
+      ],
+      "booking_datetime": "12/29/2026 1:36 AM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SEM2?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1618792",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:16:40-06:00",
+      "fetched_at": "2026-12-30T02:16:40-06:00",
+      "subject_number": "554434",
+      "photo_date": "12/29/2026 6:42 PM",
+      "arresting_or_origin_agency": "Lorain Police Department",
+      "total_bond": "$250,000.00",
+      "prisoner_type": "New Arrest",
+      "classification": "MAXIMUM",
+      "age_status": "49 as of 2026-12-30 (from DOB)",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "full_name": "KOEPKE, DENNIS W",
+      "booking_number": "2026-00213508",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 02/18/1957; Age 69",
+      "charges": [
+        "Domestic Violence"
+      ],
+      "booking_datetime": "12/29/2026 9:11 AM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SEO0?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1618809",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:18:07-06:00",
+      "fetched_at": "2026-12-30T02:18:07-06:00",
+      "subject_number": "554439",
+      "photo_date": "12/29/2026 8:17 PM",
+      "arresting_or_origin_agency": "Lorain Police Department",
+      "total_bond": "$0.00",
+      "prisoner_type": "New Arrest",
+      "classification": "MINIMUM",
+      "age_status": "69 as of 2026-12-30 (from DOB)",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "full_name": "LENAHAN, CHRISTOPHER R",
+      "booking_number": "2026-00213510",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 11/21/1967; Age 59",
+      "charges": [
+        "OVI"
+      ],
+      "booking_datetime": "12/29/2026 10:47 AM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SE6D?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1618823",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:18:32-06:00",
+      "fetched_at": "2026-12-30T02:18:32-06:00",
+      "subject_number": "554440",
+      "photo_date": "12/29/2026 11:04 AM",
+      "arresting_or_origin_agency": "North Ridgeville Police Department",
+      "total_bond": "$0.00",
+      "prisoner_type": "Committed",
+      "classification": "MINIMUM",
+      "age_status": "59 as of 2026-12-30 (from DOB)",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "full_name": "MIRANDA, ANTONIO JOSEPH",
+      "booking_number": "2026-00213517",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 08/22/1989; Age 37",
+      "charges": [
+        "Acts in contempt of court (Bench Warrant)"
+      ],
+      "booking_datetime": "12/29/2026 8:42 PM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SEQE?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00213331",
+          "booking_datetime": "12/17/2026 11:54 PM",
+          "release_date": "12/18/2026 1:56 PM",
+          "charges": [
+            "Endangering Children (Misdemeanor 1; Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2023-00183656",
+          "booking_datetime": "3/23/2023 10:40 AM",
+          "release_date": "3/24/2023 4:26 PM",
+          "charges": [
+            "POSSESSION OF DRUGS MARIJUANA (Bond Posted)",
+            "Menacing (Misdemeanor 4; Bond Posted)",
+            "Domestic Violence (Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2020-00164783",
+          "booking_datetime": "6/22/2020 9:09 PM",
+          "release_date": "6/29/2020 7:58 PM",
+          "charges": [
+            "Domestic Violence (Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2020-00162575",
+          "booking_datetime": "2/6/2020 9:43 AM",
+          "release_date": "2/13/2020 6:17 PM",
+          "charges": [
+            "Domestic Violence (Bond Posted)"
+          ]
+        }
+      ],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-652483",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:19:35-06:00",
+      "fetched_at": "2026-12-30T02:19:35-06:00",
+      "subject_number": "32160",
+      "photo_date": "12/29/2026 10:00 PM",
+      "arresting_or_origin_agency": "Elyria Police Department",
+      "total_bond": "$0.00",
+      "prisoner_type": "Warrant",
+      "classification": "MINIMUM",
+      "age_status": "37 as of 2026-12-30 (from DOB)",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "full_name": "NEELY, DANIEL",
+      "booking_number": "2026-00213512",
+      "race": "Black/African American",
+      "sex": "Male",
+      "age_or_dob": "DOB 10/28/1988; Age 38",
+      "charges": [
+        "Domestic Violence",
+        "Strangulation (Felony 2)",
+        "POSSESSION OF A FENTANYL RELATED COMPOUND >1 GRAMS UNIT DOSES >5 GRAMS (Felony 1)",
+        "POSSESSION OF DRUGS COCAINE (Felony 1)",
+        "Trafficking in Drugs",
+        "TRAFFICKING IN DRUGS SELL OR OFFER TO SELL (Felony 1)",
+        "Possessing Criminal Tools",
+        "Receiving Stolen Property",
+        "Having Weapons While Under Disability",
+        "Unlawfull Possession Dangerous Ordnance",
+        "Possessing Criminal Tools",
+        "Possession of Controlled Substance (Felony 5)",
+        "Trafficking in Drugs",
+        "Receiving Stolen Property",
+        "Possession of Controlled Substance (Felony 5)",
+        "Trafficking in Drugs",
+        "Having Weapons under Disability",
+        "Acts in contempt of court (Bench Warrant)"
+      ],
+      "booking_datetime": "12/29/2026 4:48 PM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SEON?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2022-00174257",
+          "booking_datetime": "1/3/2022 11:40 PM",
+          "release_date": "1/12/2022 11:38 AM",
+          "charges": [
+            "Unlawfull Possession Dangerous Ordnance (Personal)"
+          ]
+        }
+      ],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-694912",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:20:00-06:00",
+      "fetched_at": "2026-12-30T02:20:00-06:00",
+      "subject_number": "80270",
+      "photo_date": "12/29/2026 8:54 PM",
+      "arresting_or_origin_agency": "Lorain County Sheriff's Office",
+      "total_bond": "$50,000.00",
+      "prisoner_type": "Secret Indictment",
+      "classification": "CLASS CONTROL",
+      "age_status": "38 as of 2026-12-30 (from DOB)",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "full_name": "OFFENBERG, CODY LEE",
+      "booking_number": "2026-00213522",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 09/04/1989; Age 37",
+      "charges": [
+        "Violation of Protection Order"
+      ],
+      "booking_datetime": "12/30/2026 12:40 AM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SETN?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-725394",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:20:15-06:00",
+      "fetched_at": "2026-12-30T02:20:15-06:00",
+      "subject_number": "112538",
+      "photo_date": "12/30/2026 1:35 AM",
+      "arresting_or_origin_agency": "Lorain County Sheriff's Office",
+      "total_bond": "$0.00",
+      "prisoner_type": "New Arrest",
+      "classification": "MINIMUM",
+      "age_status": "37 as of 2026-12-30 (from DOB)",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "full_name": "SANABRIA, ELYSSIA PAIGE",
+      "booking_number": "2026-00213514",
+      "race": "White",
+      "sex": "Female",
+      "age_or_dob": "DOB 07/26/2000; Age 26",
+      "charges": [
+        "Acts in contempt of court (Bench Warrant)"
+      ],
+      "booking_datetime": "12/29/2026 7:04 PM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SEN3?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2024-00196762",
+          "booking_datetime": "10/21/2024 7:56 PM",
+          "release_date": "11/1/2024 5:14 PM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2024-00191955",
+          "booking_datetime": "3/20/2024 5:07 PM",
+          "release_date": "3/20/2024 5:55 PM",
+          "charges": [
+            "Possession of Controlled Substance (Felony 5; Personal)",
+            "Illegal Conveyance Weapons, Drugs, Prohibited Items on Grounds (Personal)"
+          ]
+        },
+        {
+          "booking_number": "2022-00180341",
+          "booking_datetime": "10/22/2022 12:41 AM",
+          "release_date": "10/22/2022 1:53 AM",
+          "charges": [
+            "Theft - Pick Pocket (Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2021-00171114",
+          "booking_datetime": "7/9/2021 8:45 PM",
+          "release_date": "7/12/2021 9:07 PM",
+          "charges": [
+            "Parallel Parking Far From Curb - Not More than 12\" (Bond Posted)",
+            "Display of License Plates (Minor Misdemeanor; Bond Posted)",
+            "Signals Before Changing Course, Turning, or Stopping (Minor Misdemeanor; Bond Posted)",
+            "Driving in Marked Lanes or Continuous Lines of Traffic (Minor Misdemeanor; Bond Posted)",
+            "Theft-All Other (Bond Posted)",
+            "Breaking and Entering (Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2019-00160612",
+          "booking_datetime": "11/9/2019 9:49 PM",
+          "release_date": "11/9/2019 10:28 PM",
+          "charges": [
+            "Misconduct at an Emergency (Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2019-00159126",
+          "booking_datetime": "9/5/2019 1:18 AM",
+          "release_date": "9/5/2019 12:07 PM",
+          "charges": [
+            "Resisting Arrest (Bond Posted)",
+            "Obstructing Official Business (Bond Posted)",
+            "Assault Simple (Misdemeanor 1; Bond Posted)"
+          ]
+        }
+      ],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1138576",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:21:42-06:00",
+      "fetched_at": "2026-12-30T02:21:42-06:00",
+      "subject_number": "518916",
+      "photo_date": "12/29/2026 7:44 PM",
+      "arresting_or_origin_agency": "Lorain County Sheriff's Office",
+      "total_bond": "$0.00",
+      "prisoner_type": "Warrant",
+      "classification": "CLASS CONTROL",
+      "age_status": "26 as of 2026-12-30 (from DOB)",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "full_name": "SCOTT, STANLEY R",
+      "booking_number": "2026-00213521",
+      "race": "Black/African American",
+      "sex": "Male",
+      "age_or_dob": "DOB 05/24/1955; Age 71",
+      "charges": [
+        "Acts in contempt of court (Bench Warrant)"
+      ],
+      "booking_datetime": "12/29/2026 11:46 PM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SESW?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00212097",
+          "booking_datetime": "10/15/2026 7:27 PM",
+          "release_date": "11/2/2026 7:27 AM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Time Served)"
+          ]
+        },
+        {
+          "booking_number": "2026-00210960",
+          "booking_datetime": "8/20/2026 1:44 AM",
+          "release_date": "8/24/2026 9:11 PM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Personal)"
+          ]
+        },
+        {
+          "booking_number": "2025-00203901",
+          "booking_datetime": "9/18/2025 3:41 PM",
+          "release_date": "9/29/2025 8:31 AM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Time Served)"
+          ]
+        },
+        {
+          "booking_number": "2024-00195074",
+          "booking_datetime": "8/7/2024 9:10 AM",
+          "release_date": "8/8/2024 5:05 PM",
+          "charges": [
+            "Seatbelt - Driver (Dismissed)",
+            "Driving in Marked Lanes or Continuous Lines of Traffic (Minor Misdemeanor; Dismissed)",
+            "Muffler, Muffler Cut-Out  - Excessive Smoke, Gas, Noise (Dismissed)",
+            "Operating a motor vehicle without a valid license. (Court ordered release)",
+            "OVI - Blood .08 - .169% (Dismissed)",
+            "OVI (Court ordered release)"
+          ]
+        },
+        {
+          "booking_number": "2024-00192142",
+          "booking_datetime": "3/27/2024 9:41 PM",
+          "release_date": "3/28/2024 12:24 PM",
+          "charges": [
+            "OVI (Personal)"
+          ]
+        },
+        {
+          "booking_number": "2018-00146267",
+          "booking_datetime": "3/9/2018 6:31 PM",
+          "release_date": "4/4/2018 7:27 PM",
+          "charges": [
+            "Contempt of Court (Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2018-00144869",
+          "booking_datetime": "1/12/2018 2:33 AM",
+          "release_date": "1/17/2018 7:51 PM",
+          "charges": [
+            "Contempt of Court (Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2017-00140061",
+          "booking_datetime": "6/19/2017 5:22 PM",
+          "release_date": "6/27/2017 6:09 PM",
+          "charges": [
+            "No drivers license (Minor Misdemeanor; Court ordered release)",
+            "Contempt of Court (Court ordered release)",
+            "Felonious Assault (Court ordered release)"
+          ]
+        }
+      ],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-752311",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:22:02-06:00",
+      "fetched_at": "2026-12-30T02:22:02-06:00",
+      "subject_number": "140874",
+      "photo_date": "12/30/2026 12:01 AM",
+      "arresting_or_origin_agency": "OSP ELYRIA",
+      "total_bond": "$0.00",
+      "prisoner_type": "Warrant",
+      "classification": "MINIMUM",
+      "age_status": "71 as of 2026-12-30 (from DOB)",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "full_name": "SIDLEY, MATTHEW R",
+      "booking_number": "2026-00213518",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 05/23/1980; Age 46",
+      "charges": [
+        "Acts in contempt of court (Bench Warrant)"
+      ],
+      "booking_datetime": "12/29/2026 9:05 PM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SEQC?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00212222",
+          "booking_datetime": "10/22/2026 6:17 PM",
+          "release_date": "10/27/2026 12:05 AM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2026-00207531",
+          "booking_datetime": "3/19/2026 12:44 AM",
+          "release_date": "3/19/2026 1:18 AM",
+          "charges": [
+            "Nonsupport of Dependents (Personal)",
+            "Nonsupport of Dependents (Personal)",
+            "Nonsupport of Dependents (Personal)"
+          ]
+        },
+        {
+          "booking_number": "2023-00185517",
+          "booking_datetime": "6/8/2023 2:07 AM",
+          "release_date": "6/8/2023 7:22 PM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Court ordered release)"
+          ]
+        },
+        {
+          "booking_number": "2018-00148870",
+          "booking_datetime": "6/26/2018 12:11 AM",
+          "release_date": "6/26/2018 4:59 PM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Court ordered release)",
+            "Acts in contempt of court (Bench Warrant; Court ordered release)"
+          ]
+        }
+      ],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-627092",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:22:17-06:00",
+      "fetched_at": "2026-12-30T02:22:17-06:00",
+      "subject_number": "379",
+      "photo_date": "12/29/2026 9:53 PM",
+      "arresting_or_origin_agency": "Lorain County Sheriff's Office",
+      "total_bond": "$0.00",
+      "prisoner_type": "Warrant",
+      "classification": "MINIMUM",
+      "age_status": "46 as of 2026-12-30 (from DOB)",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "full_name": "SINGER, ANTONIO M",
+      "booking_number": "2026-00213519",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 11/08/2006; Age 20",
+      "charges": [
+        "Unlawfull Possession Dangerous Ordnance",
+        "Possessing a Defaced Firearm",
+        "Carrying Concealed Weapon"
+      ],
+      "booking_datetime": "12/29/2026 11:30 PM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SEU9?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1618940",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:22:20-06:00",
+      "fetched_at": "2026-12-30T02:22:20-06:00",
+      "subject_number": "554451",
+      "photo_date": "12/30/2026 2:38 AM",
+      "arresting_or_origin_agency": "Lorain Police Department",
+      "total_bond": "$0.00",
+      "prisoner_type": "New Arrest",
+      "classification": "MINIMUM",
+      "age_status": "20 as of 2026-12-30 (from DOB)",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "full_name": "SLINGWINE, STEPHANIE S",
+      "booking_number": "2026-00213516",
+      "race": "White",
+      "sex": "Female",
+      "age_or_dob": "DOB 10/24/1994; Age 32",
+      "charges": [
+        "Operating a motor vehicle without a valid license.",
+        "Identity Fraud (Felony)",
+        "Possession Drug Abuse Instruments",
+        "Possession of Controlled Substance (Felony 5)",
+        "Counterfeiting",
+        "Receiving Stolen Property",
+        "Tampering with Records"
+      ],
+      "booking_datetime": "12/29/2026 8:15 PM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SEQV?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1618916",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:22:22-06:00",
+      "fetched_at": "2026-12-30T02:22:22-06:00",
+      "subject_number": "554450",
+      "photo_date": "12/29/2026 10:15 PM",
+      "arresting_or_origin_agency": "Lorain County Sheriff's Office",
+      "total_bond": "$5,000.00",
+      "prisoner_type": "Secret Indictment",
+      "classification": "MAXIMUM",
+      "age_status": "32 as of 2026-12-30 (from DOB)",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "full_name": "SMITH, TYRONE DEAUNDRA",
+      "booking_number": "2026-00213507",
+      "race": "Black/African American",
+      "sex": "Male",
+      "age_or_dob": "DOB 07/07/1996; Age 30",
+      "charges": [
+        "Acts in contempt of court (Bench Warrant)"
+      ],
+      "booking_datetime": "12/29/2026 8:47 AM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SE67?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00211090",
+          "booking_datetime": "8/26/2026 1:51 AM",
+          "release_date": "8/28/2026 11:38 AM",
+          "charges": [
+            "SPEEDING (Court ordered release)",
+            "DRIVING UNDER FINANCIAL RESPONSIBILITY LAW (Minor Misdemeanor; Court ordered release)",
+            "Improper Handling Firearms in Vehicle (Personal)",
+            "Having Weapons under Disability (Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2026-00209632",
+          "booking_datetime": "6/20/2026 6:08 AM",
+          "release_date": "6/22/2026 9:45 PM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Court ordered release)"
+          ]
+        },
+        {
+          "booking_number": "2024-00195659",
+          "booking_datetime": "9/2/2024 12:04 AM",
+          "release_date": "9/2/2024 12:31 AM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2021-00174004",
+          "booking_datetime": "12/18/2021 12:52 AM",
+          "release_date": "12/20/2021 4:07 PM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Court ordered release)"
+          ]
+        },
+        {
+          "booking_number": "2019-00160835",
+          "booking_datetime": "11/20/2019 10:07 AM",
+          "release_date": "1/10/2020 11:18 AM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Time Served)",
+            "Acts in contempt of court (Bench Warrant; Time Served)"
+          ]
+        },
+        {
+          "booking_number": "2019-00158565",
+          "booking_datetime": "8/12/2019 4:45 PM",
+          "release_date": "8/29/2019 9:59 AM",
+          "charges": [
+            "Contempt of Court (Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2019-00155884",
+          "booking_datetime": "4/26/2019 12:00 AM",
+          "release_date": "4/30/2019 7:34 AM",
+          "charges": [
+            "Contempt of Court (Released to Other Agency)"
+          ]
+        },
+        {
+          "booking_number": "2019-00154706",
+          "booking_datetime": "3/7/2019 8:38 PM",
+          "release_date": "4/2/2019 11:44 AM",
+          "charges": [
+            "Contempt of Court (Personal)",
+            "Obstructing Official Business (Personal)",
+            "Identity Fraud (Felony; Personal)",
+            "PROVIDING FALSE INFORMATION TO POLICE OFFICER (Misdemeanor; Personal)",
+            "DUS-FRA CANCELLATION OR NON PAYMENT OF JUDGMENT SUSPENSION (Personal)",
+            "Speed (Personal)",
+            "OVI (Personal)"
+          ]
+        },
+        {
+          "booking_number": "2018-00148578",
+          "booking_datetime": "6/13/2018 9:27 PM",
+          "release_date": "6/20/2018 8:48 AM",
+          "charges": [
+            "HOLD FOR OTHER AGENCY (Released to Other Agency)"
+          ]
+        },
+        {
+          "booking_number": "2017-00138751",
+          "booking_datetime": "4/21/2017 6:34 PM",
+          "release_date": "5/3/2017 4:26 PM",
+          "charges": [
+            "Contempt of Court (Bond Posted)"
+          ]
+        }
+      ],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-761015",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:22:37-06:00",
+      "fetched_at": "2026-12-30T02:22:37-06:00",
+      "subject_number": "150145",
+      "photo_date": "12/29/2026 11:01 AM",
+      "arresting_or_origin_agency": "Lorain County Sheriff's Office",
+      "total_bond": "$0.00",
+      "prisoner_type": "Warrant",
+      "classification": "MEDIUM",
+      "age_status": "30 as of 2026-12-30 (from DOB)",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "full_name": "TENOSCHOK, AARON LEE",
+      "booking_number": "2026-00213506",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 02/02/1982; Age 44",
+      "charges": [
+        "Possession of Controlled Substance (Felony 5; Personal)",
+        "Acts in contempt of court (Bench Warrant)",
+        "Driving Under Suspension - All Other Suspensions (Personal)",
+        "Possession of Controlled Substance (Felony 5; Personal)",
+        "Possession of Controlled Substance (Felony 5; Personal)"
+      ],
+      "booking_datetime": "12/29/2026 8:41 AM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SEO7?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2025-00199241",
+          "booking_datetime": "2/18/2025 7:31 PM",
+          "release_date": "3/10/2025 8:28 AM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Court ordered release)",
+            "PROBATION VIOLATION (Court ordered release)",
+            "PROBATION VIOLATION (Court ordered release)"
+          ]
+        },
+        {
+          "booking_number": "2024-00196349",
+          "booking_datetime": "10/2/2024 3:45 AM",
+          "release_date": "11/12/2024 8:25 PM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Personal)",
+            "Acts in contempt of court (Bench Warrant; Court ordered release)",
+            "Acts in contempt of court (Bench Warrant; Court ordered release)",
+            "Possessing Criminal Tools (Personal)",
+            "Compelling Prostitution (Felony 3; Personal)",
+            "Drug Possession (Personal)",
+            "Drug Possession (Personal)",
+            "Drug Possession (Personal)",
+            "Drug Possession (Personal)"
+          ]
+        },
+        {
+          "booking_number": "2024-00195669",
+          "booking_datetime": "9/2/2024 1:44 PM",
+          "release_date": "9/27/2024 10:55 AM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Bond Posted)",
+            "Acts in contempt of court (Bench Warrant; Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2024-00194869",
+          "booking_datetime": "7/29/2024 11:39 AM",
+          "release_date": "7/30/2024 9:34 PM",
+          "charges": [
+            "Possession Drug Abuse Instruments (Personal)",
+            "Drug Paraphernalia (Personal)",
+            "Possession of Controlled Substance (Felony 5; Personal)"
+          ]
+        },
+        {
+          "booking_number": "2023-00181942",
+          "booking_datetime": "1/9/2023 11:32 PM",
+          "release_date": "1/13/2023 11:17 AM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Court ordered release)"
+          ]
+        },
+        {
+          "booking_number": "2022-00179851",
+          "booking_datetime": "9/27/2022 8:40 PM",
+          "release_date": "10/14/2022 1:44 PM",
+          "charges": [
+            "Possession of Controlled Substance (Felony 5; Personal)"
+          ]
+        },
+        {
+          "booking_number": "2022-00179816",
+          "booking_datetime": "9/25/2022 4:02 PM",
+          "release_date": "9/26/2022 11:19 PM",
+          "charges": [
+            "Unlawful Plates - Fail to Annually Register or Pay Tax (Personal)",
+            "Driving Under Suspension - All Other Suspensions (Personal)",
+            "POSSESSION OF DRUGS COCAINE (Felony 1; Personal)",
+            "Drug Paraphernalia (Personal)"
+          ]
+        },
+        {
+          "booking_number": "2022-00178700",
+          "booking_datetime": "8/5/2022 8:56 PM",
+          "release_date": "8/9/2022 9:45 PM",
+          "charges": [
+            "Drug Paraphernalia (Personal)",
+            "Possession of Controlled Substance (Felony 5; Personal)",
+            "Possession of Controlled Substance (Felony 5; Personal)"
+          ]
+        },
+        {
+          "booking_number": "2021-00170478",
+          "booking_datetime": "6/7/2021 6:39 PM",
+          "release_date": "6/13/2021 4:01 PM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2021-00169502",
+          "booking_datetime": "4/11/2021 8:43 PM",
+          "release_date": "4/21/2021 5:22 PM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2020-00166755",
+          "booking_datetime": "10/11/2020 2:05 AM",
+          "release_date": "10/28/2020 3:24 PM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2019-00153393",
+          "booking_datetime": "1/7/2019 11:37 PM",
+          "release_date": "1/8/2019 12:01 AM",
+          "charges": [
+            "Possession of Controlled Substance (Felony 5; Bond Posted)",
+            "Driving in Marked Lanes or Continuous Lines of Traffic (Minor Misdemeanor; Bond Posted)",
+            "Drug Paraphernalia (Bond Posted)",
+            "Possession of Controlled Substance (Felony 5; Bond Posted)"
+          ]
+        }
+      ],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-627720",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:22:55-06:00",
+      "fetched_at": "2026-12-30T02:22:55-06:00",
+      "subject_number": "3736",
+      "photo_date": "12/29/2026 8:37 PM",
+      "arresting_or_origin_agency": "North Ridgeville Police Department",
+      "total_bond": "$0.00",
+      "prisoner_type": "New Arrest",
+      "classification": "MEDIUM",
+      "age_status": "44 as of 2026-12-30 (from DOB)",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "full_name": "TRINISZEWSKI, ROBERT",
+      "booking_number": "2026-00213524",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 11/11/1969; Age 57",
+      "charges": [
+        "Domestic Violence"
+      ],
+      "booking_datetime": "12/30/2026 1:53 AM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SEU1?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1618943",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:23:10-06:00",
+      "fetched_at": "2026-12-30T02:23:10-06:00",
+      "subject_number": "554452",
+      "photo_date": "12/30/2026 2:19 AM",
+      "arresting_or_origin_agency": "Amherst Police Department",
+      "total_bond": "$0.00",
+      "prisoner_type": "New Arrest",
+      "classification": "MINIMUM",
+      "age_status": "57 as of 2026-12-30 (from DOB)",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "full_name": "ULLMER, RUSSELL LEE",
+      "booking_number": "2026-00213523",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 04/17/1973; Age 53",
+      "charges": [
+        "Criminal Damaging"
+      ],
+      "booking_datetime": "12/30/2026 12:57 AM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C527JG3?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2024-00195541",
+          "booking_datetime": "8/28/2024 5:14 AM",
+          "release_date": "9/19/2024 4:17 PM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Court ordered release)"
+          ]
+        },
+        {
+          "booking_number": "2024-00194443",
+          "booking_datetime": "7/10/2024 4:44 AM",
+          "release_date": "8/5/2024 4:34 PM",
+          "charges": [
+            "Criminal Trespass (Personal)",
+            "Public Indecency (Misdemeanor 4; Personal)"
+          ]
+        }
+      ],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1482676",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:23:20-06:00",
+      "fetched_at": "2026-12-30T02:23:20-06:00",
+      "subject_number": "543807",
+      "photo_date": "8/28/2024 5:38 AM",
+      "arresting_or_origin_agency": "Lorain Police Department",
+      "total_bond": "$0.00",
+      "prisoner_type": "New Arrest",
+      "classification": "MINIMUM",
+      "age_status": "53 as of 2026-12-30 (from DOB)",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "full_name": "VELEZ, ALEJANDRO F",
+      "booking_number": "2026-00213515",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 03/18/2005; Age 21",
+      "charges": [
+        "Assault Simple (Misdemeanor 1)"
+      ],
+      "booking_datetime": "12/29/2026 8:10 PM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SEQ8?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1618915",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:23:27-06:00",
+      "fetched_at": "2026-12-30T02:23:27-06:00",
+      "subject_number": "554449",
+      "photo_date": "12/29/2026 9:50 PM",
+      "arresting_or_origin_agency": "Elyria Police Department",
+      "total_bond": "$0.00",
+      "prisoner_type": "New Arrest",
+      "classification": "MINIMUM",
+      "age_status": "21 as of 2026-12-30 (from DOB)",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "full_name": "WHITFIELD, SHARON",
+      "booking_number": "2026-00213504",
+      "race": "Black/African American",
+      "sex": "Female",
+      "age_or_dob": "DOB 11/16/1966; Age 60",
+      "charges": [
+        "Acts in contempt of court (Bench Warrant)"
+      ],
+      "booking_datetime": "12/29/2026 3:00 AM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SDVO?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-627037",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:24:03-06:00",
+      "fetched_at": "2026-12-30T02:24:03-06:00",
+      "subject_number": "293",
+      "photo_date": "12/29/2026 4:23 AM",
+      "arresting_or_origin_agency": "Lorain County Sheriff's Office",
+      "total_bond": "$0.00",
+      "prisoner_type": "Commitment",
+      "classification": "MINIMUM",
+      "age_status": "60 as of 2026-12-30 (from DOB)",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "full_name": "YARBER, AZEON C",
+      "booking_number": "2026-00213509",
+      "race": "Black/African American",
+      "sex": "Male",
+      "age_or_dob": "DOB 06/29/2005; Age 21",
+      "charges": [
+        "DRIVING UNDER OVI SUSPENSION (Misdemeanor 1)"
+      ],
+      "booking_datetime": "12/29/2026 10:10 AM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SE6A?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00211931",
+          "booking_datetime": "10/7/2026 9:48 AM",
+          "release_date": "10/7/2026 11:49 AM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2026-00210075",
+          "booking_datetime": "7/10/2026 11:30 PM",
+          "release_date": "7/10/2026 11:45 PM",
+          "charges": [
+            "Disorderly Conduct (Bond Posted)",
+            "Resisting Arrest (Bond Posted)",
+            "Obstructing Official Business (Bond Posted)",
+            "Theft - Pick Pocket (Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2026-00210058",
+          "booking_datetime": "7/10/2026 3:42 AM",
+          "release_date": "7/10/2026 3:53 AM",
+          "charges": [
+            "USING TINTED GLASS AND OTHER VISION OBSCURING MATERIALS (Bond Posted)",
+            "Driving in Marked Lanes or Continuous Lines of Traffic (Minor Misdemeanor; Bond Posted)",
+            "DRIVING UNDER OVI SUSPENSION (Misdemeanor 1; Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2026-00206961",
+          "booking_datetime": "2/22/2026 8:25 AM",
+          "release_date": "3/16/2026 9:14 AM",
+          "charges": [
+            "PROBATION VIOLATION (Court ordered release)",
+            "Aggravated Burglary (Court ordered release)"
+          ]
+        },
+        {
+          "booking_number": "2025-00205195",
+          "booking_datetime": "11/25/2025 12:37 PM",
+          "release_date": "11/25/2025 2:14 PM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2025-00204380",
+          "booking_datetime": "10/10/2025 9:28 PM",
+          "release_date": "10/10/2025 9:34 PM",
+          "charges": [
+            "Theft - Pick Pocket (Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2025-00203054",
+          "booking_datetime": "8/9/2025 9:12 PM",
+          "release_date": "8/14/2025 11:20 AM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Time Served)"
+          ]
+        },
+        {
+          "booking_number": "2025-00200872",
+          "booking_datetime": "5/1/2025 1:52 AM",
+          "release_date": "5/12/2025 12:11 PM",
+          "charges": [
+            "PROBATION VIOLATION (Bond Posted)",
+            "Driving Under Suspension - All Other Suspensions (Bond Posted)",
+            "OVI - UNDER THE INFLUENCE (Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2025-00199971",
+          "booking_datetime": "3/21/2025 3:37 PM",
+          "release_date": "4/20/2025 8:26 AM",
+          "charges": [
+            "Point System Suspension (Time Served)",
+            "Point System Suspension (Time Served)",
+            "OVI (Time Served)"
+          ]
+        },
+        {
+          "booking_number": "2024-00197024",
+          "booking_datetime": "11/1/2024 6:10 PM",
+          "release_date": "11/1/2024 9:20 PM",
+          "charges": [
+            "DRIVING UNDER POINTS SUSPENSION (Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2024-00196301",
+          "booking_datetime": "9/29/2024 6:24 PM",
+          "release_date": "10/11/2024 3:25 PM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2024-00195282",
+          "booking_datetime": "8/17/2024 5:40 AM",
+          "release_date": "8/17/2024 12:52 PM",
+          "charges": [
+            "Open Container (Bond Posted)",
+            "Windshield and Windshield Wipers / Stickers (Bond Posted)",
+            "Display of License Plates (Minor Misdemeanor; Bond Posted)",
+            "USING TINTED GLASS AND OTHER VISION OBSCURING MATERIALS (Bond Posted)",
+            "Tail Lights and Illumination of Rear License Plate (Bond Posted)",
+            "DRIVING UNDER POINTS SUSPENSION (Bond Posted)",
+            "Obstructing Official Business (Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2024-00193927",
+          "booking_datetime": "6/17/2024 5:39 PM",
+          "release_date": "6/17/2024 6:02 PM",
+          "charges": [
+            "Acts in contempt of court (Bench Warrant; Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2024-00193406",
+          "booking_datetime": "5/23/2024 9:26 PM",
+          "release_date": "5/23/2024 9:40 PM",
+          "charges": [
+            "RECKLESS OPERATION ON STREETS, PUBLIC OR PRIVATE PROPERTY (Unclassified Misdemeanor; Bond Posted)",
+            "Driving under financial responsibility law suspension or cancellation (Unclassified Misdemeanor; Bond Posted)"
+          ]
+        },
+        {
+          "booking_number": "2024-00192057",
+          "booking_datetime": "3/24/2024 7:34 AM",
+          "release_date": "3/25/2024 11:26 PM",
+          "charges": [
+            "Assault Knowingly Harm Victim (Misdemeanor 1; Bond Posted)",
+            "Speed (Bond Posted)",
+            "Consumption in motor vehicle (Bond Posted)",
+            "Endangering Children (Misdemeanor 1; Bond Posted)",
+            "Resisting Arrest (Bond Posted)",
+            "Obstructing Official Business (Bond Posted)",
+            "Driving Under Suspension - All Other Suspensions (Bond Posted)",
+            "Operating a motor vehicle without a valid license. (Bond Posted)",
+            "OVI - CURRENT REFUSAL - PREVIOUS OVI WITHIN 20 YEARS (Bond Posted)",
+            "OVI - UNDER THE INFLUENCE (Bond Posted)"
+          ]
+        }
+      ],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1306066",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:24:30-06:00",
+      "fetched_at": "2026-12-30T02:24:30-06:00",
+      "subject_number": "529562",
+      "photo_date": "12/29/2026 11:02 AM",
+      "arresting_or_origin_agency": "Elyria Police Department",
+      "total_bond": "$0.00",
+      "prisoner_type": "Committed",
+      "classification": "MINIMUM",
+      "age_status": "21 as of 2026-12-30 (from DOB)",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "full_name": "YUNKER, ROBERT GLEN Junior",
+      "booking_number": "2026-00213511",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 02/01/1961; Age 65",
+      "charges": [
+        "Acts in contempt of court (Bench Warrant)"
+      ],
+      "booking_datetime": "12/29/2026 4:19 PM",
+      "facility_housing": "Lorain County Jail",
+      "photo_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SEI5?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2025-00204480",
+          "booking_datetime": "10/17/2025 2:04 AM",
+          "release_date": "10/17/2025 12:45 PM",
+          "charges": [
+            "Operating a motor vehicle without a valid license. (Personal)",
+            "Right-of-Way at Intersections (Minor Misdemeanor; Personal)",
+            "OVI (Personal)"
+          ]
+        }
+      ],
+      "record_url": "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Detail/-1308263",
+      "source_agency": "Lorain County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2026-12-30T02:24:42-06:00",
+      "fetched_at": "2026-12-30T02:24:42-06:00",
+      "subject_number": "529745",
+      "photo_date": "12/29/2026 4:53 PM",
+      "arresting_or_origin_agency": "Elyria Police Department",
+      "total_bond": "$0.00",
+      "prisoner_type": "Warrant",
+      "classification": "MINIMUM",
+      "age_status": "65 as of 2026-12-30 (from DOB)",
+      "first_seen": "2026-12-30"
     }
   ]
 }

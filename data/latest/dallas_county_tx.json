@@ -6,32 +6,105 @@
     "method": "targeted surname search (Census 2010 top surnames), incomplete by design",
     "queries_made": 200,
     "robots_note": "robots.txt 200 at https://www.dallascounty.org/robots.txt; path allowed for *",
-    "photo_url_sample_checks": {},
+    "photo_url_sample_checks": {
+      "https://www.dallascounty.org/jaillookup/api/image/a30025b5-adcc-839f-48fa-875aa044ae57": "ok image/jpeg 1130870 bytes"
+    },
     "stop_reason": "",
     "note": "Pointer copy: the records collected in the newest run (no photo copies). The full accumulated set is in master_shards.",
-    "run_date": "2026-12-29",
-    "record_count": 0,
+    "run_date": "2026-12-30",
+    "record_count": 1,
     "dropped_missing_photo_or_race": 0,
     "minor_filter": {
-      "input": 0,
-      "kept": 0,
+      "input": 1,
+      "kept": 1,
       "dropped_minor_as_of_run_date": 0,
       "dropped_marked_juvenile_or_expunged": 0,
       "kept_no_age_or_dob": 0,
       "kept_only_because_of_as_of_rule": 0
     },
     "dropped_placeholder_photo": 0,
-    "generated_at": "2026-12-29T02:24:22-06:00",
+    "generated_at": "2026-12-30T02:25:19-06:00",
     "dropped_photo_not_loading": 0,
-    "all_photos_verified_at": "2026-12-29T04:41:12-06:00",
-    "records_in_this_run": 0,
-    "master_record_count": 175,
+    "all_photos_verified_at": "2026-12-30T06:55:20-06:00",
+    "records_in_this_run": 1,
+    "master_record_count": 176,
     "master_shards": [
       "data/records/dallas_county_tx/dallas_county_tx_0001.json"
     ],
     "part": 1,
     "parts": 1,
-    "part_record_count": 0
+    "part_record_count": 1
   },
-  "records": []
+  "records": [
+    {
+      "full_name": "WASHINGTON, JOSEPH",
+      "booking_number": "26059255",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 2002-10-30",
+      "charges": [
+        "POSS CS PG 1/1-B >=1G<4G",
+        "RESIST ARREST SEARCH OR TRANSPORT",
+        "VIOL BOND/PROTECTIVE ORDER"
+      ],
+      "booking_datetime": "2026-12-28",
+      "facility_housing": "Kays Tower / KT 02-D",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/a30025b5-adcc-839f-48fa-875aa044ae57",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26059255",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2026-12-30T08:25:15Z (UTC, as stated); fetched 2026-12-30T02:25:15-06:00",
+      "fetched_at": "2026-12-30T02:25:15-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2639172",
+          "charge": "POSS CS PG 1/1-B >=1G<4G",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2639172",
+          "bondAmount": 15000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "M2639283",
+          "charge": "RESIST ARREST SEARCH OR TRANSPORT",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "M2639283",
+          "bondAmount": 1500.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "M2639284",
+          "charge": "VIOL BOND/PROTECTIVE ORDER",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "M2639284",
+          "bondAmount": 5000.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [],
+      "total_bond_amount": 21500.0,
+      "age_status": "24 as of 2026-12-30 (from DOB)",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30"
+    }
+  ]
 }
