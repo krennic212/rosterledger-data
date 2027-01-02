@@ -7,173 +7,61 @@
     "queries_made": 200,
     "robots_note": "robots.txt 200 at https://www.dallascounty.org/robots.txt; path allowed for *",
     "photo_url_sample_checks": {
-      "https://www.dallascounty.org/jaillookup/api/image/290083a9-2221-213b-4d51-7903c946a76f": "ok image/jpeg 1237288 bytes",
-      "https://www.dallascounty.org/jaillookup/api/image/1901e3b4-d8e0-13f0-7442-5d41f0499e85": "ok image/jpeg 824780 bytes",
-      "https://www.dallascounty.org/jaillookup/api/image/c600ec95-019b-6264-0ee3-d9e1c144ae56": "ok image/jpeg 681996 bytes"
+      "https://www.dallascounty.org/jaillookup/api/image/4d0161b0-8880-53e1-da24-21b6b841b95e": "ok image/jpeg 1151752 bytes"
     },
     "stop_reason": "",
     "note": "Pointer copy: the records collected in the newest run (no photo copies). The full accumulated set is in master_shards.",
-    "run_date": "2027-01-01",
-    "record_count": 4,
+    "run_date": "2027-01-02",
+    "record_count": 1,
     "dropped_missing_photo_or_race": 0,
     "minor_filter": {
-      "input": 5,
-      "kept": 4,
-      "dropped_minor_as_of_run_date": 1,
+      "input": 1,
+      "kept": 1,
+      "dropped_minor_as_of_run_date": 0,
       "dropped_marked_juvenile_or_expunged": 0,
       "kept_no_age_or_dob": 0,
       "kept_only_because_of_as_of_rule": 0
     },
     "dropped_placeholder_photo": 0,
-    "generated_at": "2027-01-01T02:25:49-06:00",
+    "generated_at": "2027-01-02T02:21:49-06:00",
     "dropped_photo_not_loading": 0,
-    "all_photos_verified_at": "2027-01-01T03:36:52-06:00",
-    "records_in_this_run": 4,
-    "master_record_count": 180,
+    "all_photos_verified_at": "2027-01-02T03:15:28-06:00",
+    "records_in_this_run": 1,
+    "master_record_count": 181,
     "master_shards": [
       "data/records/dallas_county_tx/dallas_county_tx_0001.json"
     ],
     "part": 1,
     "parts": 1,
-    "part_record_count": 4
+    "part_record_count": 1
   },
   "records": [
     {
-      "full_name": "ROBERTSON, JIMMY",
-      "booking_number": "26059397",
+      "full_name": "MARTIN, ADRIAN",
+      "booking_number": "26059555",
       "race": "Black",
       "sex": "Male",
-      "age_or_dob": "DOB 1987-02-10",
+      "age_or_dob": "DOB 1996-10-15",
       "charges": [
-        "PUBLIC LEWDNESS",
-        "RESIST ARREST SEARCH OR TRANSPORT"
+        "ORIGINAL CAPIAS WITH TRN - STALKING",
+        "PUBLISH/THREAT TO PUBLISH INTIMATE VISUAL MATR"
       ],
-      "booking_datetime": "2026-12-29",
-      "facility_housing": "Kays Tower / KT 03-B",
-      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/290083a9-2221-213b-4d51-7903c946a76f",
+      "booking_datetime": "2026-12-30",
+      "facility_housing": "Kays Tower / KT 02-E",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/4d0161b0-8880-53e1-da24-21b6b841b95e",
       "prior_bookings": [],
-      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26059397",
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26059555",
       "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
-      "source_last_updated": "bond valid as of 2027-01-01T08:25:21Z (UTC, as stated); fetched 2027-01-01T02:25:21-06:00",
-      "fetched_at": "2027-01-01T02:25:21-06:00",
+      "source_last_updated": "bond valid as of 2027-01-02T08:21:45Z (UTC, as stated); fetched 2027-01-02T02:21:45-06:00",
+      "fetched_at": "2027-01-02T02:21:45-06:00",
       "ethnicity": "Non Hispanic",
       "charge_details": [
         {
-          "chargeNumber": "M2683006",
-          "charge": "PUBLIC LEWDNESS",
+          "chargeNumber": "F2676698",
+          "charge": "ORIGINAL CAPIAS WITH TRN - STALKING",
           "type": "",
           "court": "?(court)",
-          "warrantNumber": "M2683006",
-          "bondAmount": 1000.0,
-          "bondHeld": "",
-          "bondForfeiture": "False",
-          "magistrate": "",
-          "dateAwareOf": null,
-          "magistratedDate": null,
-          "bondSettingDate": ""
-        },
-        {
-          "chargeNumber": "M2610472",
-          "charge": "RESIST ARREST SEARCH OR TRANSPORT",
-          "type": "",
-          "court": "?(court)",
-          "warrantNumber": "M2610472",
-          "bondAmount": 5000.0,
-          "bondHeld": "",
-          "bondForfeiture": "False",
-          "magistrate": "",
-          "dateAwareOf": null,
-          "magistratedDate": null,
-          "bondSettingDate": ""
-        }
-      ],
-      "holds": [],
-      "total_bond_amount": 6000.0,
-      "age_status": "39 as of 2027-01-01 (from DOB)",
-      "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01"
-    },
-    {
-      "full_name": "MILLS, ANTWON",
-      "booking_number": "26059349",
-      "race": "Black",
-      "sex": "Male",
-      "age_or_dob": "DOB 1983-02-18",
-      "charges": [
-        "FAIL TO IDENTIFY FUGITIVE INTENT GIVE FALSE INFO",
-        "INSUFFICIENT BOND - HARASSMENT"
-      ],
-      "booking_datetime": "2026-12-28",
-      "facility_housing": "West Tower / 04P 13",
-      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/c600ec95-019b-6264-0ee3-d9e1c144ae56",
-      "prior_bookings": [],
-      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26059349",
-      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
-      "source_last_updated": "bond valid as of 2027-01-01T08:25:30Z (UTC, as stated); fetched 2027-01-01T02:25:30-06:00",
-      "fetched_at": "2027-01-01T02:25:30-06:00",
-      "ethnicity": "Non Hispanic",
-      "charge_details": [
-        {
-          "chargeNumber": "M2663592",
-          "charge": "FAIL TO IDENTIFY FUGITIVE INTENT GIVE FALSE INFO",
-          "type": "",
-          "court": "?(court)",
-          "warrantNumber": "M2663592",
-          "bondAmount": 500.0,
-          "bondHeld": "",
-          "bondForfeiture": "False",
-          "magistrate": "",
-          "dateAwareOf": null,
-          "magistratedDate": null,
-          "bondSettingDate": ""
-        },
-        {
-          "chargeNumber": "M2548191L",
-          "charge": "INSUFFICIENT BOND - HARASSMENT",
-          "type": "",
-          "court": "?(court)",
-          "warrantNumber": "M2548191L",
-          "bondAmount": 3000.0,
-          "bondHeld": "",
-          "bondForfeiture": "False",
-          "magistrate": "",
-          "dateAwareOf": null,
-          "magistratedDate": null,
-          "bondSettingDate": ""
-        }
-      ],
-      "holds": [],
-      "total_bond_amount": 3500.0,
-      "age_status": "43 as of 2027-01-01 (from DOB)",
-      "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01"
-    },
-    {
-      "full_name": "WILLIAMS, TONI",
-      "booking_number": "26059430",
-      "race": "Black",
-      "sex": "Female",
-      "age_or_dob": "DOB 1959-08-02",
-      "charges": [
-        "BENCH WARRANT - AGG ASSAULT W/DEADLY WEAPON",
-        "INSUFFICIENT BOND - AGG ASSAULT W/DEADLY WEAPON"
-      ],
-      "booking_datetime": "2026-12-29",
-      "facility_housing": "North Tower / 7W06",
-      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/c600ec95-019b-4e2c-fa5b-044a634687ee",
-      "prior_bookings": [],
-      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26059430",
-      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
-      "source_last_updated": "bond valid as of 2027-01-01T08:25:33Z (UTC, as stated); fetched 2027-01-01T02:25:33-06:00",
-      "fetched_at": "2027-01-01T02:25:33-06:00",
-      "ethnicity": "Non Hispanic",
-      "charge_details": [
-        {
-          "chargeNumber": "F2458468",
-          "charge": "BENCH WARRANT - AGG ASSAULT W/DEADLY WEAPON",
-          "type": "",
-          "court": "?(court)",
-          "warrantNumber": "F2458468",
+          "warrantNumber": "F2676698",
           "bondAmount": 0.0,
           "bondHeld": "",
           "bondForfeiture": "False",
@@ -183,11 +71,11 @@
           "bondSettingDate": ""
         },
         {
-          "chargeNumber": "F2458469U",
-          "charge": "INSUFFICIENT BOND - AGG ASSAULT W/DEADLY WEAPON",
+          "chargeNumber": "F2676625",
+          "charge": "PUBLISH/THREAT TO PUBLISH INTIMATE VISUAL MATR",
           "type": "",
           "court": "?(court)",
-          "warrantNumber": "F2458469U",
+          "warrantNumber": "F2676625",
           "bondAmount": 0.0,
           "bondHeld": "",
           "bondForfeiture": "False",
@@ -197,51 +85,21 @@
           "bondSettingDate": ""
         }
       ],
-      "holds": [],
+      "holds": [
+        {
+          "charge": "PUBLISH/THREAT TO PUBLISH INTIMATE VISUAL MATR",
+          "holdForAgency": "SAFPF",
+          "warrantNumber": "F2676625",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
       "total_bond_amount": 0.0,
-      "age_status": "67 as of 2027-01-01 (from DOB)",
-      "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01"
-    },
-    {
-      "full_name": "WILLIAMS, TINA",
-      "booking_number": "26059291",
-      "race": "Black",
-      "sex": "Female",
-      "age_or_dob": "DOB 1962-10-12",
-      "charges": [
-        "POSS CS PG 1/1-B <1G"
-      ],
-      "booking_datetime": "2026-12-28",
-      "facility_housing": "Kays Tower / KT 04-I",
-      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/c600ec95-019b-03c2-d58b-3c75e045ae63",
-      "prior_bookings": [],
-      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26059291",
-      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
-      "source_last_updated": "bond valid as of 2027-01-01T08:25:37Z (UTC, as stated); fetched 2027-01-01T02:25:37-06:00",
-      "fetched_at": "2027-01-01T02:25:37-06:00",
-      "ethnicity": "Non Hispanic",
-      "charge_details": [
-        {
-          "chargeNumber": "F2662684",
-          "charge": "POSS CS PG 1/1-B <1G",
-          "type": "",
-          "court": "?(court)",
-          "warrantNumber": "F2662684",
-          "bondAmount": 25000.0,
-          "bondHeld": "",
-          "bondForfeiture": "False",
-          "magistrate": "",
-          "dateAwareOf": null,
-          "magistratedDate": null,
-          "bondSettingDate": ""
-        }
-      ],
-      "holds": [],
-      "total_bond_amount": 25000.0,
-      "age_status": "64 as of 2027-01-01 (from DOB)",
-      "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01"
+      "age_status": "30 as of 2027-01-02 (from DOB)",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
     }
   ]
 }

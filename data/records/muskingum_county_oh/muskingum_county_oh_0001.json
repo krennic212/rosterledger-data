@@ -2,8 +2,8 @@
   "meta": {
     "jurisdiction": "muskingum_county_oh",
     "shard": 1,
-    "record_count": 276,
-    "updated_at": "2027-01-01T03:36:52-06:00"
+    "record_count": 278,
+    "updated_at": "2027-01-02T03:15:28-06:00"
   },
   "records": [
     {
@@ -9904,6 +9904,76 @@
       "classification": "",
       "age_status": "28 as of 2027-01-01 (from DOB)",
       "first_seen": "2027-01-01"
+    },
+    {
+      "full_name": "JACKSON, DAVID LEE",
+      "booking_number": "2027-00000001",
+      "race": "White",
+      "sex": "Male",
+      "age_or_dob": "DOB 06/30/1986; Age 40",
+      "charges": [
+        "Drug Paraphernalia",
+        "Possession of Drugs"
+      ],
+      "booking_datetime": "1/1/2027 2:52 AM",
+      "facility_housing": "Muskingum County Jail",
+      "photo_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Photo/1FU0MJLN?type=Full",
+      "prior_bookings": [],
+      "record_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Detail/-146674",
+      "source_agency": "Muskingum County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2027-01-02T02:11:47-06:00",
+      "fetched_at": "2027-01-02T02:11:47-06:00",
+      "subject_number": "77926",
+      "photo_date": "1/1/2027 1:54 PM",
+      "arresting_or_origin_agency": "Muskingum County Sheriff's Office",
+      "total_bond": "$0.00",
+      "prisoner_type": "Felony",
+      "classification": "",
+      "age_status": "40 as of 2027-01-02 (from DOB)",
+      "first_seen": "2027-01-02"
+    },
+    {
+      "full_name": "WYATT, STEPHANIE DAWN",
+      "booking_number": "2027-00000002",
+      "race": "White",
+      "sex": "Female",
+      "age_or_dob": "DOB 04/25/1991; Age 35",
+      "charges": [
+        "Criminal Trespass"
+      ],
+      "booking_datetime": "1/2/2027 12:41 AM",
+      "facility_housing": "Muskingum County Jail",
+      "photo_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Photo/1FU0MJO9?type=Full",
+      "prior_bookings": [
+        {
+          "booking_number": "2026-00001795",
+          "booking_datetime": "11/22/2026 9:53 PM",
+          "release_date": "11/22/2026 10:07 PM",
+          "charges": [
+            "Criminal Trespass - restricted area (Released OR)"
+          ]
+        },
+        {
+          "booking_number": "2026-00001591",
+          "booking_datetime": "10/19/2026 3:31 PM",
+          "release_date": "10/19/2026 4:15 PM",
+          "charges": [
+            "Criminal Trespass (Released OR)"
+          ]
+        }
+      ],
+      "record_url": "https://inmatesearch.corp1840.ohiomuskingumsheriff.org/NewWorld.InmateInquiry/OH0600000/Inmate/Detail/-4938",
+      "source_agency": "Muskingum County Sheriff's Office (OH) - Tyler New World Inmate Inquiry",
+      "source_last_updated": "not stated on page; fetched 2027-01-02T02:16:15-06:00",
+      "fetched_at": "2027-01-02T02:16:15-06:00",
+      "subject_number": "2770",
+      "photo_date": "1/2/2027 1:11 AM",
+      "arresting_or_origin_agency": "Zanesville Police Department",
+      "total_bond": "$2,500.00",
+      "prisoner_type": "Misdemeanor",
+      "classification": "",
+      "age_status": "35 as of 2027-01-02 (from DOB)",
+      "first_seen": "2027-01-02"
     }
   ]
 }

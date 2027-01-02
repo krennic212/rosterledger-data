@@ -1,12 +1,12 @@
-# Roster Ledger run report - 2027-01-01
+# Roster Ledger run report - 2027-01-02
 
-Generated 2027-01-01T03:36:53-06:00 (America/Chicago). Only official agency pages were used. Every record kept shows both a booking photo and a race value on the official page itself; race is copied exactly as shown and never inferred.
+Generated 2027-01-02T03:15:29-06:00 (America/Chicago). Only official agency pages were used. Every record kept shows both a booking photo and a race value on the official page itself; race is copied exactly as shown and never inferred.
 
-- Records collected this run: **2206** (new to the master store: **234**)
-- Total unique records in master store: **13055**
-- Dropped as under 18 as of the run date: **21** (never written to disk, counted only)
+- Records collected this run: **2248** (new to the master store: **256**)
+- Total unique records in master store: **13333**
+- Dropped as under 18 as of the run date: **17** (never written to disk, counted only)
 - Dropped because the page marks the record juvenile/expunged/sealed: **6**
-- Kept with no age or DOB shown: **112** this run, 157 in the master store
+- Kept with no age or DOB shown: **111** this run, 158 in the master store
 - Kept only because of the as-of-run-date rule (under 18 when booked, 18+ now): **1** this run, 36 in the master store
 
 Age rule: age is judged as of the run date, using DOB when shown; if only an age is shown it is treated as the current age at fetch. Under-18s are dropped and re-checked on every run, so someone held out is added on the first run where they are 18+ and still listed.
@@ -15,18 +15,18 @@ Age rule: age is judged as of the run date, using DOB when shown; if only an age
 
 | Jurisdiction | Collected | New | Master total | Minors dropped | Juvenile/expunged dropped | No age | Method |
 |---|---|---|---|---|---|---|---|
-| allen_county_oh | 181 | 5 | 314 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| birmingham_al | 118 | 6 | 333 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| chesapeake_va | 573 | 7 | 836 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| crawford_county_ks | 112 | 1 | 157 | 0 | 0 | 112 | 1: full public roster (plain HTTP) |
-| dallas_county_tx | 4 | 4 | 180 | 1 | 0 | 0 | 2: targeted surname search (plain HTTP), incomplete by design |
-| hancock_county_oh | 89 | 3 | 169 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| lorain_county_oh | 302 | 11 | 613 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| madison_county_in_regional | 355 | 10 | 542 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| mecklenburg_county_nc | 176 | 76 | 1491 | 2 | 0 | 0 | 1: official recent-arrests list by arrest date (plain HTTP) |
-| muskingum_county_oh | 186 | 1 | 276 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
-| orange_county_fl | 70 | 70 | 4082 | 6 | 6 | 0 | 1: full in-custody list via A-Z prefix search (plain HTTP) |
-| tarrant_county_tx | 40 | 40 | 2269 | 12 | 0 | 0 | 2: targeted surname search (plain HTTP), incomplete by design |
+| allen_county_oh | 182 | 3 | 317 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| birmingham_al | 126 | 9 | 342 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| chesapeake_va | 573 | 7 | 843 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| crawford_county_ks | 111 | 1 | 158 | 0 | 0 | 111 | 1: full public roster (plain HTTP) |
+| dallas_county_tx | 1 | 1 | 181 | 0 | 0 | 0 | 2: targeted surname search (plain HTTP), incomplete by design |
+| hancock_county_oh | 95 | 6 | 175 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| lorain_county_oh | 320 | 21 | 634 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| madison_county_in_regional | 361 | 9 | 551 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| mecklenburg_county_nc | 176 | 82 | 1573 | 1 | 0 | 0 | 1: official recent-arrests list by arrest date (plain HTTP) |
+| muskingum_county_oh | 188 | 2 | 278 | 0 | 0 | 0 | 1: full public roster (plain HTTP) |
+| orange_county_fl | 77 | 77 | 4159 | 6 | 6 | 0 | 1: full in-custody list via A-Z prefix search (plain HTTP) |
+| tarrant_county_tx | 38 | 38 | 2307 | 10 | 0 | 0 | 2: targeted surname search (plain HTTP), incomplete by design |
 
 Name-search sites (Dallas, Tarrant) are **incomplete by design**: each run queries a rotating slice of the Census 2010 top-200 surnames (about 40 queries per site), so coverage grows run over run.
 

@@ -2,8 +2,8 @@
   "meta": {
     "jurisdiction": "dallas_county_tx",
     "shard": 1,
-    "record_count": 180,
-    "updated_at": "2027-01-01T03:36:52-06:00"
+    "record_count": 181,
+    "updated_at": "2027-01-02T03:15:28-06:00"
   },
   "records": [
     {
@@ -11295,6 +11295,70 @@
       "total_bond_amount": 25000.0,
       "age_status": "64 as of 2027-01-01 (from DOB)",
       "first_seen": "2027-01-01"
+    },
+    {
+      "full_name": "MARTIN, ADRIAN",
+      "booking_number": "26059555",
+      "race": "Black",
+      "sex": "Male",
+      "age_or_dob": "DOB 1996-10-15",
+      "charges": [
+        "ORIGINAL CAPIAS WITH TRN - STALKING",
+        "PUBLISH/THREAT TO PUBLISH INTIMATE VISUAL MATR"
+      ],
+      "booking_datetime": "2026-12-30",
+      "facility_housing": "Kays Tower / KT 02-E",
+      "photo_url": "https://www.dallascounty.org/jaillookup/api/image/4d0161b0-8880-53e1-da24-21b6b841b95e",
+      "prior_bookings": [],
+      "record_url": "https://www.dallascounty.org/jaillookup/defendant/26059555",
+      "source_agency": "Dallas County Sheriff's Office (TX) - Online Jail Search",
+      "source_last_updated": "bond valid as of 2027-01-02T08:21:45Z (UTC, as stated); fetched 2027-01-02T02:21:45-06:00",
+      "fetched_at": "2027-01-02T02:21:45-06:00",
+      "ethnicity": "Non Hispanic",
+      "charge_details": [
+        {
+          "chargeNumber": "F2676698",
+          "charge": "ORIGINAL CAPIAS WITH TRN - STALKING",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2676698",
+          "bondAmount": 0.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        },
+        {
+          "chargeNumber": "F2676625",
+          "charge": "PUBLISH/THREAT TO PUBLISH INTIMATE VISUAL MATR",
+          "type": "",
+          "court": "?(court)",
+          "warrantNumber": "F2676625",
+          "bondAmount": 0.0,
+          "bondHeld": "",
+          "bondForfeiture": "False",
+          "magistrate": "",
+          "dateAwareOf": null,
+          "magistratedDate": null,
+          "bondSettingDate": ""
+        }
+      ],
+      "holds": [
+        {
+          "charge": "PUBLISH/THREAT TO PUBLISH INTIMATE VISUAL MATR",
+          "holdForAgency": "SAFPF",
+          "warrantNumber": "F2676625",
+          "magistrate": "",
+          "bondAmount": 0.0,
+          "noBondAllowed": false,
+          "noBondSpecified": false
+        }
+      ],
+      "total_bond_amount": 0.0,
+      "age_status": "30 as of 2027-01-02 (from DOB)",
+      "first_seen": "2027-01-02"
     }
   ]
 }
